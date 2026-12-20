@@ -13,6 +13,7 @@ run on consumer hardware?
 1. **Turkish probes clearly beat the model's own confidence.** A probe trained on Turkish data reaches
    within-type AUROC 0.89–0.93. The model's mean token log-probability reaches 0.71–0.80.
    That is +0.11 to +0.19 in all four model/precision settings, with non-overlapping 95% intervals.
+   This holds when the probe is tested only on countries it has never seen.
 2. **4-bit quantization does not hurt the probes.** Turkish probe scores are as high or higher at 4-bit
    in both models.
 3. **English-to-Turkish transfer works, but it is not a free win.** A probe trained only on English
@@ -132,6 +133,26 @@ What the curves show:
   the English-chosen layer rather than the best one.
 - **Control (purple)** stays between 0.42 and 0.58 across all layers.
 
+### Robustness check: unseen countries
+Each country has up to three questions (continent, capital, calling code). With ordinary
+cross-validation, a probe can be trained on the capital question about a country and tested on the
+calling-code question about the same country. It could then partly learn "the model does not know
+this country" instead of a general error signal. To rule this out, `probe.py --group-by-country`
+keeps every question about a country on the same side of each split. In the EN→TR setting, the
+probe is also never trained on English questions about the countries it is tested on in Turkish.
+
+| Model | Precision | Layer | TR baseline | TR-CV | EN→TR | Control |
+|---|---|---|---|---|---|---|
+| 1.5B | fp16 | 16 | 0.708 [0.67–0.75] | **0.889** [0.86–0.92] | 0.754 [0.71–0.80] | 0.519 [0.47–0.57] |
+| 1.5B | 4-bit | 18 | 0.773 [0.73–0.82] | **0.900** [0.87–0.93] | 0.719 [0.67–0.76] | 0.522 [0.46–0.58] |
+| 3B | fp16 | 23 | 0.797 [0.76–0.84] | **0.902** [0.87–0.93] | 0.824 [0.79–0.86] | 0.450 [0.40–0.50] |
+| 3B | 4-bit | 19 | 0.747 [0.71–0.79] | **0.924** [0.90–0.95] | 0.817 [0.78–0.85] | 0.528 [0.48–0.58] |
+
+The Turkish probe loses at most 0.012 AUROC, so the main result is not driven by country identity.
+Transfer changes by -0.03 to +0.03 (partly because a different layer is chosen) and the picture is the
+same as before: above the baseline in three settings with overlapping intervals, below it for
+1.5B 4-bit. Results: `results/*_probe_results_grouped.csv`.
+
 ### Last prompt token (before the answer)
 | Model | Precision | Layer | TR baseline | TR-CV | EN→TR |
 |---|---|---|---|---|---|
@@ -206,6 +227,9 @@ python relabel.py --run-dir runs
 # 3. Probes, summary table and plots
 python probe.py --run-dir runs --model Qwen2.5-1.5B-Instruct --quants fp16 4bit
 python probe.py --run-dir runs --model Qwen2.5-3B-Instruct --quants fp16 4bit
+
+# 4. Optional: the same with all questions about a country kept in one fold
+python probe.py --run-dir runs --model Qwen2.5-3B-Instruct --group-by-country
 ```
 
 The hidden-state files (`runs/*.npz`) are not in the repo because they are large; step 1 recreates
