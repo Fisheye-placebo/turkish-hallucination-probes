@@ -151,7 +151,8 @@ probe is also never trained on English questions about the countries it is teste
 The Turkish probe loses at most 0.012 AUROC, so the main result is not driven by country identity.
 Transfer changes by -0.03 to +0.03 (partly because a different layer is chosen) and the picture is the
 same as before: above the baseline in three settings with overlapping intervals, below it for
-1.5B 4-bit. Results: `results/*_probe_results_grouped.csv`.
+1.5B 4-bit. Results: `results/*_probe_results_grouped.csv`. Plots:
+[1.5B](figures/Qwen2.5-1.5B-Instruct_grouped_probe_a.png), [3B](figures/Qwen2.5-3B-Instruct_grouped_probe_a.png).
 
 ### Last prompt token (before the answer)
 | Model | Precision | Layer | TR baseline | TR-CV | EN→TR |
