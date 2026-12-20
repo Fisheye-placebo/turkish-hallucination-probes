@@ -25,6 +25,7 @@ The summary picks, for each condition, the layer with the best English within-ty
 
 Usage:
   python probe.py --run-dir runs --model Qwen2.5-1.5B-Instruct --quants fp16 4bit
+  python probe.py --run-dir runs --model Qwen2.5-3B-Instruct --group-by-country   (unseen-country test)
   python probe.py --from-csv results/Qwen2.5-3B-Instruct_probe_results.csv --model Qwen2.5-3B-Instruct --plot-dir figures
 """
 import argparse
@@ -34,7 +35,7 @@ import os
 import numpy as np
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import roc_auc_score
-from sklearn.model_selection import StratifiedKFold
+from sklearn.model_selection import StratifiedGroupKFold, StratifiedKFold
 from sklearn.preprocessing import StandardScaler
 
 MIN_CLASS = 15
@@ -93,11 +94,31 @@ def fit_predict(Xtr, ytr, Xte, C, scaler_te=None):
     return clf.predict_proba((scaler_te or sc).transform(Xte))[:, 1]
 
 
-def cv_scores(X, y, C, seed=0, k=5):
-    skf = StratifiedKFold(n_splits=k, shuffle=True, random_state=seed)
+def cv_scores(X, y, C, seed=0, k=5, groups=None):
+    """Out-of-fold scores. With groups (country codes), all questions about one country
+    stay in the same fold, so the probe is always tested on countries it has not seen."""
     s = np.zeros(len(y))
-    for tr, te in skf.split(X, y):
+    if groups is None:
+        splits = StratifiedKFold(n_splits=k, shuffle=True, random_state=seed).split(X, y)
+    else:
+        splits = StratifiedGroupKFold(n_splits=k, shuffle=True, random_state=seed).split(X, y, groups)
+    for tr, te in splits:
         s[te] = fit_predict(X[tr], y[tr], X[te], C)
+    return s
+
+
+def transfer_scores(Xs, ys, Xt, C, scaler_te=None, groups_s=None, groups_t=None, seed=0, k=5):
+    """Train on the source language, score the target language.
+    With groups, countries are split into k folds: the probe is trained on source-language
+    questions about the other folds' countries only, so no country is seen in both languages."""
+    if groups_s is None:
+        return fit_predict(Xs, ys, Xt, C, scaler_te)
+    countries = np.array(sorted(set(groups_s) | set(groups_t)))
+    fold = dict(zip(countries, np.random.default_rng(seed).permutation(len(countries)) % k))
+    fs, ft = np.array([fold[g] for g in groups_s]), np.array([fold[g] for g in groups_t])
+    s = np.zeros(len(Xt))
+    for f in range(k):
+        s[ft == f] = fit_predict(Xs[fs != f], ys[fs != f], Xt[ft == f], C, scaler_te)
     return s
 
 
@@ -163,6 +184,8 @@ def main():
     ap.add_argument("--layer-step", type=int, default=1)
     ap.add_argument("--n-shuffle", type=int, default=0,
                     help="optional: repeat the control at the summary layer with this many permutations")
+    ap.add_argument("--group-by-country", action="store_true",
+                    help="keep all questions about one country on the same side of every train/test split")
     ap.add_argument("--from-csv", help="only redraw the plots from an existing results CSV")
     ap.add_argument("--plot-dir", help="where to save plots (default: --run-dir)")
     args = ap.parse_args()
@@ -180,6 +203,8 @@ def main():
              for lang in ("en", "tr")}
         y = {l: d[l]["y"].astype(int) for l in d}
         ty = {l: np.array([str(i).split("-")[-1] for i in d[l]["ids"]]) for l in d}
+        gr = {l: (np.array([str(i).split("-")[0] for i in d[l]["ids"]]) if args.group_by_country else None)
+              for l in d}
         data[quant] = (y, ty)
         print(f"\n=== {quant} ===")
         for l in ("en", "tr"):
@@ -200,12 +225,14 @@ def main():
             for L in range(0, X["en"].shape[1], args.layer_step):
                 xe, xt = X["en"][:, L], X["tr"][:, L]
                 s = {
-                    "EN-CV": (cv_scores(xe, y["en"], args.C), "en"),
-                    "TR-CV": (cv_scores(xt, y["tr"], args.C), "tr"),
-                    "EN->TR": (fit_predict(xe, y["en"], xt, args.C), "tr"),
-                    "EN->TR (centered)": (fit_predict(xe, y["en"], xt, args.C,
-                                                      scaler_te=StandardScaler().fit(xt)), "tr"),
-                    "Control": (cv_scores(xt, y_ctrl, args.C), "ctrl"),
+                    "EN-CV": (cv_scores(xe, y["en"], args.C, groups=gr["en"]), "en"),
+                    "TR-CV": (cv_scores(xt, y["tr"], args.C, groups=gr["tr"]), "tr"),
+                    "EN->TR": (transfer_scores(xe, y["en"], xt, args.C,
+                                               groups_s=gr["en"], groups_t=gr["tr"]), "tr"),
+                    "EN->TR (centered)": (transfer_scores(xe, y["en"], xt, args.C,
+                                                          scaler_te=StandardScaler().fit(xt),
+                                                          groups_s=gr["en"], groups_t=gr["tr"]), "tr"),
+                    "Control": (cv_scores(xt, y_ctrl, args.C, groups=gr["tr"]), "ctrl"),
                 }
                 line = []
                 for k, (sc, l) in s.items():
@@ -217,7 +244,8 @@ def main():
                     line.append(f"{k}={w:.3f}")
                 print(f"  pos={pos} layer={L:2d} (within-type)  " + "  ".join(line))
 
-    out_csv = os.path.join(args.run_dir, f"{args.model}_probe_results.csv")
+    suffix = "_grouped" if args.group_by_country else ""
+    out_csv = os.path.join(args.run_dir, f"{args.model}_probe_results{suffix}.csv")
     with open(out_csv, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["quant", "pos", "layer", "setting", "auroc", "auroc_within_type"])
         w.writeheader()
@@ -253,7 +281,9 @@ def main():
             if args.n_shuffle > 0:
                 X_tr = np.load(os.path.join(args.run_dir, f"{args.model}_{quant}_tr.npz"))[f"h_{pos}"][:, L]
                 X_tr = X_tr.astype(np.float32)
-                null = [auroc_within(ys, cv_scores(X_tr, ys, args.C), ty["tr"])
+                g_tr = np.array([str(i).split("-")[0] for i in np.load(os.path.join(
+                    args.run_dir, f"{args.model}_{quant}_tr.npz"))["ids"]]) if args.group_by_country else None
+                null = [auroc_within(ys, cv_scores(X_tr, ys, args.C, groups=g_tr), ty["tr"])
                         for ys in (shuffle_within(y["tr"], ty["tr"], seed=1000 + i) for i in range(args.n_shuffle))]
                 tr_cv = get(quant, pos, "TR-CV", L)[0]["auroc_within_type"]
                 print(f"      Control over {args.n_shuffle} permutations: mean={np.mean(null):.3f}  "
@@ -261,7 +291,7 @@ def main():
     print("  How to read: Control should be ~0.50. If a probe does not beat the token log-prob baseline,\n"
           "  reading the hidden states adds nothing. Overlapping intervals mean the difference is not reliable.")
 
-    plot(results, args.model, args.quants, args.pos, plot_dir)
+    plot(results, args.model + suffix, args.quants, args.pos, plot_dir)
 
 
 if __name__ == "__main__":
