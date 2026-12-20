@@ -293,6 +293,7 @@ def main():
         import matplotlib
         matplotlib.use("Agg")
         import matplotlib.pyplot as plt
+        import matplotlib.ticker
         fig, axes = plt.subplots(1, len(curves), figsize=(5.5 * len(curves), 4), sharey=True, squeeze=False)
         for ax, (quant, c) in zip(axes[0], curves.items()):
             if not c:
@@ -304,6 +305,7 @@ def main():
             ax.set_xscale("log")
             ax.set_xticks(n)
             ax.set_xticklabels([str(v) for v in n])
+            ax.xaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
             ax.set_title(f"{args.model} | {quant}", fontsize=10)
             ax.set_xlabel("number of labelled Turkish answers")
         axes[0][0].set_ylabel("within-type AUROC on held-out Turkish")

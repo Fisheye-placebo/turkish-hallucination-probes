@@ -13,17 +13,25 @@ run on consumer hardware?
 1. **Turkish probes clearly beat the model's own confidence.** A probe trained on Turkish data reaches
    within-type AUROC 0.89–0.93. The model's mean token log-probability reaches 0.71–0.80.
    That is +0.11 to +0.19 in all four model/precision settings, with non-overlapping 95% intervals.
-2. **4-bit quantization does not hurt the probes.** Turkish probe scores are as high or higher at 4-bit
+   This holds when the probe is tested only on countries it has never seen.
+2. **The hidden state already contains the model's confidence, and more.** Adding the log-probability
+   to the probe gains nothing (+0.003 to +0.007, intervals include 0), while the probe beats the
+   log-probability by +0.10 to +0.18 with intervals above 0.
+3. **About 50 Turkish labels are enough.** A probe trained on 50 labelled Turkish answers already
+   beats the log-prob baseline in all four settings. Adding English data helps only below that.
+4. **4-bit quantization does not hurt the probes.** Turkish probe scores are as high or higher at 4-bit
    in both models.
-3. **English-to-Turkish transfer works, but it is not a free win.** A probe trained only on English
+5. **English-to-Turkish transfer works, but it is not a free win.** A probe trained only on English
    scores 0.69–0.85 on Turkish, well above chance. It beats the log-prob baseline in 3 of 4
    settings, but those intervals overlap with the baseline, and in one setting (1.5B, 4-bit) the
-   transferred probe is *below* the baseline. Transfer is also sensitive to which layer is used.
-4. **The signal is at the answer, not the question.** Probes on the last prompt token (before the
+   transferred probe is *below* the baseline. Transfer is also sensitive to which layer is used, and
+   its probabilities are overconfident on Turkish.
+6. **The signal is at the answer, not the question.** Probes on the last prompt token (before the
    model answers) are weaker than the log-prob baseline, and transfer there is close to chance.
 
-To my knowledge (literature check, December 2026), no published hidden-state probing study covers
-Turkish, and none tests cross-lingual transfer of such probes on 4-bit models of this size.
+Cross-lingual transfer of hidden-state hallucination probes has been studied for other languages
+(see Related work). In a literature check (December 2026) I did not find work that tests
+English-to-Turkish transfer of such probes, or that tests transfer on small 4-bit models.
 
 ---
 
@@ -131,6 +139,69 @@ What the curves show:
   the English-chosen layer rather than the best one.
 - **Control (purple)** stays between 0.42 and 0.58 across all layers.
 
+### Robustness check: unseen countries
+Each country has up to three questions (continent, capital, calling code). With ordinary
+cross-validation, a probe can be trained on the capital question about a country and tested on the
+calling-code question about the same country. It could then partly learn "the model does not know
+this country" instead of a general error signal. To rule this out, `probe.py --group-by-country`
+keeps every question about a country on the same side of each split. In the EN→TR setting, the
+probe is also never trained on English questions about the countries it is tested on in Turkish.
+
+| Model | Precision | Layer | TR baseline | TR-CV | EN→TR | Control |
+|---|---|---|---|---|---|---|
+| 1.5B | fp16 | 16 | 0.708 [0.67–0.75] | **0.889** [0.86–0.92] | 0.754 [0.71–0.80] | 0.519 [0.47–0.57] |
+| 1.5B | 4-bit | 18 | 0.773 [0.73–0.82] | **0.900** [0.87–0.93] | 0.719 [0.67–0.76] | 0.522 [0.46–0.58] |
+| 3B | fp16 | 23 | 0.797 [0.76–0.84] | **0.902** [0.87–0.93] | 0.824 [0.79–0.86] | 0.450 [0.40–0.50] |
+| 3B | 4-bit | 19 | 0.747 [0.71–0.79] | **0.924** [0.90–0.95] | 0.817 [0.78–0.85] | 0.528 [0.48–0.58] |
+
+The Turkish probe loses at most 0.012 AUROC, so the main result is not driven by country identity.
+Transfer changes by -0.03 to +0.03 (partly because a different layer is chosen) and the picture is the
+same as before: above the baseline in three settings with overlapping intervals, below it for
+1.5B 4-bit. Results: `results/*_probe_results_grouped.csv`. Plots:
+[1.5B](figures/Qwen2.5-1.5B-Instruct_grouped_probe_a.png), [3B](figures/Qwen2.5-3B-Instruct_grouped_probe_a.png).
+
+### What the probe adds beyond the model's own confidence
+`analyze.py` runs these checks on the saved runs (Turkish, unseen-country splits, layer chosen on
+English). "Combined" is a second-level logistic regression on the probe score and the log-probability.
+
+| Model | Precision | Layer | Log-prob | Probe | Combined | Probe − log-prob (paired 95% CI) |
+|---|---|---|---|---|---|---|
+| 1.5B | fp16 | 16 | 0.708 [0.67–0.75] | 0.889 [0.86–0.92] | 0.897 | +0.182 [+0.13, +0.23] |
+| 1.5B | 4-bit | 18 | 0.773 [0.73–0.82] | 0.900 [0.87–0.93] | 0.908 | +0.127 [+0.08, +0.17] |
+| 3B | fp16 | 23 | 0.797 [0.76–0.84] | 0.902 [0.87–0.93] | 0.906 | +0.105 [+0.07, +0.14] |
+| 3B | 4-bit | 19 | 0.747 [0.71–0.79] | 0.924 [0.90–0.95] | 0.928 | +0.175 [+0.13, +0.22] |
+
+- **Combined − probe** is +0.003 to +0.007 with intervals that include 0. The log-probability adds
+  nothing the hidden state does not already carry.
+- **Answer length** alone scores 0.46–0.62, so length is not the shortcut.
+- **In practice:** when the 30% of Turkish answers the probe rates riskiest are dropped, accuracy of
+  the rest rises from 0.653 to 0.881 (3B fp16) and from 0.530 to 0.736 (3B 4-bit). Dropping by
+  log-probability gives 0.783 and 0.610. The gain is small for 1.5B 4-bit, where only 29% of answers
+  are right to begin with (0.286 → 0.398 vs 0.372).
+
+**How many Turkish labels are needed.** Probes trained on n labelled Turkish answers, tested on
+Turkish answers about other countries (10 random draws each):
+
+![Learning curve, 1.5B](figures/Qwen2.5-1.5B-Instruct_grouped_learning_curve.png)
+![Learning curve, 3B](figures/Qwen2.5-3B-Instruct_grouped_learning_curve.png)
+
+With 50 labels the probe reaches 0.83–0.87 against 0.71–0.80 for the log-probability on the same
+test answers, in all four settings. With 25 labels it is clearly ahead in three; for 3B 4-bit the gap
+(0.761 vs 0.748) is within the spread of the draws. Adding all English data helps mainly at 25 labels
+(most for 3B 4-bit: 0.761 → 0.815) and changes little from 100 labels on.
+At 200 labels few test answers remain after removing the training countries, so those points are noisier.
+
+**Calibration.** The English-trained probe ranks Turkish answers well but is overconfident on them:
+its mean predicted probability of a correct answer is 0.12–0.21 above the real Turkish accuracy
+(ECE 0.18–0.25, against 0.05–0.08 for a probe trained on Turkish). A few Turkish labels to
+recalibrate would be needed before using its probabilities.
+
+**Regularization.** The Turkish probe barely changes with C (at most 0.02 apart for C = 0.005–0.5).
+English-to-Turkish transfer is better with stronger regularization (C = 0.005: +0.01 to +0.06).
+The main tables keep C = 0.05, fixed before any results; choosing C by its Turkish score would tune on the test set.
+
+Results: `results/*_grouped_analysis.csv`.
+
 ### Last prompt token (before the answer)
 | Model | Precision | Layer | TR baseline | TR-CV | EN→TR |
 |---|---|---|---|---|---|
@@ -174,8 +245,11 @@ English. Plots: [1.5B](figures/Qwen2.5-1.5B-Instruct_probe_q.png), [3B](figures/
 - Marks & Tegmark, 2023. [The Geometry of Truth](https://arxiv.org/abs/2310.06824)
 - Proskurina et al., 2024. [When Quantization Affects Confidence of Large Language Models?](https://aclanthology.org/2024.findings-naacl.124) (Findings of NAACL)
 
-Multilingual hallucination benchmarks for Turkish exist, but I did not find work that probes
-hidden states in Turkish.
+- Alvi et al., 2026. [MultiHaluDet: Multilingual Hallucination Detection via LLM Hidden State Probing](https://aclanthology.org/2026.mellm-1.6/) (MeLLM workshop). Cross-lingual hidden-state probing for French, Bangla and Amharic.
+- [arXiv:2601.16766](https://arxiv.org/abs/2601.16766), 2026. Whether hallucination detectors suffer from a low-resource effect; tests detectors in English, German, Hindi, Bengali and Urdu, with 7B–70B models.
+
+Turkish hallucination benchmarks and detectors exist (e.g. HalluVerse25, Turk-LettuceDetect), but they
+work on the generated text, not on the model's hidden states, and they do not test transfer from English.
 
 ---
 
@@ -202,6 +276,16 @@ python relabel.py --run-dir runs
 # 3. Probes, summary table and plots
 python probe.py --run-dir runs --model Qwen2.5-1.5B-Instruct --quants fp16 4bit
 python probe.py --run-dir runs --model Qwen2.5-3B-Instruct --quants fp16 4bit
+
+# 4. Optional: the same with all questions about a country kept in one fold
+python probe.py --run-dir runs --model Qwen2.5-3B-Instruct --group-by-country
+
+# 5. Extra checks: combined probe, length, AUPRC, coverage, label curve, C, calibration
+python analyze.py --run-dir runs --model Qwen2.5-3B-Instruct --group-by-country
+
+# Tests for the labelling rules
+pip install pytest
+python -m pytest tests
 ```
 
 The hidden-state files (`runs/*.npz`) are not in the repo because they are large; step 1 recreates
@@ -214,6 +298,8 @@ them. To rebuild the question set from source:
 collect.py         run the model, label answers, save hidden states
 relabel.py         re-apply the labelling rules to saved runs
 probe.py           train probes, print the summary, draw plots
+analyze.py         extra checks on saved runs (combined probe, label curve, calibration, ...)
+tests/             tests for the labelling rules
 build_dataset.py   build the question set from mledoze/countries
 data/              questions.jsonl.gz (ODbL)
 results/           per-layer results (*.csv) and every model answer (generations/*.jsonl)
