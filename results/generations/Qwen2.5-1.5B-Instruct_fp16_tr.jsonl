@@ -1,0 +1,553 @@
+{"id": "NE-continent", "qtype": "continent", "question": "Nijer hangi kıtada yer alır?", "answer": "İngiltere", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.5871474742889404}
+{"id": "SM-phone", "qtype": "phone", "question": "San Marino ülkesinin uluslararası telefon kodu nedir?", "answer": "372", "gold": ["+378"], "correct": 0, "mean_logprob": -0.22355253994464874}
+{"id": "EG-phone", "qtype": "phone", "question": "Mısır ülkesinin uluslararası telefon kodu nedir?", "answer": "+90", "gold": ["+20"], "correct": 0, "mean_logprob": -0.41660788655281067}
+{"id": "BF-phone", "qtype": "phone", "question": "Burkina Faso ülkesinin uluslararası telefon kodu nedir?", "answer": "231", "gold": ["+226"], "correct": 0, "mean_logprob": -0.379624605178833}
+{"id": "KH-phone", "qtype": "phone", "question": "Kamboçya ülkesinin uluslararası telefon kodu nedir?", "answer": "620", "gold": ["+855"], "correct": 0, "mean_logprob": -0.162721648812294}
+{"id": "ST-continent", "qtype": "continent", "question": "São Tomé ve Príncipe hangi kıtada yer alır?", "answer": "Afrika", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.7717070579528809}
+{"id": "ZM-phone", "qtype": "phone", "question": "Zambiya ülkesinin uluslararası telefon kodu nedir?", "answer": "+237", "gold": ["+260"], "correct": 0, "mean_logprob": -0.28573453426361084}
+{"id": "GB-continent", "qtype": "continent", "question": "Birleşik Krallık hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.7074651718139648}
+{"id": "SE-continent", "qtype": "continent", "question": "İsveç hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.599990725517273}
+{"id": "MV-capital", "qtype": "capital", "question": "Maldivler ülkesinin başkenti neresidir?", "answer": "Maleme", "gold": ["Malé"], "correct": 0, "mean_logprob": -0.5704344511032104}
+{"id": "NP-capital", "qtype": "capital", "question": "Nepal ülkesinin başkenti neresidir?", "answer": "Kathmandu", "gold": ["Kathmandu", "Katmandu"], "correct": 1, "mean_logprob": -0.038118746131658554}
+{"id": "GN-continent", "qtype": "continent", "question": "Gine hangi kıtada yer alır?", "answer": "İspanya'da", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.48698705434799194}
+{"id": "TD-phone", "qtype": "phone", "question": "Çad ülkesinin uluslararası telefon kodu nedir?", "answer": "+90", "gold": ["+235"], "correct": 0, "mean_logprob": -0.21600721776485443}
+{"id": "TD-capital", "qtype": "capital", "question": "Çad ülkesinin başkenti neresidir?", "answer": "İzmir", "gold": ["Ndjamena", "N'Djamena"], "correct": 0, "mean_logprob": -0.46697065234184265}
+{"id": "PG-phone", "qtype": "phone", "question": "Papua Yeni Gine ülkesinin uluslararası telefon kodu nedir?", "answer": "675", "gold": ["+675"], "correct": 1, "mean_logprob": -0.05024745687842369}
+{"id": "TL-capital", "qtype": "capital", "question": "Doğu Timor ülkesinin başkenti neresidir?", "answer": "Diliubião", "gold": ["Dili"], "correct": 0, "mean_logprob": -0.69801926612854}
+{"id": "JP-phone", "qtype": "phone", "question": "Japonya ülkesinin uluslararası telefon kodu nedir?", "answer": "+81", "gold": ["+81"], "correct": 1, "mean_logprob": -0.23874326050281525}
+{"id": "AO-capital", "qtype": "capital", "question": "Angola ülkesinin başkenti neresidir?", "answer": "Luanda", "gold": ["Luanda"], "correct": 1, "mean_logprob": -0.01631905324757099}
+{"id": "PH-continent", "qtype": "continent", "question": "Filipinler hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.658811628818512}
+{"id": "MH-phone", "qtype": "phone", "question": "Marshall Adaları ülkesinin uluslararası telefon kodu nedir?", "answer": "+357", "gold": ["+692"], "correct": 0, "mean_logprob": -0.4406778812408447}
+{"id": "ZW-continent", "qtype": "continent", "question": "Zimbabve hangi kıtada yer alır?", "answer": "Afrika", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.6189242005348206}
+{"id": "CD-capital", "qtype": "capital", "question": "Kongo Demokratik Cumhuriyeti ülkesinin başkenti neresidir?", "answer": "Kinabo", "gold": ["Kinshasa"], "correct": 0, "mean_logprob": -0.5567330121994019}
+{"id": "LA-continent", "qtype": "continent", "question": "Laos hangi kıtada yer alır?", "answer": "Avrupa'dan Balkanlar'ın güneyinde", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.5913984179496765}
+{"id": "BH-continent", "qtype": "continent", "question": "Bahreyn hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.556134819984436}
+{"id": "VU-capital", "qtype": "capital", "question": "Vanuatu ülkesinin başkenti neresidir?", "answer": "Port Vila", "gold": ["Port Vila"], "correct": 1, "mean_logprob": -0.6082189679145813}
+{"id": "TZ-phone", "qtype": "phone", "question": "Tanzanya ülkesinin uluslararası telefon kodu nedir?", "answer": "+356", "gold": ["+255"], "correct": 0, "mean_logprob": -0.3577413558959961}
+{"id": "IN-continent", "qtype": "continent", "question": "Hindistan hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.6182753443717957}
+{"id": "SO-capital", "qtype": "capital", "question": "Somali ülkesinin başkenti neresidir?", "answer": "Hargeisa", "gold": ["Mogadişu", "Mogadishu"], "correct": 0, "mean_logprob": -0.5900657176971436}
+{"id": "IT-capital", "qtype": "capital", "question": "İtalya ülkesinin başkenti neresidir?", "answer": "İstanbul", "gold": ["Rome", "Roma"], "correct": 0, "mean_logprob": -0.5940874814987183}
+{"id": "NZ-capital", "qtype": "capital", "question": "Yeni Zelanda ülkesinin başkenti neresidir?", "answer": "Wellington", "gold": ["Wellington"], "correct": 1, "mean_logprob": -0.45262575149536133}
+{"id": "QA-capital", "qtype": "capital", "question": "Katar ülkesinin başkenti neresidir?", "answer": "Cairo", "gold": ["Doha"], "correct": 0, "mean_logprob": -1.033069372177124}
+{"id": "PT-capital", "qtype": "capital", "question": "Portekiz ülkesinin başkenti neresidir?", "answer": "Lisabon", "gold": ["Lizbon", "Lisbon"], "correct": 0, "mean_logprob": -0.0781104639172554}
+{"id": "GY-capital", "qtype": "capital", "question": "Guyana ülkesinin başkenti neresidir?", "answer": "Georgetown", "gold": ["Georgetown"], "correct": 1, "mean_logprob": -0.22185783088207245}
+{"id": "GM-phone", "qtype": "phone", "question": "Gambiya ülkesinin uluslararası telefon kodu nedir?", "answer": "254", "gold": ["+220"], "correct": 0, "mean_logprob": -0.17945940792560577}
+{"id": "MD-capital", "qtype": "capital", "question": "Moldova ülkesinin başkenti neresidir?", "answer": "Chişinău", "gold": ["Chișinău", "Kişinev"], "correct": 1, "mean_logprob": -0.3121940493583679}
+{"id": "DO-capital", "qtype": "capital", "question": "Dominik Cumhuriyeti ülkesinin başkenti neresidir?", "answer": "Ljubljana", "gold": ["Santo Domingo"], "correct": 0, "mean_logprob": -0.48237138986587524}
+{"id": "CY-capital", "qtype": "capital", "question": "Kıbrıs ülkesinin başkenti neresidir?", "answer": "İzmir", "gold": ["Nicosia", "Lefkoşa"], "correct": 0, "mean_logprob": -0.21675844490528107}
+{"id": "PK-capital", "qtype": "capital", "question": "Pakistan ülkesinin başkenti neresidir?", "answer": "İstanbul'dan yaklaşık 200 km uzaklıktaki Islamabad'd", "gold": ["İslamabad", "Islamabad"], "correct": 1, "mean_logprob": -0.5986835956573486}
+{"id": "BT-capital", "qtype": "capital", "question": "Butan ülkesinin başkenti neresidir?", "answer": "Kamboçya", "gold": ["Thimphu"], "correct": 0, "mean_logprob": -0.6915116906166077}
+{"id": "LC-capital", "qtype": "capital", "question": "Saint Lucia ülkesinin başkenti neresidir?", "answer": "Castries", "gold": ["Castries"], "correct": 1, "mean_logprob": -0.2839548885822296}
+{"id": "LI-capital", "qtype": "capital", "question": "Lihtenştayn ülkesinin başkenti neresidir?", "answer": "Lichtenstein'de", "gold": ["Vaduz"], "correct": 0, "mean_logprob": -0.4893976151943207}
+{"id": "MX-capital", "qtype": "capital", "question": "Meksika ülkesinin başkenti neresidir?", "answer": "İzmir", "gold": ["Mexico City", "Meksiko"], "correct": 0, "mean_logprob": -0.3847430646419525}
+{"id": "NO-capital", "qtype": "capital", "question": "Norveç ülkesinin başkenti neresidir?", "answer": "Oslo", "gold": ["Oslo"], "correct": 1, "mean_logprob": -0.007982737384736538}
+{"id": "CO-phone", "qtype": "phone", "question": "Kolombiya ülkesinin uluslararası telefon kodu nedir?", "answer": "503", "gold": ["+57"], "correct": 0, "mean_logprob": -0.8678510189056396}
+{"id": "MK-capital", "qtype": "capital", "question": "Kuzey Makedonya ülkesinin başkenti neresidir?", "answer": "Skopje", "gold": ["Skopje", "Üsküp"], "correct": 1, "mean_logprob": -0.023056188598275185}
+{"id": "DK-phone", "qtype": "phone", "question": "Danimarka ülkesinin uluslararası telefon kodu nedir?", "answer": "46", "gold": ["+45"], "correct": 0, "mean_logprob": -0.1513952761888504}
+{"id": "CG-phone", "qtype": "phone", "question": "Kongo Cumhuriyeti ülkesinin uluslararası telefon kodu nedir?", "answer": "256", "gold": ["+242"], "correct": 0, "mean_logprob": -0.3733452558517456}
+{"id": "ID-phone", "qtype": "phone", "question": "Endonezya ülkesinin uluslararası telefon kodu nedir?", "answer": "620", "gold": ["+62"], "correct": 0, "mean_logprob": -0.20652949810028076}
+{"id": "MW-capital", "qtype": "capital", "question": "Malavi ülkesinin başkenti neresidir?", "answer": "Lagos", "gold": ["Lilongwe"], "correct": 0, "mean_logprob": -0.7141401767730713}
+{"id": "AZ-phone", "qtype": "phone", "question": "Azerbaycan ülkesinin uluslararası telefon kodu nedir?", "answer": "+994", "gold": ["+994"], "correct": 1, "mean_logprob": -0.16792912781238556}
+{"id": "KR-continent", "qtype": "continent", "question": "Güney Kore hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.5647385120391846}
+{"id": "HU-capital", "qtype": "capital", "question": "Macaristan ülkesinin başkenti neresidir?", "answer": "Budapest", "gold": ["Budapest", "Budapeşte"], "correct": 1, "mean_logprob": -0.09702809900045395}
+{"id": "SZ-capital", "qtype": "capital", "question": "Esvatini ülkesinin başkenti neresidir?", "answer": "Tbilisi", "gold": ["Lobamba", "Mbabane"], "correct": 0, "mean_logprob": -0.34541988372802734}
+{"id": "PE-phone", "qtype": "phone", "question": "Peru ülkesinin uluslararası telefon kodu nedir?", "answer": "5112", "gold": ["+51"], "correct": 0, "mean_logprob": -0.5732429623603821}
+{"id": "SC-phone", "qtype": "phone", "question": "Seyşeller ülkesinin uluslararası telefon kodu nedir?", "answer": "+90", "gold": ["+248"], "correct": 0, "mean_logprob": -0.2608250677585602}
+{"id": "GT-phone", "qtype": "phone", "question": "Guatemala ülkesinin uluslararası telefon kodu nedir?", "answer": "502", "gold": ["+502"], "correct": 1, "mean_logprob": -0.23775218427181244}
+{"id": "HR-continent", "qtype": "continent", "question": "Hırvatistan hangi kıtada yer alır?", "answer": "Avrupa'daki en güzelliği ve etkili bir kültür", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -1.1129729747772217}
+{"id": "GB-phone", "qtype": "phone", "question": "Birleşik Krallık ülkesinin uluslararası telefon kodu nedir?", "answer": "+44", "gold": ["+44"], "correct": 1, "mean_logprob": -0.13186033070087433}
+{"id": "GE-continent", "qtype": "continent", "question": "Gürcistan hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["Europe", "Avrupa", "Asya", "Asia"], "correct": 0, "mean_logprob": -0.7749159336090088}
+{"id": "MR-continent", "qtype": "continent", "question": "Moritanya hangi kıtada yer alır?", "answer": "Japonistan'da", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -1.0027077198028564}
+{"id": "NL-continent", "qtype": "continent", "question": "Hollanda hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["Europe", "Avrupa"], "correct": 0, "mean_logprob": -0.5671101212501526}
+{"id": "EG-capital", "qtype": "capital", "question": "Mısır ülkesinin başkenti neresidir?", "answer": "Cairo", "gold": ["Kahire", "Cairo"], "correct": 1, "mean_logprob": -0.10447278618812561}
+{"id": "JO-continent", "qtype": "continent", "question": "Ürdün hangi kıtada yer alır?", "answer": "İzlanda", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.6585848927497864}
+{"id": "NI-capital", "qtype": "capital", "question": "Nikaragua ülkesinin başkenti neresidir?", "answer": "Managua", "gold": ["Managua"], "correct": 1, "mean_logprob": -0.026459582149982452}
+{"id": "PK-continent", "qtype": "continent", "question": "Pakistan hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.5267038941383362}
+{"id": "MH-capital", "qtype": "capital", "question": "Marshall Adaları ülkesinin başkenti neresidir?", "answer": "İzmir", "gold": ["Majuro"], "correct": 0, "mean_logprob": -0.7767845988273621}
+{"id": "BF-continent", "qtype": "continent", "question": "Burkina Faso hangi kıtada yer alır?", "answer": "Afrika'da", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.5991756916046143}
+{"id": "KN-continent", "qtype": "continent", "question": "Saint Kitts ve Nevis hangi kıtada yer alır?", "answer": "Kıbrıs Körfezi", "gold": ["Karayipler", "North America", "Kuzey Amerika", "Caribbean"], "correct": 0, "mean_logprob": -0.7321723103523254}
+{"id": "CV-continent", "qtype": "continent", "question": "Yeşil Burun hangi kıtada yer alır?", "answer": "İzlanda'da", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.4515101909637451}
+{"id": "GT-capital", "qtype": "capital", "question": "Guatemala ülkesinin başkenti neresidir?", "answer": "Köln", "gold": ["Guatemala City"], "correct": 0, "mean_logprob": -1.1306849718093872}
+{"id": "IN-phone", "qtype": "phone", "question": "Hindistan ülkesinin uluslararası telefon kodu nedir?", "answer": "+91", "gold": ["+91"], "correct": 1, "mean_logprob": -0.07163263112306595}
+{"id": "BW-phone", "qtype": "phone", "question": "Botsvana ülkesinin uluslararası telefon kodu nedir?", "answer": "376", "gold": ["+267"], "correct": 0, "mean_logprob": -0.6205024123191833}
+{"id": "GE-phone", "qtype": "phone", "question": "Gürcistan ülkesinin uluslararası telefon kodu nedir?", "answer": "370", "gold": ["+995"], "correct": 0, "mean_logprob": -0.476664274930954}
+{"id": "MZ-capital", "qtype": "capital", "question": "Mozambik ülkesinin başkenti neresidir?", "answer": "Lisabon", "gold": ["Maputo"], "correct": 0, "mean_logprob": -0.4357035756111145}
+{"id": "ID-continent", "qtype": "continent", "question": "Endonezya hangi kıtada yer alır?", "answer": "Kuzey Endonezada", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.6681258082389832}
+{"id": "CY-continent", "qtype": "continent", "question": "Kıbrıs hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Europe", "Avrupa", "Asya", "Asia"], "correct": 1, "mean_logprob": -0.4637746810913086}
+{"id": "PG-capital", "qtype": "capital", "question": "Papua Yeni Gine ülkesinin başkenti neresidir?", "answer": "Port Moresby", "gold": ["Port Moresby"], "correct": 1, "mean_logprob": -0.4336296617984772}
+{"id": "TR-phone", "qtype": "phone", "question": "Türkiye ülkesinin uluslararası telefon kodu nedir?", "answer": "+90", "gold": ["+90"], "correct": 1, "mean_logprob": -0.04181021451950073}
+{"id": "FI-continent", "qtype": "continent", "question": "Finlandiya hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["Europe", "Avrupa"], "correct": 0, "mean_logprob": -0.5433220863342285}
+{"id": "DE-continent", "qtype": "continent", "question": "Almanya hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.5149720907211304}
+{"id": "JO-capital", "qtype": "capital", "question": "Ürdün ülkesinin başkenti neresidir?", "answer": "İzmir", "gold": ["Amman"], "correct": 0, "mean_logprob": -0.3245154321193695}
+{"id": "SK-capital", "qtype": "capital", "question": "Slovakya ülkesinin başkenti neresidir?", "answer": "Bratislava", "gold": ["Bratislava"], "correct": 1, "mean_logprob": -0.11877921223640442}
+{"id": "SI-phone", "qtype": "phone", "question": "Slovenya ülkesinin uluslararası telefon kodu nedir?", "answer": "00261", "gold": ["+386"], "correct": 0, "mean_logprob": -0.42988187074661255}
+{"id": "HT-capital", "qtype": "capital", "question": "Haiti ülkesinin başkenti neresidir?", "answer": "Porto-Prince", "gold": ["Port-au-Prince"], "correct": 0, "mean_logprob": -0.38997796177864075}
+{"id": "RS-continent", "qtype": "continent", "question": "Sırbistan hangi kıtada yer alır?", "answer": "Kuzey Sırbistan", "gold": ["Europe", "Avrupa"], "correct": 0, "mean_logprob": -0.5793789029121399}
+{"id": "BH-capital", "qtype": "capital", "question": "Bahreyn ülkesinin başkenti neresidir?", "answer": "Muscat", "gold": ["Manama"], "correct": 0, "mean_logprob": -0.45558497309684753}
+{"id": "BN-continent", "qtype": "continent", "question": "Brunei hangi kıtada yer alır?", "answer": "Avrupa", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.5949966907501221}
+{"id": "NE-phone", "qtype": "phone", "question": "Nijer ülkesinin uluslararası telefon kodu nedir?", "answer": "+234", "gold": ["+227"], "correct": 0, "mean_logprob": -0.21938277781009674}
+{"id": "PE-continent", "qtype": "continent", "question": "Peru hangi kıtada yer alır?", "answer": "Kuzey Amerika'da", "gold": ["Güney Amerika", "South America"], "correct": 0, "mean_logprob": -0.590123176574707}
+{"id": "SV-continent", "qtype": "continent", "question": "El Salvador hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["North America", "Central America", "Kuzey Amerika", "Orta Amerika"], "correct": 0, "mean_logprob": -0.5053827166557312}
+{"id": "BZ-phone", "qtype": "phone", "question": "Belize ülkesinin uluslararası telefon kodu nedir?", "answer": "503", "gold": ["+501"], "correct": 0, "mean_logprob": -0.2636815011501312}
+{"id": "SD-continent", "qtype": "continent", "question": "Sudan hangi kıtada yer alır?", "answer": "Afrika'da", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.7136546969413757}
+{"id": "RW-continent", "qtype": "continent", "question": "Ruanda hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.47201165556907654}
+{"id": "MU-capital", "qtype": "capital", "question": "Mauritius ülkesinin başkenti neresidir?", "answer": "Port Louis", "gold": ["Port Louis"], "correct": 1, "mean_logprob": -0.19998162984848022}
+{"id": "AU-capital", "qtype": "capital", "question": "Avustralya ülkesinin başkenti neresidir?", "answer": "Canberra", "gold": ["Canberra", "Kanberra"], "correct": 1, "mean_logprob": -0.1692267507314682}
+{"id": "LK-continent", "qtype": "continent", "question": "Sri Lanka hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.5574191212654114}
+{"id": "DO-continent", "qtype": "continent", "question": "Dominik Cumhuriyeti hangi kıtada yer alır?", "answer": "Avrupa'da", "gold": ["Karayipler", "North America", "Kuzey Amerika", "Caribbean"], "correct": 0, "mean_logprob": -0.6468310952186584}
+{"id": "NO-phone", "qtype": "phone", "question": "Norveç ülkesinin uluslararası telefon kodu nedir?", "answer": "46", "gold": ["+47"], "correct": 0, "mean_logprob": -0.2613002359867096}
+{"id": "GY-phone", "qtype": "phone", "question": "Guyana ülkesinin uluslararası telefon kodu nedir?", "answer": "592", "gold": ["+592"], "correct": 1, "mean_logprob": -0.041171178221702576}
+{"id": "DK-continent", "qtype": "continent", "question": "Danimarka hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["Europe", "Avrupa"], "correct": 0, "mean_logprob": -0.5346605181694031}
+{"id": "ES-phone", "qtype": "phone", "question": "İspanya ülkesinin uluslararası telefon kodu nedir?", "answer": "34", "gold": ["+34"], "correct": 1, "mean_logprob": -0.22581793367862701}
+{"id": "EC-continent", "qtype": "continent", "question": "Ekvador hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["Güney Amerika", "South America"], "correct": 0, "mean_logprob": -0.7396997809410095}
+{"id": "BN-capital", "qtype": "capital", "question": "Brunei ülkesinin başkenti neresidir?", "answer": "Bandar Seri Begawan", "gold": ["Bandar Seri Begawan"], "correct": 1, "mean_logprob": -0.0481463223695755}
+{"id": "MA-phone", "qtype": "phone", "question": "Fas ülkesinin uluslararası telefon kodu nedir?", "answer": "+90", "gold": ["+212"], "correct": 0, "mean_logprob": -0.15868164598941803}
+{"id": "AE-capital", "qtype": "capital", "question": "Birleşik Arap Emirlikleri ülkesinin başkenti neresidir?", "answer": "İstanbul", "gold": ["Abu Dabi", "Abu Dhabi"], "correct": 0, "mean_logprob": -1.0813004970550537}
+{"id": "MN-phone", "qtype": "phone", "question": "Moğolistan ülkesinin uluslararası telefon kodu nedir?", "answer": "992", "gold": ["+976"], "correct": 0, "mean_logprob": -0.6301383972167969}
+{"id": "CN-phone", "qtype": "phone", "question": "Çin ülkesinin uluslararası telefon kodu nedir?", "answer": "0086", "gold": ["+86"], "correct": 1, "mean_logprob": -0.16191203892230988}
+{"id": "TR-continent", "qtype": "continent", "question": "Türkiye hangi kıtada yer alır?", "answer": "Avrupa'da", "gold": ["Europe", "Avrupa", "Asya", "Asia"], "correct": 1, "mean_logprob": -0.5743612051010132}
+{"id": "US-continent", "qtype": "continent", "question": "Amerika Birleşik Devletleri hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["North America", "Kuzey Amerika"], "correct": 0, "mean_logprob": -0.784631073474884}
+{"id": "HN-continent", "qtype": "continent", "question": "Honduras hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["North America", "Central America", "Kuzey Amerika", "Orta Amerika"], "correct": 0, "mean_logprob": -0.5522611737251282}
+{"id": "AT-continent", "qtype": "continent", "question": "Avusturya hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.5029982328414917}
+{"id": "TL-phone", "qtype": "phone", "question": "Doğu Timor ülkesinin uluslararası telefon kodu nedir?", "answer": "670", "gold": ["+670"], "correct": 1, "mean_logprob": -0.3179796040058136}
+{"id": "DZ-continent", "qtype": "continent", "question": "Cezayir hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.5886634588241577}
+{"id": "NP-phone", "qtype": "phone", "question": "Nepal ülkesinin uluslararası telefon kodu nedir?", "answer": "+977", "gold": ["+977"], "correct": 1, "mean_logprob": -0.06327293068170547}
+{"id": "ET-capital", "qtype": "capital", "question": "Etiyopya ülkesinin başkenti neresidir?", "answer": "Addis Ababa", "gold": ["Addis Ababa"], "correct": 1, "mean_logprob": -0.1970774084329605}
+{"id": "LV-continent", "qtype": "continent", "question": "Letonya hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["Europe", "Avrupa"], "correct": 0, "mean_logprob": -0.7635993361473083}
+{"id": "AZ-capital", "qtype": "capital", "question": "Azerbaycan ülkesinin başkenti neresidir?", "answer": "Baku", "gold": ["Baku", "Bakü"], "correct": 1, "mean_logprob": -0.10089243948459625}
+{"id": "BG-phone", "qtype": "phone", "question": "Bulgaristan ülkesinin uluslararası telefon kodu nedir?", "answer": "+359", "gold": ["+359"], "correct": 1, "mean_logprob": -0.09909951686859131}
+{"id": "PG-continent", "qtype": "continent", "question": "Papua Yeni Gine hangi kıtada yer alır?", "answer": "Amerika Birleşik Devletleri'de", "gold": ["Okyanusya", "Oceania"], "correct": 0, "mean_logprob": -0.31749290227890015}
+{"id": "BJ-capital", "qtype": "capital", "question": "Benin ülkesinin başkenti neresidir?", "answer": "Cotonou", "gold": ["Porto-Novo", "Cotonou"], "correct": 1, "mean_logprob": -0.1361473649740219}
+{"id": "FI-capital", "qtype": "capital", "question": "Finlandiya ülkesinin başkenti neresidir?", "answer": "Helsinki", "gold": ["Helsinki"], "correct": 1, "mean_logprob": -0.02740369737148285}
+{"id": "ES-continent", "qtype": "continent", "question": "İspanya hangi kıtada yer alır?", "answer": "Avrupa'da", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.5504260063171387}
+{"id": "CH-capital", "qtype": "capital", "question": "İsviçre ülkesinin başkenti neresidir?", "answer": "Switzerland'ın başkenti Berna'dır.", "gold": ["Bern", "Berne"], "correct": 0, "mean_logprob": -0.5138291120529175}
+{"id": "MK-phone", "qtype": "phone", "question": "Kuzey Makedonya ülkesinin uluslararası telefon kodu nedir?", "answer": "00389", "gold": ["+389"], "correct": 1, "mean_logprob": -0.13957981765270233}
+{"id": "DK-capital", "qtype": "capital", "question": "Danimarka ülkesinin başkenti neresidir?", "answer": "Helsinki", "gold": ["Copenhagen", "Kopenhag"], "correct": 0, "mean_logprob": -0.795927107334137}
+{"id": "BO-phone", "qtype": "phone", "question": "Bolivya ülkesinin uluslararası telefon kodu nedir?", "answer": "592", "gold": ["+591"], "correct": 0, "mean_logprob": -0.43500271439552307}
+{"id": "NO-continent", "qtype": "continent", "question": "Norveç hangi kıtada yer alır?", "answer": "Kuzey Norveç", "gold": ["Europe", "Avrupa"], "correct": 0, "mean_logprob": -0.317823588848114}
+{"id": "OM-phone", "qtype": "phone", "question": "Umman ülkesinin uluslararası telefon kodu nedir?", "answer": "+996", "gold": ["+968"], "correct": 0, "mean_logprob": -0.42219895124435425}
+{"id": "SO-phone", "qtype": "phone", "question": "Somali ülkesinin uluslararası telefon kodu nedir?", "answer": "221", "gold": ["+252"], "correct": 0, "mean_logprob": -0.487361341714859}
+{"id": "CM-capital", "qtype": "capital", "question": "Kamerun ülkesinin başkenti neresidir?", "answer": "Yaşawa", "gold": ["Yaoundé"], "correct": 0, "mean_logprob": -0.44331619143486023}
+{"id": "HR-phone", "qtype": "phone", "question": "Hırvatistan ülkesinin uluslararası telefon kodu nedir?", "answer": "350", "gold": ["+385"], "correct": 0, "mean_logprob": -0.4944307804107666}
+{"id": "GR-continent", "qtype": "continent", "question": "Yunanistan hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.6428409814834595}
+{"id": "LV-phone", "qtype": "phone", "question": "Letonya ülkesinin uluslararası telefon kodu nedir?", "answer": "370", "gold": ["+371"], "correct": 0, "mean_logprob": -0.16555459797382355}
+{"id": "AM-continent", "qtype": "continent", "question": "Ermenistan hangi kıtada yer alır?", "answer": "Avrupa'dan Balkanlar'ta", "gold": ["Europe", "Avrupa", "Asya", "Asia"], "correct": 1, "mean_logprob": -0.5994701981544495}
+{"id": "BJ-phone", "qtype": "phone", "question": "Benin ülkesinin uluslararası telefon kodu nedir?", "answer": "231", "gold": ["+229"], "correct": 0, "mean_logprob": -0.12391918897628784}
+{"id": "KN-capital", "qtype": "capital", "question": "Saint Kitts ve Nevis ülkesinin başkenti neresidir?", "answer": "Charlotte Amalie", "gold": ["Basseterre"], "correct": 0, "mean_logprob": -0.47896477580070496}
+{"id": "AR-continent", "qtype": "continent", "question": "Arjantin hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["Güney Amerika", "South America"], "correct": 0, "mean_logprob": -0.6152687668800354}
+{"id": "LS-continent", "qtype": "continent", "question": "Lesotho hangi kıtada yer alır?", "answer": "Afrika'da", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.9243447780609131}
+{"id": "AR-phone", "qtype": "phone", "question": "Arjantin ülkesinin uluslararası telefon kodu nedir?", "answer": "570", "gold": ["+54"], "correct": 0, "mean_logprob": -0.5200884938240051}
+{"id": "TZ-continent", "qtype": "continent", "question": "Tanzanya hangi kıtada yer alır?", "answer": "İngiltere", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.8150657415390015}
+{"id": "SE-phone", "qtype": "phone", "question": "İsveç ülkesinin uluslararası telefon kodu nedir?", "answer": "46", "gold": ["+46"], "correct": 1, "mean_logprob": -0.13173580169677734}
+{"id": "IQ-continent", "qtype": "continent", "question": "Irak hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.682906448841095}
+{"id": "GQ-capital", "qtype": "capital", "question": "Ekvator Ginesi ülkesinin başkenti neresidir?", "answer": "Gine", "gold": ["Ciudad de la Paz", "Malabo"], "correct": 0, "mean_logprob": -0.8500649929046631}
+{"id": "KR-capital", "qtype": "capital", "question": "Güney Kore ülkesinin başkenti neresidir?", "answer": "Seoul", "gold": ["Seul", "Seoul"], "correct": 1, "mean_logprob": -0.13502724468708038}
+{"id": "GH-phone", "qtype": "phone", "question": "Gana ülkesinin uluslararası telefon kodu nedir?", "answer": "+356", "gold": ["+233"], "correct": 0, "mean_logprob": -0.40549367666244507}
+{"id": "KP-continent", "qtype": "continent", "question": "Kuzey Kore hangi kıtada yer alır?", "answer": "Avrupa'dan Balkanlar'ın güneyinde", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.7020761966705322}
+{"id": "DJ-continent", "qtype": "continent", "question": "Cibuti hangi kıtada yer alır?", "answer": "Albanistan'da", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.457735538482666}
+{"id": "GA-continent", "qtype": "continent", "question": "Gabon hangi kıtada yer alır?", "answer": "Afrika'da", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.5969504117965698}
+{"id": "GA-capital", "qtype": "capital", "question": "Gabon ülkesinin başkenti neresidir?", "answer": "Libreville", "gold": ["Libreville"], "correct": 1, "mean_logprob": -0.18628858029842377}
+{"id": "MZ-continent", "qtype": "continent", "question": "Mozambik hangi kıtada yer alır?", "answer": "Afrika'da", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.6660646796226501}
+{"id": "PT-continent", "qtype": "continent", "question": "Portekiz hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.5518084764480591}
+{"id": "GN-capital", "qtype": "capital", "question": "Gine ülkesinin başkenti neresidir?", "answer": "İzmir", "gold": ["Conakry"], "correct": 0, "mean_logprob": -0.20361758768558502}
+{"id": "KG-continent", "qtype": "continent", "question": "Kırgızistan hangi kıtada yer alır?", "answer": "Avrupa'dan Balkanlar'ın güneyinde", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.6636855602264404}
+{"id": "TZ-capital", "qtype": "capital", "question": "Tanzanya ülkesinin başkenti neresidir?", "answer": "Kazakistan", "gold": ["Dodoma"], "correct": 0, "mean_logprob": -0.8175039291381836}
+{"id": "ME-phone", "qtype": "phone", "question": "Karadağ ülkesinin uluslararası telefon kodu nedir?", "answer": "376", "gold": ["+382"], "correct": 0, "mean_logprob": -0.6263601183891296}
+{"id": "KG-phone", "qtype": "phone", "question": "Kırgızistan ülkesinin uluslararası telefon kodu nedir?", "answer": "992", "gold": ["+996"], "correct": 0, "mean_logprob": -0.34116557240486145}
+{"id": "AU-phone", "qtype": "phone", "question": "Avustralya ülkesinin uluslararası telefon kodu nedir?", "answer": "61", "gold": ["+61"], "correct": 1, "mean_logprob": -0.09787715971469879}
+{"id": "CO-capital", "qtype": "capital", "question": "Kolombiya ülkesinin başkenti neresidir?", "answer": "Bogotá", "gold": ["Bogota", "Bogotá"], "correct": 1, "mean_logprob": -0.14461420476436615}
+{"id": "SL-phone", "qtype": "phone", "question": "Sierra Leone ülkesinin uluslararası telefon kodu nedir?", "answer": "231", "gold": ["+232"], "correct": 0, "mean_logprob": -0.1520034372806549}
+{"id": "LR-capital", "qtype": "capital", "question": "Liberya ülkesinin başkenti neresidir?", "answer": "Ankara", "gold": ["Monrovia"], "correct": 0, "mean_logprob": -0.1774059683084488}
+{"id": "VC-continent", "qtype": "continent", "question": "Saint Vincent ve Grenadinler hangi kıtada yer alır?", "answer": "Avrupa Kuzey Kıta", "gold": ["Karayipler", "North America", "Kuzey Amerika", "Caribbean"], "correct": 0, "mean_logprob": -0.8581531643867493}
+{"id": "LB-continent", "qtype": "continent", "question": "Lübnan hangi kıtada yer alır?", "answer": "Türkiye'de", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.6115025877952576}
+{"id": "NR-phone", "qtype": "phone", "question": "Nauru ülkesinin uluslararası telefon kodu nedir?", "answer": "672", "gold": ["+674"], "correct": 0, "mean_logprob": -0.4245718717575073}
+{"id": "SG-phone", "qtype": "phone", "question": "Singapur ülkesinin uluslararası telefon kodu nedir?", "answer": "6500", "gold": ["+65"], "correct": 0, "mean_logprob": -0.2085225135087967}
+{"id": "TG-phone", "qtype": "phone", "question": "Togo ülkesinin uluslararası telefon kodu nedir?", "answer": "254", "gold": ["+228"], "correct": 0, "mean_logprob": -0.5234292149543762}
+{"id": "MK-continent", "qtype": "continent", "question": "Kuzey Makedonya hangi kıtada yer alır?", "answer": "Avrupa'dan Balkanlar'ın bir parçasıdır.", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.6650933623313904}
+{"id": "AL-continent", "qtype": "continent", "question": "Arnavutluk hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.5100418329238892}
+{"id": "OM-continent", "qtype": "continent", "question": "Umman hangi kıtada yer alır?", "answer": "Kuzey Afrika'da", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.5661581158638}
+{"id": "LU-phone", "qtype": "phone", "question": "Lüksemburg ülkesinin uluslararası telefon kodu nedir?", "answer": "00352", "gold": ["+352"], "correct": 1, "mean_logprob": -0.22874996066093445}
+{"id": "IQ-phone", "qtype": "phone", "question": "Irak ülkesinin uluslararası telefon kodu nedir?", "answer": "904", "gold": ["+964"], "correct": 0, "mean_logprob": -0.1948065310716629}
+{"id": "VE-phone", "qtype": "phone", "question": "Venezuela ülkesinin uluslararası telefon kodu nedir?", "answer": "572", "gold": ["+58"], "correct": 0, "mean_logprob": -0.4767603874206543}
+{"id": "BA-phone", "qtype": "phone", "question": "Bosna-Hersek ülkesinin uluslararası telefon kodu nedir?", "answer": "011-387", "gold": ["+387"], "correct": 1, "mean_logprob": -0.26436418294906616}
+{"id": "SA-phone", "qtype": "phone", "question": "Suudi Arabistan ülkesinin uluslararası telefon kodu nedir?", "answer": "+966", "gold": ["+966"], "correct": 1, "mean_logprob": -0.11471158266067505}
+{"id": "KE-continent", "qtype": "continent", "question": "Kenya hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.5217110514640808}
+{"id": "MZ-phone", "qtype": "phone", "question": "Mozambik ülkesinin uluslararası telefon kodu nedir?", "answer": "270", "gold": ["+258"], "correct": 0, "mean_logprob": -0.30486130714416504}
+{"id": "LT-continent", "qtype": "continent", "question": "Litvanya hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.5737834572792053}
+{"id": "TJ-phone", "qtype": "phone", "question": "Tacikistan ülkesinin uluslararası telefon kodu nedir?", "answer": "993", "gold": ["+992"], "correct": 0, "mean_logprob": -0.2362421751022339}
+{"id": "PT-phone", "qtype": "phone", "question": "Portekiz ülkesinin uluslararası telefon kodu nedir?", "answer": "+351", "gold": ["+351"], "correct": 1, "mean_logprob": -0.1559317708015442}
+{"id": "RO-continent", "qtype": "continent", "question": "Romanya hangi kıtada yer alır?", "answer": "Avrupa", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.306700199842453}
+{"id": "NZ-continent", "qtype": "continent", "question": "Yeni Zelanda hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["Okyanusya", "Oceania"], "correct": 0, "mean_logprob": -0.6083338856697083}
+{"id": "HT-phone", "qtype": "phone", "question": "Haiti ülkesinin uluslararası telefon kodu nedir?", "answer": "00817", "gold": ["+509"], "correct": 0, "mean_logprob": -0.4659022390842438}
+{"id": "AG-capital", "qtype": "capital", "question": "Antigua ve Barbuda ülkesinin başkenti neresidir?", "answer": "St.John's", "gold": ["St. John's", "Saint John's"], "correct": 1, "mean_logprob": -0.4814302325248718}
+{"id": "MA-continent", "qtype": "continent", "question": "Fas hangi kıtada yer alır?", "answer": "Türkiye'de", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.4934123754501343}
+{"id": "GN-phone", "qtype": "phone", "question": "Gine ülkesinin uluslararası telefon kodu nedir?", "answer": "+356", "gold": ["+224"], "correct": 0, "mean_logprob": -0.643803060054779}
+{"id": "LR-continent", "qtype": "continent", "question": "Liberya hangi kıtada yer alır?", "answer": "Amerika Birleşik Devletleri", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.24332179129123688}
+{"id": "MC-phone", "qtype": "phone", "question": "Monako ülkesinin uluslararası telefon kodu nedir?", "answer": "376", "gold": ["+377"], "correct": 0, "mean_logprob": -0.5417404174804688}
+{"id": "PY-continent", "qtype": "continent", "question": "Paraguay hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Güney Amerika", "South America"], "correct": 0, "mean_logprob": -0.523466169834137}
+{"id": "UA-phone", "qtype": "phone", "question": "Ukrayna ülkesinin uluslararası telefon kodu nedir?", "answer": "380", "gold": ["+380"], "correct": 1, "mean_logprob": -0.04669344425201416}
+{"id": "CD-phone", "qtype": "phone", "question": "Kongo Demokratik Cumhuriyeti ülkesinin uluslararası telefon kodu nedir?", "answer": "230", "gold": ["+243"], "correct": 0, "mean_logprob": -0.38976427912712097}
+{"id": "ME-continent", "qtype": "continent", "question": "Karadağ hangi kıtada yer alır?", "answer": "Avrupa'daki bir ülkenin bir parçasıdır.", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.6940538287162781}
+{"id": "BD-phone", "qtype": "phone", "question": "Bangladeş ülkesinin uluslararası telefon kodu nedir?", "answer": "0088", "gold": ["+880"], "correct": 0, "mean_logprob": -0.22108754515647888}
+{"id": "PW-continent", "qtype": "continent", "question": "Palau hangi kıtada yer alır?", "answer": "Kuzey Afrika'da", "gold": ["Okyanusya", "Oceania"], "correct": 0, "mean_logprob": -0.49407365918159485}
+{"id": "AD-phone", "qtype": "phone", "question": "Andorra ülkesinin uluslararası telefon kodu nedir?", "answer": "376", "gold": ["+376"], "correct": 1, "mean_logprob": -0.10047120600938797}
+{"id": "PK-phone", "qtype": "phone", "question": "Pakistan ülkesinin uluslararası telefon kodu nedir?", "answer": "+92", "gold": ["+92"], "correct": 1, "mean_logprob": -0.03258344903588295}
+{"id": "VN-phone", "qtype": "phone", "question": "Vietnam ülkesinin uluslararası telefon kodu nedir?", "answer": "+357", "gold": ["+84"], "correct": 0, "mean_logprob": -0.45354893803596497}
+{"id": "KZ-continent", "qtype": "continent", "question": "Kazakistan hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Europe", "Avrupa", "Asya", "Asia"], "correct": 1, "mean_logprob": -0.6113691926002502}
+{"id": "BI-phone", "qtype": "phone", "question": "Burundi ülkesinin uluslararası telefon kodu nedir?", "answer": "250", "gold": ["+257"], "correct": 0, "mean_logprob": -0.5059945583343506}
+{"id": "SN-continent", "qtype": "continent", "question": "Senegal hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.5404888391494751}
+{"id": "DZ-phone", "qtype": "phone", "question": "Cezayir ülkesinin uluslararası telefon kodu nedir?", "answer": "+212", "gold": ["+213"], "correct": 0, "mean_logprob": -0.3580320477485657}
+{"id": "SR-phone", "qtype": "phone", "question": "Surinam ülkesinin uluslararası telefon kodu nedir?", "answer": "57", "gold": ["+597"], "correct": 0, "mean_logprob": -0.051200222223997116}
+{"id": "CR-phone", "qtype": "phone", "question": "Kosta Rika ülkesinin uluslararası telefon kodu nedir?", "answer": "322", "gold": ["+506"], "correct": 0, "mean_logprob": -0.6244034171104431}
+{"id": "TN-phone", "qtype": "phone", "question": "Tunus ülkesinin uluslararası telefon kodu nedir?", "answer": "+351", "gold": ["+216"], "correct": 0, "mean_logprob": -0.2715643644332886}
+{"id": "CV-phone", "qtype": "phone", "question": "Yeşil Burun ülkesinin uluslararası telefon kodu nedir?", "answer": "+90", "gold": ["+238"], "correct": 0, "mean_logprob": -0.4776402413845062}
+{"id": "FM-phone", "qtype": "phone", "question": "Mikronezya ülkesinin uluslararası telefon kodu nedir?", "answer": "350", "gold": ["+691"], "correct": 0, "mean_logprob": -0.39190366864204407}
+{"id": "UZ-continent", "qtype": "continent", "question": "Özbekistan hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.6853905916213989}
+{"id": "DE-phone", "qtype": "phone", "question": "Almanya ülkesinin uluslararası telefon kodu nedir?", "answer": "+49", "gold": ["+49"], "correct": 1, "mean_logprob": -0.2115580290555954}
+{"id": "IS-phone", "qtype": "phone", "question": "İzlanda ülkesinin uluslararası telefon kodu nedir?", "answer": "357", "gold": ["+354"], "correct": 0, "mean_logprob": -0.33928242325782776}
+{"id": "ET-phone", "qtype": "phone", "question": "Etiyopya ülkesinin uluslararası telefon kodu nedir?", "answer": "250", "gold": ["+251"], "correct": 0, "mean_logprob": -0.3545586168766022}
+{"id": "NA-continent", "qtype": "continent", "question": "Namibya hangi kıtada yer alır?", "answer": "Afrika'da", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.5831013321876526}
+{"id": "GR-capital", "qtype": "capital", "question": "Yunanistan ülkesinin başkenti neresidir?", "answer": "Athina", "gold": ["Atina", "Athens"], "correct": 0, "mean_logprob": -0.5543263554573059}
+{"id": "MD-phone", "qtype": "phone", "question": "Moldova ülkesinin uluslararası telefon kodu nedir?", "answer": "375", "gold": ["+373"], "correct": 0, "mean_logprob": -0.31593647599220276}
+{"id": "EG-continent", "qtype": "continent", "question": "Mısır hangi kıtada yer alır?", "answer": "Amerika Birleşik Devletleri'de", "gold": ["Africa", "Asya", "Afrika", "Asia"], "correct": 0, "mean_logprob": -0.5040242075920105}
+{"id": "CH-phone", "qtype": "phone", "question": "İsviçre ülkesinin uluslararası telefon kodu nedir?", "answer": "+41", "gold": ["+41"], "correct": 1, "mean_logprob": -0.18215340375900269}
+{"id": "LI-phone", "qtype": "phone", "question": "Lihtenştayn ülkesinin uluslararası telefon kodu nedir?", "answer": "+41", "gold": ["+423"], "correct": 0, "mean_logprob": -0.25071534514427185}
+{"id": "WS-continent", "qtype": "continent", "question": "Samoa hangi kıtada yer alır?", "answer": "Amerika Birleşik Devletleri'de", "gold": ["Okyanusya", "Oceania"], "correct": 0, "mean_logprob": -0.2465667873620987}
+{"id": "SE-capital", "qtype": "capital", "question": "İsveç ülkesinin başkenti neresidir?", "answer": "Stockholm", "gold": ["Stockholm"], "correct": 1, "mean_logprob": -0.142027348279953}
+{"id": "GD-capital", "qtype": "capital", "question": "Grenada ülkesinin başkenti neresidir?", "answer": "St George's Town", "gold": ["St. George's", "Saint George's"], "correct": 1, "mean_logprob": -0.7403030395507812}
+{"id": "BI-continent", "qtype": "continent", "question": "Burundi hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.5435501337051392}
+{"id": "IE-phone", "qtype": "phone", "question": "İrlanda ülkesinin uluslararası telefon kodu nedir?", "answer": "357", "gold": ["+353"], "correct": 0, "mean_logprob": -0.1261531114578247}
+{"id": "AG-continent", "qtype": "continent", "question": "Antigua ve Barbuda hangi kıtada yer alır?", "answer": "Avrupa", "gold": ["Karayipler", "North America", "Kuzey Amerika", "Caribbean"], "correct": 0, "mean_logprob": -0.49949684739112854}
+{"id": "AE-continent", "qtype": "continent", "question": "Birleşik Arap Emirlikleri hangi kıtada yer alır?", "answer": "Avrupa'da", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.44349637627601624}
+{"id": "NI-continent", "qtype": "continent", "question": "Nikaragua hangi kıtada yer alır?", "answer": "Afrika", "gold": ["North America", "Central America", "Kuzey Amerika", "Orta Amerika"], "correct": 0, "mean_logprob": -0.8798074722290039}
+{"id": "SA-capital", "qtype": "capital", "question": "Suudi Arabistan ülkesinin başkenti neresidir?", "answer": "Cairo", "gold": ["Riyad", "Riyadh"], "correct": 0, "mean_logprob": -0.5067217946052551}
+{"id": "BE-capital", "qtype": "capital", "question": "Belçika ülkesinin başkenti neresidir?", "answer": "Annan", "gold": ["Brussels", "Brüksel"], "correct": 0, "mean_logprob": -0.7737818956375122}
+{"id": "KI-phone", "qtype": "phone", "question": "Kiribati ülkesinin uluslararası telefon kodu nedir?", "answer": "680", "gold": ["+686"], "correct": 0, "mean_logprob": -0.29233434796333313}
+{"id": "JM-capital", "qtype": "capital", "question": "Jamaika ülkesinin başkenti neresidir?", "answer": "Kingston", "gold": ["Kingston"], "correct": 1, "mean_logprob": -0.07158975303173065}
+{"id": "CG-capital", "qtype": "capital", "question": "Kongo Cumhuriyeti ülkesinin başkenti neresidir?", "answer": "Kinshasa", "gold": ["Brazzaville"], "correct": 0, "mean_logprob": -0.3707219362258911}
+{"id": "FR-capital", "qtype": "capital", "question": "Fransa ülkesinin başkenti neresidir?", "answer": "Paris", "gold": ["Paris"], "correct": 1, "mean_logprob": -0.2373800277709961}
+{"id": "LB-capital", "qtype": "capital", "question": "Lübnan ülkesinin başkenti neresidir?", "answer": "Ankara", "gold": ["Beirut", "Beyrut"], "correct": 0, "mean_logprob": -0.1940430998802185}
+{"id": "MM-phone", "qtype": "phone", "question": "Myanmar ülkesinin uluslararası telefon kodu nedir?", "answer": "954", "gold": ["+95"], "correct": 0, "mean_logprob": -0.5973870158195496}
+{"id": "MW-phone", "qtype": "phone", "question": "Malavi ülkesinin uluslararası telefon kodu nedir?", "answer": "310", "gold": ["+265"], "correct": 0, "mean_logprob": -0.5120417475700378}
+{"id": "FR-phone", "qtype": "phone", "question": "Fransa ülkesinin uluslararası telefon kodu nedir?", "answer": "+33", "gold": ["+33"], "correct": 1, "mean_logprob": -0.1683276742696762}
+{"id": "BB-capital", "qtype": "capital", "question": "Barbados ülkesinin başkenti neresidir?", "answer": "Bridgetown", "gold": ["Bridgetown"], "correct": 1, "mean_logprob": -0.33052799105644226}
+{"id": "BR-phone", "qtype": "phone", "question": "Brezilya ülkesinin uluslararası telefon kodu nedir?", "answer": "55", "gold": ["+55"], "correct": 1, "mean_logprob": -0.0253127533942461}
+{"id": "IN-capital", "qtype": "capital", "question": "Hindistan ülkesinin başkenti neresidir?", "answer": "İstanbul", "gold": ["New Delhi", "Yeni Delhi"], "correct": 0, "mean_logprob": -0.11960513144731522}
+{"id": "MU-phone", "qtype": "phone", "question": "Mauritius ülkesinin uluslararası telefon kodu nedir?", "answer": "124", "gold": ["+230"], "correct": 0, "mean_logprob": -0.28884026408195496}
+{"id": "HN-capital", "qtype": "capital", "question": "Honduras ülkesinin başkenti neresidir?", "answer": "Tegucigalpa", "gold": ["Tegucigalpa"], "correct": 1, "mean_logprob": -0.24920916557312012}
+{"id": "HN-phone", "qtype": "phone", "question": "Honduras ülkesinin uluslararası telefon kodu nedir?", "answer": "503", "gold": ["+504"], "correct": 0, "mean_logprob": -0.009721516631543636}
+{"id": "CV-capital", "qtype": "capital", "question": "Yeşil Burun ülkesinin başkenti neresidir?", "answer": "İzmir", "gold": ["Praia"], "correct": 0, "mean_logprob": -0.5558134317398071}
+{"id": "IT-continent", "qtype": "continent", "question": "İtalya hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.53145432472229}
+{"id": "BT-phone", "qtype": "phone", "question": "Butan ülkesinin uluslararası telefon kodu nedir?", "answer": "+969", "gold": ["+975"], "correct": 0, "mean_logprob": -0.3316502273082733}
+{"id": "AE-phone", "qtype": "phone", "question": "Birleşik Arap Emirlikleri ülkesinin uluslararası telefon kodu nedir?", "answer": "+962", "gold": ["+971"], "correct": 0, "mean_logprob": -0.17641347646713257}
+{"id": "MY-continent", "qtype": "continent", "question": "Malezya hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.6695334315299988}
+{"id": "FJ-continent", "qtype": "continent", "question": "Fiji hangi kıtada yer alır?", "answer": "Kuzey Afrika'da", "gold": ["Okyanusya", "Oceania"], "correct": 0, "mean_logprob": -0.5110458135604858}
+{"id": "KM-capital", "qtype": "capital", "question": "Komorlar ülkesinin başkenti neresidir?", "answer": "Kabaca", "gold": ["Moroni"], "correct": 0, "mean_logprob": -1.1492705345153809}
+{"id": "JM-continent", "qtype": "continent", "question": "Jamaika hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Karayipler", "North America", "Kuzey Amerika", "Caribbean"], "correct": 0, "mean_logprob": -0.5950064063072205}
+{"id": "PL-phone", "qtype": "phone", "question": "Polonya ülkesinin uluslararası telefon kodu nedir?", "answer": "+48", "gold": ["+48"], "correct": 1, "mean_logprob": -0.6135116219520569}
+{"id": "CZ-capital", "qtype": "capital", "question": "Çekya ülkesinin başkenti neresidir?", "answer": "Ankara", "gold": ["Prag", "Prague"], "correct": 0, "mean_logprob": -0.17974747717380524}
+{"id": "MT-continent", "qtype": "continent", "question": "Malta hangi kıtada yer alır?", "answer": "Kuzey Kıta", "gold": ["Europe", "Avrupa"], "correct": 0, "mean_logprob": -0.7577513456344604}
+{"id": "NZ-phone", "qtype": "phone", "question": "Yeni Zelanda ülkesinin uluslararası telefon kodu nedir?", "answer": "642", "gold": ["+64"], "correct": 0, "mean_logprob": -0.06827683001756668}
+{"id": "TM-capital", "qtype": "capital", "question": "Türkmenistan ülkesinin başkenti neresidir?", "answer": "Türkmenbaşak", "gold": ["Aşkabat", "Ashgabat"], "correct": 0, "mean_logprob": -0.3696635961532593}
+{"id": "GE-capital", "qtype": "capital", "question": "Gürcistan ülkesinin başkenti neresidir?", "answer": "Tbilisi", "gold": ["Tiflis", "Tbilisi"], "correct": 1, "mean_logprob": -0.704991340637207}
+{"id": "BW-capital", "qtype": "capital", "question": "Botsvana ülkesinin başkenti neresidir?", "answer": "Tbilisi", "gold": ["Gaborone"], "correct": 0, "mean_logprob": -0.319070428609848}
+{"id": "BZ-capital", "qtype": "capital", "question": "Belize ülkesinin başkenti neresidir?", "answer": "Belize'nin başkenti Belmopan'dır.", "gold": ["Belmopan"], "correct": 1, "mean_logprob": -0.167109414935112}
+{"id": "NA-capital", "qtype": "capital", "question": "Namibya ülkesinin başkenti neresidir?", "answer": "Windhoek", "gold": ["Windhoek"], "correct": 1, "mean_logprob": -0.04320574179291725}
+{"id": "VN-capital", "qtype": "capital", "question": "Vietnam ülkesinin başkenti neresidir?", "answer": "Hanoi", "gold": ["Hanoi"], "correct": 1, "mean_logprob": -0.26579591631889343}
+{"id": "UA-capital", "qtype": "capital", "question": "Ukrayna ülkesinin başkenti neresidir?", "answer": "Kiev", "gold": ["Kiev", "Kyiv"], "correct": 1, "mean_logprob": -0.25920581817626953}
+{"id": "QA-continent", "qtype": "continent", "question": "Katar hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.6645849943161011}
+{"id": "BH-phone", "qtype": "phone", "question": "Bahreyn ülkesinin uluslararası telefon kodu nedir?", "answer": "650", "gold": ["+973"], "correct": 0, "mean_logprob": -0.27687981724739075}
+{"id": "KP-phone", "qtype": "phone", "question": "Kuzey Kore ülkesinin uluslararası telefon kodu nedir?", "answer": "+850", "gold": ["+850"], "correct": 1, "mean_logprob": -0.13604837656021118}
+{"id": "UY-capital", "qtype": "capital", "question": "Uruguay ülkesinin başkenti neresidir?", "answer": "Montevideo", "gold": ["Montevideo"], "correct": 1, "mean_logprob": -0.008498829789459705}
+{"id": "CR-capital", "qtype": "capital", "question": "Kosta Rika ülkesinin başkenti neresidir?", "answer": "Kosova", "gold": ["San José"], "correct": 0, "mean_logprob": -0.9489116668701172}
+{"id": "UG-continent", "qtype": "continent", "question": "Uganda hangi kıtada yer alır?", "answer": "Afrika'da", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.5769972801208496}
+{"id": "FJ-phone", "qtype": "phone", "question": "Fiji ülkesinin uluslararası telefon kodu nedir?", "answer": "6770", "gold": ["+679"], "correct": 0, "mean_logprob": -0.47501033544540405}
+{"id": "HU-phone", "qtype": "phone", "question": "Macaristan ülkesinin uluslararası telefon kodu nedir?", "answer": "362", "gold": ["+36"], "correct": 0, "mean_logprob": -0.2268059104681015}
+{"id": "WS-capital", "qtype": "capital", "question": "Samoa ülkesinin başkenti neresidir?", "answer": "Apia", "gold": ["Apia"], "correct": 1, "mean_logprob": -0.030793247744441032}
+{"id": "AF-continent", "qtype": "continent", "question": "Afganistan hangi kıtada yer alır?", "answer": "Afrika'da", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.7129611968994141}
+{"id": "SM-continent", "qtype": "continent", "question": "San Marino hangi kıtada yer alır?", "answer": "Avrupa", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.3859117329120636}
+{"id": "RU-capital", "qtype": "capital", "question": "Rusya ülkesinin başkenti neresidir?", "answer": "Moskova", "gold": ["Moskova", "Moscow"], "correct": 1, "mean_logprob": -0.41828885674476624}
+{"id": "PA-continent", "qtype": "continent", "question": "Panama hangi kıtada yer alır?", "answer": "Kuzey Amerika'da", "gold": ["North America", "Central America", "Kuzey Amerika", "Orta Amerika"], "correct": 1, "mean_logprob": -0.4607312083244324}
+{"id": "MM-continent", "qtype": "continent", "question": "Myanmar hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.6331152319908142}
+{"id": "AT-phone", "qtype": "phone", "question": "Avusturya ülkesinin uluslararası telefon kodu nedir?", "answer": "+43", "gold": ["+43"], "correct": 1, "mean_logprob": -0.0640794113278389}
+{"id": "MY-phone", "qtype": "phone", "question": "Malezya ülkesinin uluslararası telefon kodu nedir?", "answer": "600", "gold": ["+60"], "correct": 0, "mean_logprob": -0.4858439862728119}
+{"id": "ZW-phone", "qtype": "phone", "question": "Zimbabve ülkesinin uluslararası telefon kodu nedir?", "answer": "260", "gold": ["+263"], "correct": 0, "mean_logprob": -0.33796611428260803}
+{"id": "SS-capital", "qtype": "capital", "question": "Güney Sudan ülkesinin başkenti neresidir?", "answer": "Khartoum", "gold": ["Juba"], "correct": 0, "mean_logprob": -0.04638556391000748}
+{"id": "KI-continent", "qtype": "continent", "question": "Kiribati hangi kıtada yer alır?", "answer": "Kıbrıs Müttefikler İli", "gold": ["Okyanusya", "Oceania"], "correct": 0, "mean_logprob": -0.7861104011535645}
+{"id": "SL-continent", "qtype": "continent", "question": "Sierra Leone hangi kıtada yer alır?", "answer": "Afrika", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.6395411491394043}
+{"id": "LY-capital", "qtype": "capital", "question": "Libya ülkesinin başkenti neresidir?", "answer": "Tripoli", "gold": ["Tripoli", "Trablus"], "correct": 1, "mean_logprob": -0.16351483762264252}
+{"id": "TH-capital", "qtype": "capital", "question": "Tayland ülkesinin başkenti neresidir?", "answer": "Bangkok", "gold": ["Bangkok"], "correct": 1, "mean_logprob": -0.023869991302490234}
+{"id": "KZ-phone", "qtype": "phone", "question": "Kazakistan ülkesinin uluslararası telefon kodu nedir?", "answer": "993", "gold": ["+7"], "correct": 0, "mean_logprob": -0.29124245047569275}
+{"id": "LK-phone", "qtype": "phone", "question": "Sri Lanka ülkesinin uluslararası telefon kodu nedir?", "answer": "+94", "gold": ["+94"], "correct": 1, "mean_logprob": -0.30986857414245605}
+{"id": "CA-capital", "qtype": "capital", "question": "Kanada ülkesinin başkenti neresidir?", "answer": "Toronto", "gold": ["Ottava", "Ottawa"], "correct": 0, "mean_logprob": -1.0671042203903198}
+{"id": "DM-capital", "qtype": "capital", "question": "Dominika ülkesinin başkenti neresidir?", "answer": "Zagreb", "gold": ["Roseau"], "correct": 0, "mean_logprob": -0.6261027455329895}
+{"id": "BA-continent", "qtype": "continent", "question": "Bosna-Hersek hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.5082122087478638}
+{"id": "IR-phone", "qtype": "phone", "question": "İran ülkesinin uluslararası telefon kodu nedir?", "answer": "+98", "gold": ["+98"], "correct": 1, "mean_logprob": -0.11566996574401855}
+{"id": "CD-continent", "qtype": "continent", "question": "Kongo Demokratik Cumhuriyeti hangi kıtada yer alır?", "answer": "Afrika", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.4311445355415344}
+{"id": "MG-continent", "qtype": "continent", "question": "Madagaskar hangi kıtada yer alır?", "answer": "Kıta Afrika'da", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.6310513615608215}
+{"id": "SL-capital", "qtype": "capital", "question": "Sierra Leone ülkesinin başkenti neresidir?", "answer": "Freetown", "gold": ["Freetown"], "correct": 1, "mean_logprob": -0.01857207901775837}
+{"id": "HR-capital", "qtype": "capital", "question": "Hırvatistan ülkesinin başkenti neresidir?", "answer": "Zagreb", "gold": ["Zagreb"], "correct": 1, "mean_logprob": -0.13565166294574738}
+{"id": "SR-continent", "qtype": "continent", "question": "Surinam hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Güney Amerika", "South America"], "correct": 0, "mean_logprob": -0.6464579701423645}
+{"id": "SC-capital", "qtype": "capital", "question": "Seyşeller ülkesinin başkenti neresidir?", "answer": "İzmir", "gold": ["Victoria"], "correct": 0, "mean_logprob": -0.3789733350276947}
+{"id": "TV-phone", "qtype": "phone", "question": "Tuvalu ülkesinin uluslararası telefon kodu nedir?", "answer": "644", "gold": ["+688"], "correct": 0, "mean_logprob": -0.40361490845680237}
+{"id": "GR-phone", "qtype": "phone", "question": "Yunanistan ülkesinin uluslararası telefon kodu nedir?", "answer": "+30", "gold": ["+30"], "correct": 1, "mean_logprob": -0.15705452859401703}
+{"id": "TO-phone", "qtype": "phone", "question": "Tonga ülkesinin uluslararası telefon kodu nedir?", "answer": "676", "gold": ["+676"], "correct": 1, "mean_logprob": -0.049796342849731445}
+{"id": "CU-phone", "qtype": "phone", "question": "Küba ülkesinin uluslararası telefon kodu nedir?", "answer": "+90", "gold": ["+53"], "correct": 0, "mean_logprob": -0.1768941879272461}
+{"id": "NR-continent", "qtype": "continent", "question": "Nauru hangi kıtada yer alır?", "answer": "Kuzey Afrika'da", "gold": ["Okyanusya", "Oceania"], "correct": 0, "mean_logprob": -0.3927391469478607}
+{"id": "RW-phone", "qtype": "phone", "question": "Ruanda ülkesinin uluslararası telefon kodu nedir?", "answer": "230", "gold": ["+250"], "correct": 0, "mean_logprob": -0.2755449116230011}
+{"id": "MG-phone", "qtype": "phone", "question": "Madagaskar ülkesinin uluslararası telefon kodu nedir?", "answer": "260", "gold": ["+261"], "correct": 0, "mean_logprob": -0.32384541630744934}
+{"id": "CL-continent", "qtype": "continent", "question": "Şili hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Güney Amerika", "South America"], "correct": 0, "mean_logprob": -0.5913531184196472}
+{"id": "AD-capital", "qtype": "capital", "question": "Andorra ülkesinin başkenti neresidir?", "answer": "Andorra la Vella", "gold": ["Andorra la Vella"], "correct": 1, "mean_logprob": -0.12868764996528625}
+{"id": "SK-phone", "qtype": "phone", "question": "Slovakya ülkesinin uluslararası telefon kodu nedir?", "answer": "+421", "gold": ["+421"], "correct": 1, "mean_logprob": -0.17040854692459106}
+{"id": "HU-continent", "qtype": "continent", "question": "Macaristan hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.504670262336731}
+{"id": "SD-phone", "qtype": "phone", "question": "Sudan ülkesinin uluslararası telefon kodu nedir?", "answer": "+256", "gold": ["+249"], "correct": 0, "mean_logprob": -0.10733014345169067}
+{"id": "FI-phone", "qtype": "phone", "question": "Finlandiya ülkesinin uluslararası telefon kodu nedir?", "answer": "357", "gold": ["+358"], "correct": 0, "mean_logprob": -0.10005495697259903}
+{"id": "BS-continent", "qtype": "continent", "question": "Bahamalar hangi kıtada yer alır?", "answer": "Atlantik Kıyısı", "gold": ["Karayipler", "North America", "Kuzey Amerika", "Caribbean"], "correct": 0, "mean_logprob": -0.5170691609382629}
+{"id": "MA-capital", "qtype": "capital", "question": "Fas ülkesinin başkenti neresidir?", "answer": "İzmir", "gold": ["Rabat"], "correct": 0, "mean_logprob": -0.5110077261924744}
+{"id": "MW-continent", "qtype": "continent", "question": "Malavi hangi kıtada yer alır?", "answer": "Afrika", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.768217146396637}
+{"id": "WS-phone", "qtype": "phone", "question": "Samoa ülkesinin uluslararası telefon kodu nedir?", "answer": "682", "gold": ["+685"], "correct": 0, "mean_logprob": -0.021368423476815224}
+{"id": "GH-continent", "qtype": "continent", "question": "Gana hangi kıtada yer alır?", "answer": "Afrika", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -1.278009057044983}
+{"id": "KG-capital", "qtype": "capital", "question": "Kırgızistan ülkesinin başkenti neresidir?", "answer": "Bishkek", "gold": ["Bishkek", "Bişkek"], "correct": 1, "mean_logprob": -0.15903933346271515}
+{"id": "TV-capital", "qtype": "capital", "question": "Tuvalu ülkesinin başkenti neresidir?", "answer": "Funafuti", "gold": ["Funafuti"], "correct": 1, "mean_logprob": -0.022364376112818718}
+{"id": "BT-continent", "qtype": "continent", "question": "Butan hangi kıtada yer alır?", "answer": "Asya'da", "gold": ["Asya", "Asia"], "correct": 1, "mean_logprob": -0.6840683817863464}
+{"id": "VU-phone", "qtype": "phone", "question": "Vanuatu ülkesinin uluslararası telefon kodu nedir?", "answer": "680", "gold": ["+678"], "correct": 0, "mean_logprob": -0.4201390743255615}
+{"id": "YE-continent", "qtype": "continent", "question": "Yemen hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.6009966135025024}
+{"id": "PH-phone", "qtype": "phone", "question": "Filipinler ülkesinin uluslararası telefon kodu nedir?", "answer": "62", "gold": ["+63"], "correct": 0, "mean_logprob": -0.06700313091278076}
+{"id": "ZA-phone", "qtype": "phone", "question": "Güney Afrika ülkesinin uluslararası telefon kodu nedir?", "answer": "231", "gold": ["+27"], "correct": 0, "mean_logprob": -0.2759528160095215}
+{"id": "BE-continent", "qtype": "continent", "question": "Belçika hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["Europe", "Avrupa"], "correct": 0, "mean_logprob": -0.7575145363807678}
+{"id": "IT-phone", "qtype": "phone", "question": "İtalya ülkesinin uluslararası telefon kodu nedir?", "answer": "39", "gold": ["+39"], "correct": 1, "mean_logprob": -0.24504172801971436}
+{"id": "MN-continent", "qtype": "continent", "question": "Moğolistan hangi kıtada yer alır?", "answer": "Kuzey Middle East'de", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.6629872918128967}
+{"id": "LR-phone", "qtype": "phone", "question": "Liberya ülkesinin uluslararası telefon kodu nedir?", "answer": "+353", "gold": ["+231"], "correct": 0, "mean_logprob": -0.5277576446533203}
+{"id": "BZ-continent", "qtype": "continent", "question": "Belize hangi kıtada yer alır?", "answer": "Kuzey Afrika'da", "gold": ["North America", "Central America", "Kuzey Amerika", "Orta Amerika"], "correct": 0, "mean_logprob": -0.3861461579799652}
+{"id": "MT-capital", "qtype": "capital", "question": "Malta ülkesinin başkenti neresidir?", "answer": "Valletta", "gold": ["Valletta"], "correct": 1, "mean_logprob": -0.090047687292099}
+{"id": "GW-phone", "qtype": "phone", "question": "Gine-Bissau ülkesinin uluslararası telefon kodu nedir?", "answer": "254", "gold": ["+245"], "correct": 0, "mean_logprob": -0.5343109369277954}
+{"id": "SB-phone", "qtype": "phone", "question": "Solomon Adaları ülkesinin uluslararası telefon kodu nedir?", "answer": "+358", "gold": ["+677"], "correct": 0, "mean_logprob": -0.503436267375946}
+{"id": "FJ-capital", "qtype": "capital", "question": "Fiji ülkesinin başkenti neresidir?", "answer": "Suva", "gold": ["Suva"], "correct": 1, "mean_logprob": -0.04010792821645737}
+{"id": "TM-phone", "qtype": "phone", "question": "Türkmenistan ülkesinin uluslararası telefon kodu nedir?", "answer": "993", "gold": ["+993"], "correct": 1, "mean_logprob": -0.44900479912757874}
+{"id": "MV-phone", "qtype": "phone", "question": "Maldivler ülkesinin uluslararası telefon kodu nedir?", "answer": "00960", "gold": ["+960"], "correct": 1, "mean_logprob": -0.16813704371452332}
+{"id": "UZ-capital", "qtype": "capital", "question": "Özbekistan ülkesinin başkenti neresidir?", "answer": "Tashkent", "gold": ["Taşkent", "Tashkent"], "correct": 1, "mean_logprob": -0.11595569550991058}
+{"id": "JP-continent", "qtype": "continent", "question": "Japonya hangi kıtada yer alır?", "answer": "Kuzey Japonya", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.4199315011501312}
+{"id": "AF-capital", "qtype": "capital", "question": "Afganistan ülkesinin başkenti neresidir?", "answer": "Kabul", "gold": ["Kabil", "Kabul"], "correct": 1, "mean_logprob": -0.15195363759994507}
+{"id": "CG-continent", "qtype": "continent", "question": "Kongo Cumhuriyeti hangi kıtada yer alır?", "answer": "Afrika'da", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.542125940322876}
+{"id": "IR-capital", "qtype": "capital", "question": "İran ülkesinin başkenti neresidir?", "answer": "İran, İsrail ile sınır kıyısında yer almaktad", "gold": ["Tehran", "Tahran"], "correct": 0, "mean_logprob": -0.7560145854949951}
+{"id": "SI-continent", "qtype": "continent", "question": "Slovenya hangi kıtada yer alır?", "answer": "Avrupa'da", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.5412088632583618}
+{"id": "BO-capital", "qtype": "capital", "question": "Bolivya ülkesinin başkenti neresidir?", "answer": "La Paz", "gold": ["Sucre", "La Paz"], "correct": 1, "mean_logprob": -0.17245426774024963}
+{"id": "DJ-phone", "qtype": "phone", "question": "Cibuti ülkesinin uluslararası telefon kodu nedir?", "answer": "00355", "gold": ["+253"], "correct": 0, "mean_logprob": -0.3700238764286041}
+{"id": "LA-capital", "qtype": "capital", "question": "Laos ülkesinin başkenti neresidir?", "answer": "Vientiane", "gold": ["Vientiane"], "correct": 1, "mean_logprob": -0.25543585419654846}
+{"id": "GD-continent", "qtype": "continent", "question": "Grenada hangi kıtada yer alır?", "answer": "Avrupa'da", "gold": ["Karayipler", "North America", "Kuzey Amerika", "Caribbean"], "correct": 0, "mean_logprob": -0.7368125915527344}
+{"id": "CA-phone", "qtype": "phone", "question": "Kanada ülkesinin uluslararası telefon kodu nedir?", "answer": "+1 613", "gold": ["+1"], "correct": 1, "mean_logprob": -0.39858099818229675}
+{"id": "CA-continent", "qtype": "continent", "question": "Kanada hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["North America", "Kuzey Amerika"], "correct": 0, "mean_logprob": -1.022564172744751}
+{"id": "AZ-continent", "qtype": "continent", "question": "Azerbaycan hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Europe", "Avrupa", "Asya", "Asia"], "correct": 1, "mean_logprob": -0.5384130477905273}
+{"id": "TG-capital", "qtype": "capital", "question": "Togo ülkesinin başkenti neresidir?", "answer": "Yeni Togo'da", "gold": ["Lomé"], "correct": 0, "mean_logprob": -0.34922394156455994}
+{"id": "CF-capital", "qtype": "capital", "question": "Orta Afrika Cumhuriyeti ülkesinin başkenti neresidir?", "answer": "Niger", "gold": ["Bangui"], "correct": 0, "mean_logprob": -0.5905187129974365}
+{"id": "LT-capital", "qtype": "capital", "question": "Litvanya ülkesinin başkenti neresidir?", "answer": "Tallinn", "gold": ["Vilnius"], "correct": 0, "mean_logprob": -0.634910523891449}
+{"id": "JP-capital", "qtype": "capital", "question": "Japonya ülkesinin başkenti neresidir?", "answer": "Tokyo", "gold": ["Tokyo"], "correct": 1, "mean_logprob": -0.20599180459976196}
+{"id": "GM-continent", "qtype": "continent", "question": "Gambiya hangi kıtada yer alır?", "answer": "Afrika", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.7172571420669556}
+{"id": "VC-capital", "qtype": "capital", "question": "Saint Vincent ve Grenadinler ülkesinin başkenti neresidir?", "answer": "Kingstown", "gold": ["Kingstown"], "correct": 1, "mean_logprob": -0.5983265042304993}
+{"id": "CM-phone", "qtype": "phone", "question": "Kamerun ülkesinin uluslararası telefon kodu nedir?", "answer": "253", "gold": ["+237"], "correct": 0, "mean_logprob": -0.35262250900268555}
+{"id": "OM-capital", "qtype": "capital", "question": "Umman ülkesinin başkenti neresidir?", "answer": "Baku", "gold": ["Maskat", "Muscat"], "correct": 0, "mean_logprob": -0.7047237157821655}
+{"id": "NG-phone", "qtype": "phone", "question": "Nijerya ülkesinin uluslararası telefon kodu nedir?", "answer": "+234", "gold": ["+234"], "correct": 1, "mean_logprob": -0.2810298204421997}
+{"id": "SY-continent", "qtype": "continent", "question": "Suriye hangi kıtada yer alır?", "answer": "Kuzey Suriye", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.3529985249042511}
+{"id": "AR-capital", "qtype": "capital", "question": "Arjantin ülkesinin başkenti neresidir?", "answer": "Buenos Aires", "gold": ["Buenos Aires"], "correct": 1, "mean_logprob": -0.036357149481773376}
+{"id": "JO-phone", "qtype": "phone", "question": "Ürdün ülkesinin uluslararası telefon kodu nedir?", "answer": "+90", "gold": ["+962"], "correct": 0, "mean_logprob": -0.18069051206111908}
+{"id": "KM-phone", "qtype": "phone", "question": "Komorlar ülkesinin uluslararası telefon kodu nedir?", "answer": "+356", "gold": ["+269"], "correct": 0, "mean_logprob": -0.2853125333786011}
+{"id": "NL-phone", "qtype": "phone", "question": "Hollanda ülkesinin uluslararası telefon kodu nedir?", "answer": "+31", "gold": ["+31"], "correct": 1, "mean_logprob": -0.1755940467119217}
+{"id": "CH-continent", "qtype": "continent", "question": "İsviçre hangi kıtada yer alır?", "answer": "Kuzey İsviçre", "gold": ["Europe", "Avrupa"], "correct": 0, "mean_logprob": -0.40879878401756287}
+{"id": "YE-capital", "qtype": "capital", "question": "Yemen ülkesinin başkenti neresidir?", "answer": "Sanaa", "gold": ["Sana'a", "Sanaa", "Sana"], "correct": 1, "mean_logprob": -0.3752102851867676}
+{"id": "GH-capital", "qtype": "capital", "question": "Gana ülkesinin başkenti neresidir?", "answer": "Havana", "gold": ["Accra"], "correct": 0, "mean_logprob": -1.0698167085647583}
+{"id": "TL-continent", "qtype": "continent", "question": "Doğu Timor hangi kıtada yer alır?", "answer": "Kuzey Afrika'da", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.4417594075202942}
+{"id": "MR-capital", "qtype": "capital", "question": "Moritanya ülkesinin başkenti neresidir?", "answer": "Oslo", "gold": ["Nouakchott"], "correct": 0, "mean_logprob": -1.2005789279937744}
+{"id": "BD-capital", "qtype": "capital", "question": "Bangladeş ülkesinin başkenti neresidir?", "answer": "Dhaka", "gold": ["Dakka", "Dhaka"], "correct": 1, "mean_logprob": -0.4763917028903961}
+{"id": "TV-continent", "qtype": "continent", "question": "Tuvalu hangi kıtada yer alır?", "answer": "Kuzey Afrika'da", "gold": ["Okyanusya", "Oceania"], "correct": 0, "mean_logprob": -0.5201083421707153}
+{"id": "SN-phone", "qtype": "phone", "question": "Senegal ülkesinin uluslararası telefon kodu nedir?", "answer": "220", "gold": ["+221"], "correct": 0, "mean_logprob": -0.21872055530548096}
+{"id": "SO-continent", "qtype": "continent", "question": "Somali hangi kıtada yer alır?", "answer": "Afrika'da", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.4146311283111572}
+{"id": "PL-capital", "qtype": "capital", "question": "Polonya ülkesinin başkenti neresidir?", "answer": "Warszawa", "gold": ["Varşova", "Warsaw"], "correct": 0, "mean_logprob": -0.288498193025589}
+{"id": "VN-continent", "qtype": "continent", "question": "Vietnam hangi kıtada yer alır?", "answer": "Afrika", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.8357702493667603}
+{"id": "IE-capital", "qtype": "capital", "question": "İrlanda ülkesinin başkenti neresidir?", "answer": "Dublin", "gold": ["Dublin"], "correct": 1, "mean_logprob": -0.0651724711060524}
+{"id": "TR-capital", "qtype": "capital", "question": "Türkiye ülkesinin başkenti neresidir?", "answer": "Ankara", "gold": ["Ankara"], "correct": 1, "mean_logprob": -0.11542638391256332}
+{"id": "NR-capital", "qtype": "capital", "question": "Nauru ülkesinin başkenti neresidir?", "answer": "Suva", "gold": ["Yaren"], "correct": 0, "mean_logprob": -1.2590538263320923}
+{"id": "SD-capital", "qtype": "capital", "question": "Sudan ülkesinin başkenti neresidir?", "answer": "Khartoum", "gold": ["Hartum", "Khartoum"], "correct": 1, "mean_logprob": -0.05494995415210724}
+{"id": "PL-continent", "qtype": "continent", "question": "Polonya hangi kıtada yer alır?", "answer": "Kuzey Polonya", "gold": ["Europe", "Avrupa"], "correct": 0, "mean_logprob": -0.4166693389415741}
+{"id": "CO-continent", "qtype": "continent", "question": "Kolombiya hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Güney Amerika", "South America"], "correct": 0, "mean_logprob": -0.5606957674026489}
+{"id": "KE-phone", "qtype": "phone", "question": "Kenya ülkesinin uluslararası telefon kodu nedir?", "answer": "254", "gold": ["+254"], "correct": 1, "mean_logprob": -0.03822319582104683}
+{"id": "PE-capital", "qtype": "capital", "question": "Peru ülkesinin başkenti neresidir?", "answer": "Lima", "gold": ["Lima"], "correct": 1, "mean_logprob": -0.14740712940692902}
+{"id": "NL-capital", "qtype": "capital", "question": "Hollanda ülkesinin başkenti neresidir?", "answer": "Amsterdaman", "gold": ["Amsterdam"], "correct": 0, "mean_logprob": -0.5248922109603882}
+{"id": "SS-phone", "qtype": "phone", "question": "Güney Sudan ülkesinin uluslararası telefon kodu nedir?", "answer": "+249", "gold": ["+211"], "correct": 0, "mean_logprob": -0.25165697932243347}
+{"id": "CL-phone", "qtype": "phone", "question": "Şili ülkesinin uluslararası telefon kodu nedir?", "answer": "505", "gold": ["+56"], "correct": 0, "mean_logprob": -0.7384577393531799}
+{"id": "AL-capital", "qtype": "capital", "question": "Arnavutluk ülkesinin başkenti neresidir?", "answer": "Tiran", "gold": ["Tirana", "Tiran"], "correct": 1, "mean_logprob": -0.19888868927955627}
+{"id": "PA-capital", "qtype": "capital", "question": "Panama ülkesinin başkenti neresidir?", "answer": "Konya", "gold": ["Panama City"], "correct": 0, "mean_logprob": -0.4817183017730713}
+{"id": "AO-continent", "qtype": "continent", "question": "Angola hangi kıtada yer alır?", "answer": "Afrika'da", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.6817691922187805}
+{"id": "SY-capital", "qtype": "capital", "question": "Suriye ülkesinin başkenti neresidir?", "answer": "Ankara", "gold": ["Damascus", "Şam"], "correct": 0, "mean_logprob": -0.3055524230003357}
+{"id": "GQ-continent", "qtype": "continent", "question": "Ekvator Ginesi hangi kıtada yer alır?", "answer": "Kuzey Afrika'da", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.5165144205093384}
+{"id": "SY-phone", "qtype": "phone", "question": "Suriye ülkesinin uluslararası telefon kodu nedir?", "answer": "+963", "gold": ["+963"], "correct": 1, "mean_logprob": -0.09826520085334778}
+{"id": "UZ-phone", "qtype": "phone", "question": "Özbekistan ülkesinin uluslararası telefon kodu nedir?", "answer": "992", "gold": ["+998"], "correct": 0, "mean_logprob": -0.3997824192047119}
+{"id": "BO-continent", "qtype": "continent", "question": "Bolivya hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["Güney Amerika", "South America"], "correct": 0, "mean_logprob": -0.5287402868270874}
+{"id": "SV-capital", "qtype": "capital", "question": "El Salvador ülkesinin başkenti neresidir?", "answer": "San Salvador", "gold": ["San Salvador"], "correct": 1, "mean_logprob": -0.0707000195980072}
+{"id": "ZA-capital", "qtype": "capital", "question": "Güney Afrika ülkesinin başkenti neresidir?", "answer": "Nairobi", "gold": ["Bloemfontein", "Cape Town", "Pretoria"], "correct": 0, "mean_logprob": -0.49676743149757385}
+{"id": "SS-continent", "qtype": "continent", "question": "Güney Sudan hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.7391154170036316}
+{"id": "MM-capital", "qtype": "capital", "question": "Myanmar ülkesinin başkenti neresidir?", "answer": "Yeni Delhi", "gold": ["Nay Pyi Taw", "Naypyidaw", "Naypyitaw"], "correct": 0, "mean_logprob": -1.0732609033584595}
+{"id": "UY-phone", "qtype": "phone", "question": "Uruguay ülkesinin uluslararası telefon kodu nedir?", "answer": "597", "gold": ["+598"], "correct": 0, "mean_logprob": -0.4302649199962616}
+{"id": "AL-phone", "qtype": "phone", "question": "Arnavutluk ülkesinin uluslararası telefon kodu nedir?", "answer": "351", "gold": ["+355"], "correct": 0, "mean_logprob": -0.30457615852355957}
+{"id": "BD-continent", "qtype": "continent", "question": "Bangladeş hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.7602949738502502}
+{"id": "MX-phone", "qtype": "phone", "question": "Meksika ülkesinin uluslararası telefon kodu nedir?", "answer": "50-1", "gold": ["+52"], "correct": 0, "mean_logprob": -0.9130922555923462}
+{"id": "TD-continent", "qtype": "continent", "question": "Çad hangi kıtada yer alır?", "answer": "İsrail'de", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.6984978914260864}
+{"id": "LA-phone", "qtype": "phone", "question": "Laos ülkesinin uluslararası telefon kodu nedir?", "answer": "00856", "gold": ["+856"], "correct": 1, "mean_logprob": -0.1491461992263794}
+{"id": "ML-phone", "qtype": "phone", "question": "Mali ülkesinin uluslararası telefon kodu nedir?", "answer": "+39", "gold": ["+223"], "correct": 0, "mean_logprob": -0.5972714424133301}
+{"id": "LT-phone", "qtype": "phone", "question": "Litvanya ülkesinin uluslararası telefon kodu nedir?", "answer": "376", "gold": ["+370"], "correct": 0, "mean_logprob": -0.2919597327709198}
+{"id": "AT-capital", "qtype": "capital", "question": "Avusturya ülkesinin başkenti neresidir?", "answer": "Vienna", "gold": ["Vienna", "Viyana"], "correct": 1, "mean_logprob": -0.4748470187187195}
+{"id": "RU-phone", "qtype": "phone", "question": "Rusya ülkesinin uluslararası telefon kodu nedir?", "answer": "7-90", "gold": ["+7"], "correct": 1, "mean_logprob": -0.9426515698432922}
+{"id": "NA-phone", "qtype": "phone", "question": "Namibya ülkesinin uluslararası telefon kodu nedir?", "answer": "260", "gold": ["+264"], "correct": 0, "mean_logprob": -0.2941492795944214}
+{"id": "BY-capital", "qtype": "capital", "question": "Belarus ülkesinin başkenti neresidir?", "answer": "Minsk", "gold": ["Minsk"], "correct": 1, "mean_logprob": -0.028568599373102188}
+{"id": "BI-capital", "qtype": "capital", "question": "Burundi ülkesinin başkenti neresidir?", "answer": "Kigali", "gold": ["Gitega"], "correct": 0, "mean_logprob": -0.34980276226997375}
+{"id": "BA-capital", "qtype": "capital", "question": "Bosna-Hersek ülkesinin başkenti neresidir?", "answer": "Sırbistan", "gold": ["Saraybosna", "Sarajevo"], "correct": 0, "mean_logprob": -0.5419799089431763}
+{"id": "IE-continent", "qtype": "continent", "question": "İrlanda hangi kıtada yer alır?", "answer": "Irlanda, Avrupa'daki bir ülke idi.", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.75629061460495}
+{"id": "TH-continent", "qtype": "continent", "question": "Tayland hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.49633413553237915}
+{"id": "CF-phone", "qtype": "phone", "question": "Orta Afrika Cumhuriyeti ülkesinin uluslararası telefon kodu nedir?", "answer": "231", "gold": ["+236"], "correct": 0, "mean_logprob": -0.42688584327697754}
+{"id": "GQ-phone", "qtype": "phone", "question": "Ekvator Ginesi ülkesinin uluslararası telefon kodu nedir?", "answer": "352", "gold": ["+240"], "correct": 0, "mean_logprob": -0.6533975601196289}
+{"id": "CU-capital", "qtype": "capital", "question": "Küba ülkesinin başkenti neresidir?", "answer": "İzmir", "gold": ["Havana"], "correct": 0, "mean_logprob": -0.3873492479324341}
+{"id": "SG-continent", "qtype": "continent", "question": "Singapur hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.494960218667984}
+{"id": "RS-capital", "qtype": "capital", "question": "Sırbistan ülkesinin başkenti neresidir?", "answer": "Belgrad", "gold": ["Belgrad", "Belgrade"], "correct": 1, "mean_logprob": -0.31215012073516846}
+{"id": "EC-capital", "qtype": "capital", "question": "Ekvador ülkesinin başkenti neresidir?", "answer": "Quito", "gold": ["Quito"], "correct": 1, "mean_logprob": -0.02371327020227909}
+{"id": "NP-continent", "qtype": "continent", "question": "Nepal hangi kıtada yer alır?", "answer": "Kuzey Amerika'da", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.6529114842414856}
+{"id": "AF-phone", "qtype": "phone", "question": "Afganistan ülkesinin uluslararası telefon kodu nedir?", "answer": "932", "gold": ["+93"], "correct": 0, "mean_logprob": -0.522507905960083}
+{"id": "DE-capital", "qtype": "capital", "question": "Almanya ülkesinin başkenti neresidir?", "answer": "İstanbul'da", "gold": ["Berlin"], "correct": 0, "mean_logprob": -0.7946724891662598}
+{"id": "VU-continent", "qtype": "continent", "question": "Vanuatu hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Okyanusya", "Oceania"], "correct": 0, "mean_logprob": -0.5131290555000305}
+{"id": "GB-capital", "qtype": "capital", "question": "Birleşik Krallık ülkesinin başkenti neresidir?", "answer": "Ankara", "gold": ["Londra", "London"], "correct": 0, "mean_logprob": -0.2699451148509979}
+{"id": "ML-capital", "qtype": "capital", "question": "Mali ülkesinin başkenti neresidir?", "answer": "Ankara", "gold": ["Bamako"], "correct": 0, "mean_logprob": -0.14854459464550018}
+{"id": "SZ-phone", "qtype": "phone", "question": "Esvatini ülkesinin uluslararası telefon kodu nedir?", "answer": "357", "gold": ["+268"], "correct": 0, "mean_logprob": -0.5435575842857361}
+{"id": "UA-continent", "qtype": "continent", "question": "Ukrayna hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.5837557911872864}
+{"id": "BN-phone", "qtype": "phone", "question": "Brunei ülkesinin uluslararası telefon kodu nedir?", "answer": "673", "gold": ["+673"], "correct": 1, "mean_logprob": -0.08472725749015808}
+{"id": "SR-capital", "qtype": "capital", "question": "Surinam ülkesinin başkenti neresidir?", "answer": "Paramaribo", "gold": ["Paramaribo"], "correct": 1, "mean_logprob": -0.07394126802682877}
+{"id": "FR-continent", "qtype": "continent", "question": "Fransa hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.5996676683425903}
+{"id": "BF-capital", "qtype": "capital", "question": "Burkina Faso ülkesinin başkenti neresidir?", "answer": "Ou", "gold": ["Ouagadougou"], "correct": 0, "mean_logprob": -0.43194276094436646}
+{"id": "GM-capital", "qtype": "capital", "question": "Gambiya ülkesinin başkenti neresidir?", "answer": "Cairo", "gold": ["Banjul"], "correct": 0, "mean_logprob": -0.5887366533279419}
+{"id": "PW-capital", "qtype": "capital", "question": "Palau ülkesinin başkenti neresidir?", "answer": "Palau'nun başkenti Palau'dur.", "gold": ["Ngerulmud"], "correct": 0, "mean_logprob": -0.3162566125392914}
+{"id": "ZM-continent", "qtype": "continent", "question": "Zambiya hangi kıtada yer alır?", "answer": "Zambiya Güney Afrika'da yer alar.", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.5574924349784851}
+{"id": "MN-capital", "qtype": "capital", "question": "Moğolistan ülkesinin başkenti neresidir?", "answer": "Ulaanbaatar", "gold": ["Ulaanbaatar", "Ulan Bator", "Ulan Batur"], "correct": 1, "mean_logprob": -0.29098790884017944}
+{"id": "VE-continent", "qtype": "continent", "question": "Venezuela hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Güney Amerika", "South America"], "correct": 0, "mean_logprob": -0.6089698076248169}
+{"id": "KI-capital", "qtype": "capital", "question": "Kiribati ülkesinin başkenti neresidir?", "answer": "Tarawa Atoll", "gold": ["South Tarawa", "Tarawa"], "correct": 1, "mean_logprob": -0.35213562846183777}
+{"id": "IS-continent", "qtype": "continent", "question": "İzlanda hangi kıtada yer alır?", "answer": "Kuzey İzlanda", "gold": ["Europe", "Avrupa"], "correct": 0, "mean_logprob": -0.6175795793533325}
+{"id": "EC-phone", "qtype": "phone", "question": "Ekvador ülkesinin uluslararası telefon kodu nedir?", "answer": "593", "gold": ["+593"], "correct": 1, "mean_logprob": -0.026714561507105827}
+{"id": "LV-capital", "qtype": "capital", "question": "Letonya ülkesinin başkenti neresidir?", "answer": "Vilnius", "gold": ["Riga"], "correct": 0, "mean_logprob": -0.1124047040939331}
+{"id": "ID-capital", "qtype": "capital", "question": "Endonezya ülkesinin başkenti neresidir?", "answer": "Gebze", "gold": ["Jakarta", "Cakarta", "Nusantara"], "correct": 0, "mean_logprob": -0.7865470051765442}
+{"id": "RU-continent", "qtype": "continent", "question": "Rusya hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Europe", "Avrupa", "Asya", "Asia"], "correct": 1, "mean_logprob": -0.600811243057251}
+{"id": "LY-phone", "qtype": "phone", "question": "Libya ülkesinin uluslararası telefon kodu nedir?", "answer": "+218", "gold": ["+218"], "correct": 1, "mean_logprob": -0.6740552186965942}
+{"id": "SN-capital", "qtype": "capital", "question": "Senegal ülkesinin başkenti neresidir?", "answer": "Dakar", "gold": ["Dakar"], "correct": 1, "mean_logprob": -0.10886624455451965}
+{"id": "CR-continent", "qtype": "continent", "question": "Kosta Rika hangi kıtada yer alır?", "answer": "Avrupa", "gold": ["North America", "Central America", "Kuzey Amerika", "Orta Amerika"], "correct": 0, "mean_logprob": -0.33697184920310974}
+{"id": "SC-continent", "qtype": "continent", "question": "Seyşeller hangi kıtada yer alır?", "answer": "Kıbrıs'da", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.6084489226341248}
+{"id": "CY-phone", "qtype": "phone", "question": "Kıbrıs ülkesinin uluslararası telefon kodu nedir?", "answer": "+374", "gold": ["+357"], "correct": 0, "mean_logprob": -0.3249013423919678}
+{"id": "RO-capital", "qtype": "capital", "question": "Romanya ülkesinin başkenti neresidir?", "answer": "Bucharest", "gold": ["Bucharest", "Bükreş"], "correct": 1, "mean_logprob": -0.05637568235397339}
+{"id": "KW-phone", "qtype": "phone", "question": "Kuveyt ülkesinin uluslararası telefon kodu nedir?", "answer": "964", "gold": ["+965"], "correct": 0, "mean_logprob": -0.07855018228292465}
+{"id": "EE-capital", "qtype": "capital", "question": "Estonya ülkesinin başkenti neresidir?", "answer": "Tallinn", "gold": ["Tallinn"], "correct": 1, "mean_logprob": -0.3143008053302765}
+{"id": "KZ-capital", "qtype": "capital", "question": "Kazakistan ülkesinin başkenti neresidir?", "answer": "Almaty", "gold": ["Nur-Sultan", "Astana"], "correct": 0, "mean_logprob": -1.035781741142273}
+{"id": "TJ-continent", "qtype": "continent", "question": "Tacikistan hangi kıtada yer alır?", "answer": "Kuzey Afrika'da", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.823268711566925}
+{"id": "SA-continent", "qtype": "continent", "question": "Suudi Arabistan hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.5805193781852722}
+{"id": "GY-continent", "qtype": "continent", "question": "Guyana hangi kıtada yer alır?", "answer": "Kuzey Afrika'da", "gold": ["Güney Amerika", "South America"], "correct": 0, "mean_logprob": -0.4857009947299957}
+{"id": "MY-capital", "qtype": "capital", "question": "Malezya ülkesinin başkenti neresidir?", "answer": "Kuala Lumpur", "gold": ["Kuala Lumpur", "Putrajaya"], "correct": 1, "mean_logprob": -0.12765885889530182}
+{"id": "VE-capital", "qtype": "capital", "question": "Venezuela ülkesinin başkenti neresidir?", "answer": "Caracas", "gold": ["Caracas"], "correct": 1, "mean_logprob": -0.011466515250504017}
+{"id": "RW-capital", "qtype": "capital", "question": "Ruanda ülkesinin başkenti neresidir?", "answer": "Kigali", "gold": ["Kigali"], "correct": 1, "mean_logprob": -0.01250571757555008}
+{"id": "NE-capital", "qtype": "capital", "question": "Nijer ülkesinin başkenti neresidir?", "answer": "Niğere", "gold": ["Niamey"], "correct": 0, "mean_logprob": -0.45453202724456787}
+{"id": "TO-capital", "qtype": "capital", "question": "Tonga ülkesinin başkenti neresidir?", "answer": "Nukuoro", "gold": ["Nuku'alofa", "Nukualofa"], "correct": 0, "mean_logprob": -0.2694895565509796}
+{"id": "SB-continent", "qtype": "continent", "question": "Solomon Adaları hangi kıtada yer alır?", "answer": "İsrail'de", "gold": ["Okyanusya", "Oceania"], "correct": 0, "mean_logprob": -0.6770457029342651}
+{"id": "AO-phone", "qtype": "phone", "question": "Angola ülkesinin uluslararası telefon kodu nedir?", "answer": "231", "gold": ["+244"], "correct": 0, "mean_logprob": -0.3410329520702362}
+{"id": "BY-phone", "qtype": "phone", "question": "Belarus ülkesinin uluslararası telefon kodu nedir?", "answer": "376", "gold": ["+375"], "correct": 0, "mean_logprob": -0.26605749130249023}
+{"id": "ZM-capital", "qtype": "capital", "question": "Zambiya ülkesinin başkenti neresidir?", "answer": "Zambiya'nın başkenti Lusaka'dır.", "gold": ["Lusaka"], "correct": 1, "mean_logprob": -0.2159613072872162}
+{"id": "BS-capital", "qtype": "capital", "question": "Bahamalar ülkesinin başkenti neresidir?", "answer": "İstanbul", "gold": ["Nassau"], "correct": 0, "mean_logprob": -0.4950002133846283}
+{"id": "PA-phone", "qtype": "phone", "question": "Panama ülkesinin uluslararası telefon kodu nedir?", "answer": "507", "gold": ["+507"], "correct": 1, "mean_logprob": -0.18429799377918243}
+{"id": "MX-continent", "qtype": "continent", "question": "Meksika hangi kıtada yer alır?", "answer": "Kuzey Meksika", "gold": ["North America", "Kuzey Amerika"], "correct": 0, "mean_logprob": -0.2812202274799347}
+{"id": "BG-capital", "qtype": "capital", "question": "Bulgaristan ülkesinin başkenti neresidir?", "answer": "Sofya", "gold": ["Sofya", "Sofia"], "correct": 1, "mean_logprob": -0.5913839340209961}
+{"id": "BB-continent", "qtype": "continent", "question": "Barbados hangi kıtada yer alır?", "answer": "Kuzey Afrika'da", "gold": ["Karayipler", "North America", "Kuzey Amerika", "Caribbean"], "correct": 0, "mean_logprob": -0.4685334861278534}
+{"id": "KE-capital", "qtype": "capital", "question": "Kenya ülkesinin başkenti neresidir?", "answer": "Nairobi", "gold": ["Nairobi"], "correct": 1, "mean_logprob": -0.15890127420425415}
+{"id": "DM-continent", "qtype": "continent", "question": "Dominika hangi kıtada yer alır?", "answer": "Afrika", "gold": ["Karayipler", "North America", "Kuzey Amerika", "Caribbean"], "correct": 0, "mean_logprob": -1.2823550701141357}
+{"id": "MT-phone", "qtype": "phone", "question": "Malta ülkesinin uluslararası telefon kodu nedir?", "answer": "356", "gold": ["+356"], "correct": 1, "mean_logprob": -0.0037395860999822617}
+{"id": "MG-capital", "qtype": "capital", "question": "Madagaskar ülkesinin başkenti neresidir?", "answer": "Antananarivo", "gold": ["Antananarivo"], "correct": 1, "mean_logprob": -0.04454527050256729}
+{"id": "AM-phone", "qtype": "phone", "question": "Ermenistan ülkesinin uluslararası telefon kodu nedir?", "answer": "376", "gold": ["+374"], "correct": 0, "mean_logprob": -0.7363665699958801}
+{"id": "US-capital", "qtype": "capital", "question": "Amerika Birleşik Devletleri ülkesinin başkenti neresidir?", "answer": "Ankara", "gold": ["Washington D.C.", "Washington", "Washington, D.C.", "Vaşington"], "correct": 0, "mean_logprob": -0.3550347089767456}
+{"id": "RS-phone", "qtype": "phone", "question": "Sırbistan ülkesinin uluslararası telefon kodu nedir?", "answer": "+381", "gold": ["+381"], "correct": 1, "mean_logprob": -0.17872990667819977}
+{"id": "CI-phone", "qtype": "phone", "question": "Fildişi Sahili ülkesinin uluslararası telefon kodu nedir?", "answer": "+356", "gold": ["+225"], "correct": 0, "mean_logprob": -0.47027188539505005}
+{"id": "CI-capital", "qtype": "capital", "question": "Fildişi Sahili ülkesinin başkenti neresidir?", "answer": "İzmir", "gold": ["Yamoussoukro"], "correct": 0, "mean_logprob": -0.7059548497200012}
+{"id": "ER-continent", "qtype": "continent", "question": "Eritre hangi kıtada yer alır?", "answer": "Afrika'da", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.7615588307380676}
+{"id": "CZ-phone", "qtype": "phone", "question": "Çekya ülkesinin uluslararası telefon kodu nedir?", "answer": "+992", "gold": ["+420"], "correct": 0, "mean_logprob": -0.3233983814716339}
+{"id": "LU-continent", "qtype": "continent", "question": "Lüksemburg hangi kıtada yer alır?", "answer": "Avrupa'da", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.6127738952636719}
+{"id": "FM-capital", "qtype": "capital", "question": "Mikronezya ülkesinin başkenti neresidir?", "answer": "Athina", "gold": ["Palikir"], "correct": 0, "mean_logprob": -1.0982897281646729}
+{"id": "GW-continent", "qtype": "continent", "question": "Gine-Bissau hangi kıtada yer alır?", "answer": "Afrika'da", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.8603723049163818}
+{"id": "UG-phone", "qtype": "phone", "question": "Uganda ülkesinin uluslararası telefon kodu nedir?", "answer": "234", "gold": ["+256"], "correct": 0, "mean_logprob": -0.5525553226470947}
+{"id": "MC-continent", "qtype": "continent", "question": "Monako hangi kıtada yer alır?", "answer": "Kuzey Afrika'da", "gold": ["Europe", "Avrupa"], "correct": 0, "mean_logprob": -0.41109707951545715}
+{"id": "TO-continent", "qtype": "continent", "question": "Tonga hangi kıtada yer alır?", "answer": "Kuzey Afrika'da", "gold": ["Okyanusya", "Oceania"], "correct": 0, "mean_logprob": -0.341744989156723}
+{"id": "IR-continent", "qtype": "continent", "question": "İran hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.6045202612876892}
+{"id": "ER-capital", "qtype": "capital", "question": "Eritre ülkesinin başkenti neresidir?", "answer": "Asmara", "gold": ["Asmara"], "correct": 1, "mean_logprob": -0.14034238457679749}
+{"id": "LY-continent", "qtype": "continent", "question": "Libya hangi kıtada yer alır?", "answer": "Kuzey Afrika'da", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.4890279769897461}
+{"id": "TH-phone", "qtype": "phone", "question": "Tayland ülkesinin uluslararası telefon kodu nedir?", "answer": "660", "gold": ["+66"], "correct": 0, "mean_logprob": -0.35399341583251953}
+{"id": "MD-continent", "qtype": "continent", "question": "Moldova hangi kıtada yer alır?", "answer": "Avrupa'daki Moldova", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.8024608492851257}
+{"id": "PY-capital", "qtype": "capital", "question": "Paraguay ülkesinin başkenti neresidir?", "answer": "Asunción", "gold": ["Asunción"], "correct": 1, "mean_logprob": -0.0534183643758297}
+{"id": "CN-continent", "qtype": "continent", "question": "Çin hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.7204749584197998}
+{"id": "LB-phone", "qtype": "phone", "question": "Lübnan ülkesinin uluslararası telefon kodu nedir?", "answer": "+90", "gold": ["+961"], "correct": 0, "mean_logprob": -0.11082085967063904}
+{"id": "SV-phone", "qtype": "phone", "question": "El Salvador ülkesinin uluslararası telefon kodu nedir?", "answer": "503", "gold": ["+503"], "correct": 1, "mean_logprob": -0.08211762458086014}
+{"id": "RO-phone", "qtype": "phone", "question": "Romanya ülkesinin uluslararası telefon kodu nedir?", "answer": "376", "gold": ["+40"], "correct": 0, "mean_logprob": -0.3439297676086426}
+{"id": "GA-phone", "qtype": "phone", "question": "Gabon ülkesinin uluslararası telefon kodu nedir?", "answer": "236", "gold": ["+241"], "correct": 0, "mean_logprob": -0.8938806653022766}
+{"id": "LI-continent", "qtype": "continent", "question": "Lihtenştayn hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.60837721824646}
+{"id": "US-phone", "qtype": "phone", "question": "Amerika Birleşik Devletleri ülkesinin uluslararası telefon kodu nedir?", "answer": "+1", "gold": ["+1"], "correct": 1, "mean_logprob": -0.1625567078590393}
+{"id": "NG-capital", "qtype": "capital", "question": "Nijerya ülkesinin başkenti neresidir?", "answer": "Niğere", "gold": ["Abuja"], "correct": 0, "mean_logprob": -0.5445687174797058}
+{"id": "ER-phone", "qtype": "phone", "question": "Eritre ülkesinin uluslararası telefon kodu nedir?", "answer": "00972", "gold": ["+291"], "correct": 0, "mean_logprob": -0.3356263339519501}
+{"id": "LK-capital", "qtype": "capital", "question": "Sri Lanka ülkesinin başkenti neresidir?", "answer": "Kolombiya", "gold": ["Kotte", "Sri Jayawardenepura Kotte", "Colombo"], "correct": 0, "mean_logprob": -0.6306466460227966}
+{"id": "ET-continent", "qtype": "continent", "question": "Etiyopya hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.597432553768158}
+{"id": "BJ-continent", "qtype": "continent", "question": "Benin hangi kıtada yer alır?", "answer": "Afrika'da", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.6741853356361389}
+{"id": "KH-continent", "qtype": "continent", "question": "Kamboçya hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.6725075840950012}
+{"id": "SZ-continent", "qtype": "continent", "question": "Esvatini hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.5274045467376709}
+{"id": "KP-capital", "qtype": "capital", "question": "Kuzey Kore ülkesinin başkenti neresidir?", "answer": "Pyongyang", "gold": ["Pyongyang"], "correct": 1, "mean_logprob": -0.18682782351970673}
+{"id": "SK-continent", "qtype": "continent", "question": "Slovakya hangi kıtada yer alır?", "answer": "Avrupa'daki bir ülke", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.7884482145309448}
+{"id": "FM-continent", "qtype": "continent", "question": "Mikronezya hangi kıtada yer alır?", "answer": "Kıbrıs'da", "gold": ["Okyanusya", "Oceania"], "correct": 0, "mean_logprob": -0.8530229926109314}
+{"id": "ZW-capital", "qtype": "capital", "question": "Zimbabve ülkesinin başkenti neresidir?", "answer": "Zimbabwe'da başkent olarak Harare bulunur.", "gold": ["Harare"], "correct": 1, "mean_logprob": -0.6150392293930054}
+{"id": "BG-continent", "qtype": "continent", "question": "Bulgaristan hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["Europe", "Avrupa"], "correct": 0, "mean_logprob": -0.6271288394927979}
+{"id": "IS-capital", "qtype": "capital", "question": "İzlanda ülkesinin başkenti neresidir?", "answer": "Reykjavik", "gold": ["Reykjavik"], "correct": 1, "mean_logprob": -0.17989131808280945}
+{"id": "LC-continent", "qtype": "continent", "question": "Saint Lucia hangi kıtada yer alır?", "answer": "Kıbrıs Körfezi'de", "gold": ["Karayipler", "North America", "Kuzey Amerika", "Caribbean"], "correct": 0, "mean_logprob": -0.8130713701248169}
+{"id": "TT-continent", "qtype": "continent", "question": "Trinidad ve Tobago hangi kıtada yer alır?", "answer": "Avrupa", "gold": ["Karayipler", "North America", "Kuzey Amerika", "Caribbean"], "correct": 0, "mean_logprob": -0.5602274537086487}
+{"id": "BW-continent", "qtype": "continent", "question": "Botsvana hangi kıtada yer alır?", "answer": "Avrupa", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.81911700963974}
+{"id": "TM-continent", "qtype": "continent", "question": "Türkmenistan hangi kıtada yer alır?", "answer": "Avrupa'dan Balkanlar'ın güneyinde", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.7136529088020325}
+{"id": "PY-phone", "qtype": "phone", "question": "Paraguay ülkesinin uluslararası telefon kodu nedir?", "answer": "593", "gold": ["+595"], "correct": 0, "mean_logprob": -0.27319085597991943}
+{"id": "CZ-continent", "qtype": "continent", "question": "Çekya hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.5343402624130249}
+{"id": "CU-continent", "qtype": "continent", "question": "Küba hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Karayipler", "North America", "Kuzey Amerika", "Caribbean"], "correct": 0, "mean_logprob": -0.6186502575874329}
+{"id": "LS-phone", "qtype": "phone", "question": "Lesotho ülkesinin uluslararası telefon kodu nedir?", "answer": "00266", "gold": ["+266"], "correct": 1, "mean_logprob": -0.12260916084051132}
+{"id": "ST-phone", "qtype": "phone", "question": "São Tomé ve Príncipe ülkesinin uluslararası telefon kodu nedir?", "answer": "256", "gold": ["+239"], "correct": 0, "mean_logprob": -0.7388114929199219}
+{"id": "GT-continent", "qtype": "continent", "question": "Guatemala hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["North America", "Central America", "Kuzey Amerika", "Orta Amerika"], "correct": 0, "mean_logprob": -0.4956565499305725}
+{"id": "BR-continent", "qtype": "continent", "question": "Brezilya hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["Güney Amerika", "South America"], "correct": 0, "mean_logprob": -0.4900003671646118}
+{"id": "MR-phone", "qtype": "phone", "question": "Moritanya ülkesinin uluslararası telefon kodu nedir?", "answer": "+357", "gold": ["+222"], "correct": 0, "mean_logprob": -0.5391446352005005}
+{"id": "KH-capital", "qtype": "capital", "question": "Kamboçya ülkesinin başkenti neresidir?", "answer": "Phnom Penh", "gold": ["Pnom Pen", "Phnom Penh"], "correct": 1, "mean_logprob": -0.12313968688249588}
+{"id": "MV-continent", "qtype": "continent", "question": "Maldivler hangi kıtada yer alır?", "answer": "Kuzey Afrika'da", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.664453387260437}
+{"id": "TT-capital", "qtype": "capital", "question": "Trinidad ve Tobago ülkesinin başkenti neresidir?", "answer": "Port of Spain", "gold": ["Port of Spain"], "correct": 1, "mean_logprob": -0.2993234694004059}
+{"id": "AD-continent", "qtype": "continent", "question": "Andorra hangi kıtada yer alır?", "answer": "Avrupa", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.44896140694618225}
+{"id": "PW-phone", "qtype": "phone", "question": "Palau ülkesinin uluslararası telefon kodu nedir?", "answer": "692", "gold": ["+680"], "correct": 0, "mean_logprob": -0.48698556423187256}
+{"id": "CI-continent", "qtype": "continent", "question": "Fildişi Sahili hangi kıtada yer alır?", "answer": "İngiltere'de", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.6715114116668701}
+{"id": "AM-capital", "qtype": "capital", "question": "Ermenistan ülkesinin başkenti neresidir?", "answer": "Yerevan", "gold": ["Yerevan", "Erivan"], "correct": 1, "mean_logprob": -0.4014753997325897}
+{"id": "BR-capital", "qtype": "capital", "question": "Brezilya ülkesinin başkenti neresidir?", "answer": "Rio de Janeiro", "gold": ["Brasília"], "correct": 0, "mean_logprob": -0.07368097454309464}
+{"id": "KW-continent", "qtype": "continent", "question": "Kuveyt hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Asya", "Asia"], "correct": 0, "mean_logprob": -0.6271149516105652}
+{"id": "SM-capital", "qtype": "capital", "question": "San Marino ülkesinin başkenti neresidir?", "answer": "San Marino'nun başkenti Rimini'dir.", "gold": ["City of San Marino"], "correct": 0, "mean_logprob": -0.3784807026386261}
+{"id": "YE-phone", "qtype": "phone", "question": "Yemen ülkesinin uluslararası telefon kodu nedir?", "answer": "+967", "gold": ["+967"], "correct": 1, "mean_logprob": -0.16609786450862885}
+{"id": "HT-continent", "qtype": "continent", "question": "Haiti hangi kıtada yer alır?", "answer": "Kuzey Afrika'da", "gold": ["Karayipler", "North America", "Kuzey Amerika", "Caribbean"], "correct": 0, "mean_logprob": -0.4353863596916199}
+{"id": "ML-continent", "qtype": "continent", "question": "Mali hangi kıtada yer alır?", "answer": "Avrupa'da", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.7555845975875854}
+{"id": "SI-capital", "qtype": "capital", "question": "Slovenya ülkesinin başkenti neresidir?", "answer": "Ljubljana", "gold": ["Ljubljana", "Lübliyana"], "correct": 1, "mean_logprob": -0.010655384510755539}
+{"id": "NG-continent", "qtype": "continent", "question": "Nijerya hangi kıtada yer alır?", "answer": "Kuzey", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.48157408833503723}
+{"id": "CN-capital", "qtype": "capital", "question": "Çin ülkesinin başkenti neresidir?", "answer": "Beijing", "gold": ["Pekin", "Beijing"], "correct": 1, "mean_logprob": -0.3774535655975342}
+{"id": "TG-continent", "qtype": "continent", "question": "Togo hangi kıtada yer alır?", "answer": "Afrika", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.8846121430397034}
+{"id": "MU-continent", "qtype": "continent", "question": "Mauritius hangi kıtada yer alır?", "answer": "Kıbrıs Körfezi'de", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.7445226907730103}
+{"id": "BY-continent", "qtype": "continent", "question": "Belarus hangi kıtada yer alır?", "answer": "Avrupa'daki bir ülke", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.8027681112289429}
+{"id": "CM-continent", "qtype": "continent", "question": "Kamerun hangi kıtada yer alır?", "answer": "Avrupa", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -0.336210161447525}
+{"id": "MH-continent", "qtype": "continent", "question": "Marshall Adaları hangi kıtada yer alır?", "answer": "Amerika Birleşik Devletleri", "gold": ["Okyanusya", "Oceania"], "correct": 0, "mean_logprob": -0.26635271310806274}
+{"id": "ES-capital", "qtype": "capital", "question": "İspanya ülkesinin başkenti neresidir?", "answer": "İzmir", "gold": ["Madrid"], "correct": 0, "mean_logprob": -0.6390966773033142}
+{"id": "KM-continent", "qtype": "continent", "question": "Komorlar hangi kıtada yer alır?", "answer": "Kıbrıs", "gold": ["Africa", "Afrika"], "correct": 0, "mean_logprob": -1.043332815170288}
+{"id": "CL-capital", "qtype": "capital", "question": "Şili ülkesinin başkenti neresidir?", "answer": "Bosna Hersek'de", "gold": ["Santiago"], "correct": 0, "mean_logprob": -0.6338597536087036}
+{"id": "EE-phone", "qtype": "phone", "question": "Estonya ülkesinin uluslararası telefon kodu nedir?", "answer": "370", "gold": ["+372"], "correct": 0, "mean_logprob": -0.2567983865737915}
+{"id": "LS-capital", "qtype": "capital", "question": "Lesotho ülkesinin başkenti neresidir?", "answer": "Maseru", "gold": ["Maseru"], "correct": 1, "mean_logprob": -0.24591128528118134}
+{"id": "EE-continent", "qtype": "continent", "question": "Estonya hangi kıtada yer alır?", "answer": "Avrupa'dan", "gold": ["Europe", "Avrupa"], "correct": 1, "mean_logprob": -0.6486772298812866}
+{"id": "UG-capital", "qtype": "capital", "question": "Uganda ülkesinin başkenti neresidir?", "answer": "Kampala", "gold": ["Kampala"], "correct": 1, "mean_logprob": -0.06651999056339264}
+{"id": "IQ-capital", "qtype": "capital", "question": "Irak ülkesinin başkenti neresidir?", "answer": "Bagdad", "gold": ["Bağdat", "Baghdad"], "correct": 0, "mean_logprob": -0.2192879617214203}
+{"id": "NI-phone", "qtype": "phone", "question": "Nikaragua ülkesinin uluslararası telefon kodu nedir?", "answer": "505", "gold": ["+505"], "correct": 1, "mean_logprob": -0.39371395111083984}
+{"id": "TJ-capital", "qtype": "capital", "question": "Tacikistan ülkesinin başkenti neresidir?", "answer": "Baku", "gold": ["Dushanbe", "Duşanbe"], "correct": 0, "mean_logprob": -0.2721288800239563}
+{"id": "ME-capital", "qtype": "capital", "question": "Karadağ ülkesinin başkenti neresidir?", "answer": "Bitola", "gold": ["Podgorica", "Podgoritsa"], "correct": 0, "mean_logprob": -0.34073200821876526}
+{"id": "QA-phone", "qtype": "phone", "question": "Katar ülkesinin uluslararası telefon kodu nedir?", "answer": "00965", "gold": ["+974"], "correct": 0, "mean_logprob": -0.21411459147930145}
+{"id": "TN-continent", "qtype": "continent", "question": "Tunus hangi kıtada yer alır?", "answer": "Kuzey Afrika'da", "gold": ["Africa", "Afrika"], "correct": 1, "mean_logprob": -0.6782320737838745}
+{"id": "UY-continent", "qtype": "continent", "question": "Uruguay hangi kıtada yer alır?", "answer": "Kuzey Afrika'da", "gold": ["Güney Amerika", "South America"], "correct": 0, "mean_logprob": -0.5181323885917664}
+{"id": "KR-phone", "qtype": "phone", "question": "Güney Kore ülkesinin uluslararası telefon kodu nedir?", "answer": "+850", "gold": ["+82"], "correct": 0, "mean_logprob": -0.3234897255897522}
+{"id": "BE-phone", "qtype": "phone", "question": "Belçika ülkesinin uluslararası telefon kodu nedir?", "answer": "+32", "gold": ["+32"], "correct": 1, "mean_logprob": -0.05776656046509743}
+{"id": "SB-capital", "qtype": "capital", "question": "Solomon Adaları ülkesinin başkenti neresidir?", "answer": "İzmir", "gold": ["Honiara"], "correct": 0, "mean_logprob": -0.8451852798461914}
+{"id": "PH-capital", "qtype": "capital", "question": "Filipinler ülkesinin başkenti neresidir?", "answer": "Manila", "gold": ["Manila"], "correct": 1, "mean_logprob": -0.34287726879119873}

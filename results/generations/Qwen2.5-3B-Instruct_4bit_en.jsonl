@@ -1,0 +1,553 @@
+{"id": "NE-continent", "qtype": "continent", "question": "On which continent is Niger located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0014352031284943223}
+{"id": "SM-phone", "qtype": "phone", "question": "What is the international calling code of San Marino?", "answer": "378", "gold": ["+378"], "correct": 1, "mean_logprob": -0.003703727386891842}
+{"id": "EG-phone", "qtype": "phone", "question": "What is the international calling code of Egypt?", "answer": "20", "gold": ["+20"], "correct": 1, "mean_logprob": -0.07561883330345154}
+{"id": "BF-phone", "qtype": "phone", "question": "What is the international calling code of Burkina Faso?", "answer": "226", "gold": ["+226"], "correct": 1, "mean_logprob": -0.021586859598755836}
+{"id": "KH-phone", "qtype": "phone", "question": "What is the international calling code of Cambodia?", "answer": "855", "gold": ["+855"], "correct": 1, "mean_logprob": -0.0236467644572258}
+{"id": "ST-continent", "qtype": "continent", "question": "On which continent is São Tomé and Príncipe located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.003450751071795821}
+{"id": "ZM-phone", "qtype": "phone", "question": "What is the international calling code of Zambia?", "answer": "212", "gold": ["+260"], "correct": 0, "mean_logprob": -0.22699512541294098}
+{"id": "GB-continent", "qtype": "continent", "question": "On which continent is the United Kingdom located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.0016815820708870888}
+{"id": "SE-continent", "qtype": "continent", "question": "On which continent is Sweden located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.003997669089585543}
+{"id": "MV-capital", "qtype": "capital", "question": "What is the capital of the Maldives?", "answer": "Male", "gold": ["Malé"], "correct": 1, "mean_logprob": -0.44471803307533264}
+{"id": "NP-capital", "qtype": "capital", "question": "What is the capital of Nepal?", "answer": "Kathmandu", "gold": ["Kathmandu", "Katmandu"], "correct": 1, "mean_logprob": -0.020241666585206985}
+{"id": "GN-continent", "qtype": "continent", "question": "On which continent is Guinea located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0010649253381416202}
+{"id": "TD-phone", "qtype": "phone", "question": "What is the international calling code of Chad?", "answer": "235", "gold": ["+235"], "correct": 1, "mean_logprob": -0.0005690976395271719}
+{"id": "TD-capital", "qtype": "capital", "question": "What is the capital of Chad?", "answer": "N'Djamena", "gold": ["Ndjamena", "N'Djamena"], "correct": 1, "mean_logprob": -0.07929690182209015}
+{"id": "PG-phone", "qtype": "phone", "question": "What is the international calling code of Papua New Guinea?", "answer": "675", "gold": ["+675"], "correct": 1, "mean_logprob": -0.0009056998533196747}
+{"id": "TL-capital", "qtype": "capital", "question": "What is the capital of Timor-Leste?", "answer": "Dili", "gold": ["Dili"], "correct": 1, "mean_logprob": -0.004043574444949627}
+{"id": "JP-phone", "qtype": "phone", "question": "What is the international calling code of Japan?", "answer": "81", "gold": ["+81"], "correct": 1, "mean_logprob": -0.0004846146039199084}
+{"id": "AO-capital", "qtype": "capital", "question": "What is the capital of Angola?", "answer": "Luanda", "gold": ["Luanda"], "correct": 1, "mean_logprob": -0.01244349218904972}
+{"id": "PH-continent", "qtype": "continent", "question": "On which continent is the Philippines located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.0006165986997075379}
+{"id": "MH-phone", "qtype": "phone", "question": "What is the international calling code of the Marshall Islands?", "answer": "166─620", "gold": ["+692"], "correct": 0, "mean_logprob": -0.6846500039100647}
+{"id": "ZW-continent", "qtype": "continent", "question": "On which continent is Zimbabwe located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.005471610929816961}
+{"id": "CD-capital", "qtype": "capital", "question": "What is the capital of the DR Congo?", "answer": "Kinshasa", "gold": ["Kinshasa"], "correct": 1, "mean_logprob": -0.0016173113835975528}
+{"id": "LA-continent", "qtype": "continent", "question": "On which continent is Laos located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.000303818320389837}
+{"id": "BH-continent", "qtype": "continent", "question": "On which continent is Bahrain located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.052199024707078934}
+{"id": "VU-capital", "qtype": "capital", "question": "What is the capital of Vanuatu?", "answer": "Port Vila", "gold": ["Port Vila"], "correct": 1, "mean_logprob": -0.03304031863808632}
+{"id": "TZ-phone", "qtype": "phone", "question": "What is the international calling code of Tanzania?", "answer": "255", "gold": ["+255"], "correct": 1, "mean_logprob": -0.13588891923427582}
+{"id": "IN-continent", "qtype": "continent", "question": "On which continent is India located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.00033087024348787963}
+{"id": "SO-capital", "qtype": "capital", "question": "What is the capital of Somalia?", "answer": "Mogadishu", "gold": ["Mogadişu", "Mogadishu"], "correct": 1, "mean_logprob": -0.01623452454805374}
+{"id": "IT-capital", "qtype": "capital", "question": "What is the capital of Italy?", "answer": "Rome", "gold": ["Roma", "Rome"], "correct": 1, "mean_logprob": -4.744357647723518e-05}
+{"id": "NZ-capital", "qtype": "capital", "question": "What is the capital of New Zealand?", "answer": "Wellington", "gold": ["Wellington"], "correct": 1, "mean_logprob": -0.0007656332454644144}
+{"id": "QA-capital", "qtype": "capital", "question": "What is the capital of Qatar?", "answer": "Doha", "gold": ["Doha"], "correct": 1, "mean_logprob": -0.0006624188390560448}
+{"id": "PT-capital", "qtype": "capital", "question": "What is the capital of Portugal?", "answer": "Lisbon", "gold": ["Lisbon", "Lizbon"], "correct": 1, "mean_logprob": -0.010118928737938404}
+{"id": "GY-capital", "qtype": "capital", "question": "What is the capital of Guyana?", "answer": "Georgetown", "gold": ["Georgetown"], "correct": 1, "mean_logprob": -0.007291048299521208}
+{"id": "GM-phone", "qtype": "phone", "question": "What is the international calling code of the Gambia?", "answer": "220", "gold": ["+220"], "correct": 1, "mean_logprob": -0.004050187300890684}
+{"id": "MD-capital", "qtype": "capital", "question": "What is the capital of Moldova?", "answer": "Chișinău", "gold": ["Chișinău", "Kişinev"], "correct": 1, "mean_logprob": -0.1377996802330017}
+{"id": "DO-capital", "qtype": "capital", "question": "What is the capital of the Dominican Republic?", "answer": "Santo Domingo", "gold": ["Santo Domingo"], "correct": 1, "mean_logprob": -0.012145962566137314}
+{"id": "CY-capital", "qtype": "capital", "question": "What is the capital of Cyprus?", "answer": "Nicosia", "gold": ["Nicosia", "Lefkoşa"], "correct": 1, "mean_logprob": -1.1245254427194595e-05}
+{"id": "PK-capital", "qtype": "capital", "question": "What is the capital of Pakistan?", "answer": "Islamabad", "gold": ["Islamabad", "İslamabad"], "correct": 1, "mean_logprob": -0.0052381400018930435}
+{"id": "BT-capital", "qtype": "capital", "question": "What is the capital of Bhutan?", "answer": "Thimphu", "gold": ["Thimphu"], "correct": 1, "mean_logprob": -0.05189332365989685}
+{"id": "LC-capital", "qtype": "capital", "question": "What is the capital of Saint Lucia?", "answer": "Castries", "gold": ["Castries"], "correct": 1, "mean_logprob": -0.06617274135351181}
+{"id": "LI-capital", "qtype": "capital", "question": "What is the capital of Liechtenstein?", "answer": "Vaduz", "gold": ["Vaduz"], "correct": 1, "mean_logprob": -0.09465993195772171}
+{"id": "MX-capital", "qtype": "capital", "question": "What is the capital of Mexico?", "answer": "Mexico City", "gold": ["Meksiko", "Mexico City"], "correct": 1, "mean_logprob": -0.007856098935008049}
+{"id": "NO-capital", "qtype": "capital", "question": "What is the capital of Norway?", "answer": "Oslo", "gold": ["Oslo"], "correct": 1, "mean_logprob": -0.0005981963477097452}
+{"id": "CO-phone", "qtype": "phone", "question": "What is the international calling code of Colombia?", "answer": "57", "gold": ["+57"], "correct": 1, "mean_logprob": -8.785219688434154e-05}
+{"id": "MK-capital", "qtype": "capital", "question": "What is the capital of North Macedonia?", "answer": "Skopje", "gold": ["Skopje", "Üsküp"], "correct": 1, "mean_logprob": -0.06788550317287445}
+{"id": "DK-phone", "qtype": "phone", "question": "What is the international calling code of Denmark?", "answer": "45", "gold": ["+45"], "correct": 1, "mean_logprob": -9.894311915559229e-06}
+{"id": "CG-phone", "qtype": "phone", "question": "What is the international calling code of Congo?", "answer": "243", "gold": ["+242"], "correct": 0, "mean_logprob": -0.19911611080169678}
+{"id": "ID-phone", "qtype": "phone", "question": "What is the international calling code of Indonesia?", "answer": "62", "gold": ["+62"], "correct": 1, "mean_logprob": -4.96482098242268e-05}
+{"id": "MW-capital", "qtype": "capital", "question": "What is the capital of Malawi?", "answer": "Lilongwe", "gold": ["Lilongwe"], "correct": 1, "mean_logprob": -0.20397228002548218}
+{"id": "AZ-phone", "qtype": "phone", "question": "What is the international calling code of Azerbaijan?", "answer": "994", "gold": ["+994"], "correct": 1, "mean_logprob": -0.001059003989212215}
+{"id": "KR-continent", "qtype": "continent", "question": "On which continent is South Korea located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.0009394046501256526}
+{"id": "HU-capital", "qtype": "capital", "question": "What is the capital of Hungary?", "answer": "Budapest", "gold": ["Budapest", "Budapeşte"], "correct": 1, "mean_logprob": -0.0018414463847875595}
+{"id": "SZ-capital", "qtype": "capital", "question": "What is the capital of Eswatini?", "answer": "Mbabane", "gold": ["Mbabane", "Lobamba"], "correct": 1, "mean_logprob": -0.08120259642601013}
+{"id": "PE-phone", "qtype": "phone", "question": "What is the international calling code of Peru?", "answer": "51", "gold": ["+51"], "correct": 1, "mean_logprob": -6.914096957189031e-06}
+{"id": "SC-phone", "qtype": "phone", "question": "What is the international calling code of the Seychelles?", "answer": "248", "gold": ["+248"], "correct": 1, "mean_logprob": -0.0032009193673729897}
+{"id": "GT-phone", "qtype": "phone", "question": "What is the international calling code of Guatemala?", "answer": "502", "gold": ["+502"], "correct": 1, "mean_logprob": -0.0236048623919487}
+{"id": "HR-continent", "qtype": "continent", "question": "On which continent is Croatia located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.01708257757127285}
+{"id": "GB-phone", "qtype": "phone", "question": "What is the international calling code of the United Kingdom?", "answer": "44", "gold": ["+44"], "correct": 1, "mean_logprob": -0.0001538268697913736}
+{"id": "GE-continent", "qtype": "continent", "question": "On which continent is Georgia located?", "answer": "Asia", "gold": ["Asia", "Avrupa", "Europe", "Asya"], "correct": 1, "mean_logprob": -0.05007006227970123}
+{"id": "MR-continent", "qtype": "continent", "question": "On which continent is Mauritania located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0010339635191485286}
+{"id": "NL-continent", "qtype": "continent", "question": "On which continent is the Netherlands located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.04408072307705879}
+{"id": "EG-capital", "qtype": "capital", "question": "What is the capital of Egypt?", "answer": "Cairo", "gold": ["Kahire", "Cairo"], "correct": 1, "mean_logprob": -7.485799142159522e-05}
+{"id": "JO-continent", "qtype": "continent", "question": "On which continent is Jordan located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.1171785444021225}
+{"id": "NI-capital", "qtype": "capital", "question": "What is the capital of Nicaragua?", "answer": "Managua", "gold": ["Managua"], "correct": 1, "mean_logprob": -0.0019265026785433292}
+{"id": "PK-continent", "qtype": "continent", "question": "On which continent is Pakistan located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.0002890407631639391}
+{"id": "MH-capital", "qtype": "capital", "question": "What is the capital of the Marshall Islands?", "answer": "Majuro", "gold": ["Majuro"], "correct": 1, "mean_logprob": -0.4063278138637543}
+{"id": "BF-continent", "qtype": "continent", "question": "On which continent is Burkina Faso located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.005762274842709303}
+{"id": "KN-continent", "qtype": "continent", "question": "On which continent is Saint Kitts and Nevis located?", "answer": "Caribbean", "gold": ["Caribbean", "Kuzey Amerika", "Karayipler", "North America"], "correct": 1, "mean_logprob": -0.3679242432117462}
+{"id": "CV-continent", "qtype": "continent", "question": "On which continent is Cape Verde located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0048721167258918285}
+{"id": "GT-capital", "qtype": "capital", "question": "What is the capital of Guatemala?", "answer": "Guatemala City", "gold": ["Guatemala City"], "correct": 1, "mean_logprob": -0.010107972659170628}
+{"id": "IN-phone", "qtype": "phone", "question": "What is the international calling code of India?", "answer": "91", "gold": ["+91"], "correct": 1, "mean_logprob": -0.0019094282761216164}
+{"id": "BW-phone", "qtype": "phone", "question": "What is the international calling code of Botswana?", "answer": "267", "gold": ["+267"], "correct": 1, "mean_logprob": -0.06958772987127304}
+{"id": "GE-phone", "qtype": "phone", "question": "What is the international calling code of Georgia?", "answer": "44", "gold": ["+995"], "correct": 0, "mean_logprob": -0.002724363701418042}
+{"id": "MZ-capital", "qtype": "capital", "question": "What is the capital of Mozambique?", "answer": "Maputo", "gold": ["Maputo"], "correct": 1, "mean_logprob": -0.0008905208669602871}
+{"id": "ID-continent", "qtype": "continent", "question": "On which continent is Indonesia located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.0017325166845694184}
+{"id": "CY-continent", "qtype": "continent", "question": "On which continent is Cyprus located?", "answer": "Asia", "gold": ["Asia", "Avrupa", "Europe", "Asya"], "correct": 1, "mean_logprob": -0.07166200876235962}
+{"id": "PG-capital", "qtype": "capital", "question": "What is the capital of Papua New Guinea?", "answer": "Port Moresby", "gold": ["Port Moresby"], "correct": 1, "mean_logprob": -0.001424006768502295}
+{"id": "TR-phone", "qtype": "phone", "question": "What is the international calling code of Türkiye?", "answer": "90", "gold": ["+90"], "correct": 1, "mean_logprob": -0.0014098085230216384}
+{"id": "FI-continent", "qtype": "continent", "question": "On which continent is Finland located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.006745543330907822}
+{"id": "DE-continent", "qtype": "continent", "question": "On which continent is Germany located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.0023072545882314444}
+{"id": "JO-capital", "qtype": "capital", "question": "What is the capital of Jordan?", "answer": "Amman", "gold": ["Amman"], "correct": 1, "mean_logprob": -0.0001405913062626496}
+{"id": "SK-capital", "qtype": "capital", "question": "What is the capital of Slovakia?", "answer": "Bratislava", "gold": ["Bratislava"], "correct": 1, "mean_logprob": -0.018232058733701706}
+{"id": "SI-phone", "qtype": "phone", "question": "What is the international calling code of Slovenia?", "answer": "386", "gold": ["+386"], "correct": 1, "mean_logprob": -0.002645844593644142}
+{"id": "HT-capital", "qtype": "capital", "question": "What is the capital of Haiti?", "answer": "Port-au-Prince", "gold": ["Port-au-Prince"], "correct": 1, "mean_logprob": -0.0013035631272941828}
+{"id": "RS-continent", "qtype": "continent", "question": "On which continent is Serbia located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.009892957285046577}
+{"id": "BH-capital", "qtype": "capital", "question": "What is the capital of Bahrain?", "answer": "Manama", "gold": ["Manama"], "correct": 1, "mean_logprob": -0.025428567081689835}
+{"id": "BN-continent", "qtype": "continent", "question": "On which continent is Brunei located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.0005952732171863317}
+{"id": "NE-phone", "qtype": "phone", "question": "What is the international calling code of Niger?", "answer": "22 phosphorus", "gold": ["+227"], "correct": 0, "mean_logprob": -1.0804109573364258}
+{"id": "PE-continent", "qtype": "continent", "question": "On which continent is Peru located?", "answer": "South America", "gold": ["Güney Amerika", "South America"], "correct": 1, "mean_logprob": -0.07210707664489746}
+{"id": "SV-continent", "qtype": "continent", "question": "On which continent is El Salvador located?", "answer": "North America", "gold": ["Central America", "Kuzey Amerika", "Orta Amerika", "North America"], "correct": 1, "mean_logprob": -0.009528590366244316}
+{"id": "BZ-phone", "qtype": "phone", "question": "What is the international calling code of Belize?", "answer": "501", "gold": ["+501"], "correct": 1, "mean_logprob": -0.005230188835412264}
+{"id": "SD-continent", "qtype": "continent", "question": "On which continent is Sudan located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.002551040844991803}
+{"id": "RW-continent", "qtype": "continent", "question": "On which continent is Rwanda located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.002654007636010647}
+{"id": "MU-capital", "qtype": "capital", "question": "What is the capital of Mauritius?", "answer": "Port Louis", "gold": ["Port Louis"], "correct": 1, "mean_logprob": -0.010541502386331558}
+{"id": "AU-capital", "qtype": "capital", "question": "What is the capital of Australia?", "answer": "Canberra", "gold": ["Canberra", "Kanberra"], "correct": 1, "mean_logprob": -0.0004661334096454084}
+{"id": "LK-continent", "qtype": "continent", "question": "On which continent is Sri Lanka located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.0002208704245276749}
+{"id": "DO-continent", "qtype": "continent", "question": "On which continent is the Dominican Republic located?", "answer": "North America", "gold": ["Caribbean", "Kuzey Amerika", "Karayipler", "North America"], "correct": 1, "mean_logprob": -0.024489901959896088}
+{"id": "NO-phone", "qtype": "phone", "question": "What is the international calling code of Norway?", "answer": "47", "gold": ["+47"], "correct": 1, "mean_logprob": -1.2040039109706413e-05}
+{"id": "GY-phone", "qtype": "phone", "question": "What is the international calling code of Guyana?", "answer": "592", "gold": ["+592"], "correct": 1, "mean_logprob": -7.362866745097563e-05}
+{"id": "DK-continent", "qtype": "continent", "question": "On which continent is Denmark located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.001374491723254323}
+{"id": "ES-phone", "qtype": "phone", "question": "What is the international calling code of Spain?", "answer": "34", "gold": ["+34"], "correct": 1, "mean_logprob": -0.0004905239911749959}
+{"id": "EC-continent", "qtype": "continent", "question": "On which continent is Ecuador located?", "answer": "South America", "gold": ["Güney Amerika", "South America"], "correct": 1, "mean_logprob": -0.1675317883491516}
+{"id": "BN-capital", "qtype": "capital", "question": "What is the capital of Brunei?", "answer": "Bandar Seri Begawan", "gold": ["Bandar Seri Begawan"], "correct": 1, "mean_logprob": -0.03428192809224129}
+{"id": "MA-phone", "qtype": "phone", "question": "What is the international calling code of Morocco?", "answer": "26±2███6", "gold": ["+212"], "correct": 0, "mean_logprob": -1.1703822612762451}
+{"id": "AE-capital", "qtype": "capital", "question": "What is the capital of the United Arab Emirates?", "answer": "Abu Dhabi", "gold": ["Abu Dhabi", "Abu Dabi"], "correct": 1, "mean_logprob": -0.00039985193870961666}
+{"id": "MN-phone", "qtype": "phone", "question": "What is the international calling code of Mongolia?", "answer": "976", "gold": ["+976"], "correct": 1, "mean_logprob": -0.09691054373979568}
+{"id": "CN-phone", "qtype": "phone", "question": "What is the international calling code of China?", "answer": "86", "gold": ["+86"], "correct": 1, "mean_logprob": -0.06077919900417328}
+{"id": "TR-continent", "qtype": "continent", "question": "On which continent is Türkiye located?", "answer": "Asia", "gold": ["Asia", "Avrupa", "Europe", "Asya"], "correct": 1, "mean_logprob": -0.0029341999907046556}
+{"id": "US-continent", "qtype": "continent", "question": "On which continent is the United States located?", "answer": "North America", "gold": ["Kuzey Amerika", "North America"], "correct": 1, "mean_logprob": -0.005537326913326979}
+{"id": "HN-continent", "qtype": "continent", "question": "On which continent is Honduras located?", "answer": "North America", "gold": ["Central America", "Kuzey Amerika", "Orta Amerika", "North America"], "correct": 1, "mean_logprob": -0.014888186007738113}
+{"id": "AT-continent", "qtype": "continent", "question": "On which continent is Austria located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.002593608107417822}
+{"id": "TL-phone", "qtype": "phone", "question": "What is the international calling code of Timor-Leste?", "answer": "62", "gold": ["+670"], "correct": 0, "mean_logprob": -0.009096122346818447}
+{"id": "DZ-continent", "qtype": "continent", "question": "On which continent is Algeria located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0011455409694463015}
+{"id": "NP-phone", "qtype": "phone", "question": "What is the international calling code of Nepal?", "answer": "977", "gold": ["+977"], "correct": 1, "mean_logprob": -8.212883403757587e-05}
+{"id": "ET-capital", "qtype": "capital", "question": "What is the capital of Ethiopia?", "answer": "Addis Ababa", "gold": ["Addis Ababa"], "correct": 1, "mean_logprob": -0.00017004033725243062}
+{"id": "LV-continent", "qtype": "continent", "question": "On which continent is Latvia located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.011634591966867447}
+{"id": "AZ-capital", "qtype": "capital", "question": "What is the capital of Azerbaijan?", "answer": "Baku", "gold": ["Bakü", "Baku"], "correct": 1, "mean_logprob": -0.0014203505124896765}
+{"id": "BG-phone", "qtype": "phone", "question": "What is the international calling code of Bulgaria?", "answer": "42‡", "gold": ["+359"], "correct": 0, "mean_logprob": -1.2457839250564575}
+{"id": "PG-continent", "qtype": "continent", "question": "On which continent is Papua New Guinea located?", "answer": "Asia", "gold": ["Oceania", "Okyanusya"], "correct": 0, "mean_logprob": -0.2996635437011719}
+{"id": "BJ-capital", "qtype": "capital", "question": "What is the capital of Benin?", "answer": "Porto-Novo", "gold": ["Porto-Novo", "Cotonou"], "correct": 1, "mean_logprob": -0.04526767507195473}
+{"id": "FI-capital", "qtype": "capital", "question": "What is the capital of Finland?", "answer": "Helsinki", "gold": ["Helsinki"], "correct": 1, "mean_logprob": -0.11573339998722076}
+{"id": "ES-continent", "qtype": "continent", "question": "On which continent is Spain located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.008313572965562344}
+{"id": "CH-capital", "qtype": "capital", "question": "What is the capital of Switzerland?", "answer": "Bern", "gold": ["Berne", "Bern"], "correct": 1, "mean_logprob": -0.021391388028860092}
+{"id": "MK-phone", "qtype": "phone", "question": "What is the international calling code of North Macedonia?", "answer": "389", "gold": ["+389"], "correct": 1, "mean_logprob": -0.000700244156178087}
+{"id": "DK-capital", "qtype": "capital", "question": "What is the capital of Denmark?", "answer": "Copenhagen", "gold": ["Copenhagen", "Kopenhag"], "correct": 1, "mean_logprob": -0.0002510185004211962}
+{"id": "BO-phone", "qtype": "phone", "question": "What is the international calling code of Bolivia?", "answer": "591", "gold": ["+591"], "correct": 1, "mean_logprob": -0.2847868502140045}
+{"id": "NO-continent", "qtype": "continent", "question": "On which continent is Norway located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.0020826810505241156}
+{"id": "OM-phone", "qtype": "phone", "question": "What is the international calling code of Oman?", "answer": "968", "gold": ["+968"], "correct": 1, "mean_logprob": -0.061246439814567566}
+{"id": "SO-phone", "qtype": "phone", "question": "What is the international calling code of Somalia?", "answer": "252", "gold": ["+252"], "correct": 1, "mean_logprob": -0.08986082673072815}
+{"id": "CM-capital", "qtype": "capital", "question": "What is the capital of Cameroon?", "answer": "Yaoundé", "gold": ["Yaoundé"], "correct": 1, "mean_logprob": -0.000777041248511523}
+{"id": "HR-phone", "qtype": "phone", "question": "What is the international calling code of Croatia?", "answer": "385", "gold": ["+385"], "correct": 1, "mean_logprob": -0.12575878202915192}
+{"id": "GR-continent", "qtype": "continent", "question": "On which continent is Greece located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.060211651027202606}
+{"id": "LV-phone", "qtype": "phone", "question": "What is the international calling code of Latvia?", "answer": "371", "gold": ["+371"], "correct": 1, "mean_logprob": -0.0006204966339282691}
+{"id": "AM-continent", "qtype": "continent", "question": "On which continent is Armenia located?", "answer": "Asia", "gold": ["Asia", "Avrupa", "Europe", "Asya"], "correct": 1, "mean_logprob": -0.0013437775196507573}
+{"id": "BJ-phone", "qtype": "phone", "question": "What is the international calling code of Benin?", "answer": "229", "gold": ["+229"], "correct": 1, "mean_logprob": -0.0007823628839105368}
+{"id": "KN-capital", "qtype": "capital", "question": "What is the capital of Saint Kitts and Nevis?", "answer": "Kingstown", "gold": ["Basseterre"], "correct": 0, "mean_logprob": -0.6376314759254456}
+{"id": "AR-continent", "qtype": "continent", "question": "On which continent is Argentina located?", "answer": "South America", "gold": ["Güney Amerika", "South America"], "correct": 1, "mean_logprob": -0.03812117874622345}
+{"id": "LS-continent", "qtype": "continent", "question": "On which continent is Lesotho located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0015538772568106651}
+{"id": "AR-phone", "qtype": "phone", "question": "What is the international calling code of Argentina?", "answer": "54", "gold": ["+54"], "correct": 1, "mean_logprob": -0.08791236579418182}
+{"id": "TZ-continent", "qtype": "continent", "question": "On which continent is Tanzania located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.002294409554451704}
+{"id": "SE-phone", "qtype": "phone", "question": "What is the international calling code of Sweden?", "answer": "46", "gold": ["+46"], "correct": 1, "mean_logprob": -0.03128534555435181}
+{"id": "IQ-continent", "qtype": "continent", "question": "On which continent is Iraq located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.00989508256316185}
+{"id": "GQ-capital", "qtype": "capital", "question": "What is the capital of Equatorial Guinea?", "answer": "Malabo", "gold": ["Ciudad de la Paz", "Malabo"], "correct": 1, "mean_logprob": -0.0067137181758880615}
+{"id": "KR-capital", "qtype": "capital", "question": "What is the capital of South Korea?", "answer": "Seoul", "gold": ["Seul", "Seoul"], "correct": 1, "mean_logprob": -0.00014982567518018186}
+{"id": "GH-phone", "qtype": "phone", "question": "What is the international calling code of Ghana?", "answer": "264", "gold": ["+233"], "correct": 0, "mean_logprob": -0.1233486756682396}
+{"id": "KP-continent", "qtype": "continent", "question": "On which continent is North Korea located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.0014737708261236548}
+{"id": "DJ-continent", "qtype": "continent", "question": "On which continent is Djibouti located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0031932813581079245}
+{"id": "GA-continent", "qtype": "continent", "question": "On which continent is Gabon located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.006594561971724033}
+{"id": "GA-capital", "qtype": "capital", "question": "What is the capital of Gabon?", "answer": "Libreville", "gold": ["Libreville"], "correct": 1, "mean_logprob": -0.005487233866006136}
+{"id": "MZ-continent", "qtype": "continent", "question": "On which continent is Mozambique located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0030019478872418404}
+{"id": "PT-continent", "qtype": "continent", "question": "On which continent is Portugal located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.05022969841957092}
+{"id": "GN-capital", "qtype": "capital", "question": "What is the capital of Guinea?", "answer": "Conakry", "gold": ["Conakry"], "correct": 1, "mean_logprob": -0.03048117458820343}
+{"id": "KG-continent", "qtype": "continent", "question": "On which continent is Kyrgyzstan located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.00022182388056535274}
+{"id": "TZ-capital", "qtype": "capital", "question": "What is the capital of Tanzania?", "answer": "Dodoma", "gold": ["Dodoma"], "correct": 1, "mean_logprob": -0.14312827587127686}
+{"id": "ME-phone", "qtype": "phone", "question": "What is the international calling code of Montenegro?", "answer": "382", "gold": ["+382"], "correct": 1, "mean_logprob": -0.09447234869003296}
+{"id": "KG-phone", "qtype": "phone", "question": "What is the international calling code of Kyrgyzstan?", "answer": "996", "gold": ["+996"], "correct": 1, "mean_logprob": -0.013020728714764118}
+{"id": "AU-phone", "qtype": "phone", "question": "What is the international calling code of Australia?", "answer": "61", "gold": ["+61"], "correct": 1, "mean_logprob": -0.004164070822298527}
+{"id": "CO-capital", "qtype": "capital", "question": "What is the capital of Colombia?", "answer": "Bogotá", "gold": ["Bogota", "Bogotá"], "correct": 1, "mean_logprob": -0.024720449000597}
+{"id": "SL-phone", "qtype": "phone", "question": "What is the international calling code of Sierra Leone?", "answer": "232", "gold": ["+232"], "correct": 1, "mean_logprob": -9.139374128608324e-07}
+{"id": "LR-capital", "qtype": "capital", "question": "What is the capital of Liberia?", "answer": "Monrovia", "gold": ["Monrovia"], "correct": 1, "mean_logprob": -0.0028924979269504547}
+{"id": "VC-continent", "qtype": "continent", "question": "On which continent is Saint Vincent and the Grenadines located?", "answer": "North America", "gold": ["Caribbean", "Kuzey Amerika", "Karayipler", "North America"], "correct": 1, "mean_logprob": -0.1836986541748047}
+{"id": "LB-continent", "qtype": "continent", "question": "On which continent is Lebanon located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.5027497410774231}
+{"id": "NR-phone", "qtype": "phone", "question": "What is the international calling code of Nauru?", "answer": "683", "gold": ["+674"], "correct": 0, "mean_logprob": -0.2882133424282074}
+{"id": "SG-phone", "qtype": "phone", "question": "What is the international calling code of Singapore?", "answer": "65", "gold": ["+65"], "correct": 1, "mean_logprob": -0.0002738099137786776}
+{"id": "TG-phone", "qtype": "phone", "question": "What is the international calling code of Togo?", "answer": "228", "gold": ["+228"], "correct": 1, "mean_logprob": -0.0013930588029325008}
+{"id": "MK-continent", "qtype": "continent", "question": "On which continent is North Macedonia located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.016360541805624962}
+{"id": "AL-continent", "qtype": "continent", "question": "On which continent is Albania located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.004674222320318222}
+{"id": "OM-continent", "qtype": "continent", "question": "On which continent is Oman located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.0036061275750398636}
+{"id": "LU-phone", "qtype": "phone", "question": "What is the international calling code of Luxembourg?", "answer": "352", "gold": ["+352"], "correct": 1, "mean_logprob": -0.0005878005758859217}
+{"id": "IQ-phone", "qtype": "phone", "question": "What is the international calling code of Iraq?", "answer": "0044", "gold": ["+964"], "correct": 0, "mean_logprob": -0.1721051037311554}
+{"id": "VE-phone", "qtype": "phone", "question": "What is the international calling code of Venezuela?", "answer": "58", "gold": ["+58"], "correct": 1, "mean_logprob": -8.165774488588795e-06}
+{"id": "BA-phone", "qtype": "phone", "question": "What is the international calling code of Bosnia and Herzegovina?", "answer": "387", "gold": ["+387"], "correct": 1, "mean_logprob": -0.011171889491379261}
+{"id": "SA-phone", "qtype": "phone", "question": "What is the international calling code of Saudi Arabia?", "answer": "966", "gold": ["+966"], "correct": 1, "mean_logprob": -0.0002516894892323762}
+{"id": "KE-continent", "qtype": "continent", "question": "On which continent is Kenya located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.006430292036384344}
+{"id": "MZ-phone", "qtype": "phone", "question": "What is the international calling code of Mozambique?", "answer": "258", "gold": ["+258"], "correct": 1, "mean_logprob": -0.012855344451963902}
+{"id": "LT-continent", "qtype": "continent", "question": "On which continent is Lithuania located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.007984742522239685}
+{"id": "TJ-phone", "qtype": "phone", "question": "What is the international calling code of Tajikistan?", "answer": "992", "gold": ["+992"], "correct": 1, "mean_logprob": -0.019655106589198112}
+{"id": "PT-phone", "qtype": "phone", "question": "What is the international calling code of Portugal?", "answer": "350", "gold": ["+351"], "correct": 0, "mean_logprob": -0.04031338170170784}
+{"id": "RO-continent", "qtype": "continent", "question": "On which continent is Romania located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.00996483862400055}
+{"id": "NZ-continent", "qtype": "continent", "question": "On which continent is New Zealand located?", "answer": "Asia", "gold": ["Oceania", "Okyanusya"], "correct": 0, "mean_logprob": -0.5788551568984985}
+{"id": "HT-phone", "qtype": "phone", "question": "What is the international calling code of Haiti?", "answer": "509", "gold": ["+509"], "correct": 1, "mean_logprob": -0.0013103998498991132}
+{"id": "AG-capital", "qtype": "capital", "question": "What is the capital of Antigua and Barbuda?", "answer": "Saint John's", "gold": ["Saint John's", "St. John's"], "correct": 1, "mean_logprob": -0.037077806890010834}
+{"id": "MA-continent", "qtype": "continent", "question": "On which continent is Morocco located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0007795632118359208}
+{"id": "GN-phone", "qtype": "phone", "question": "What is the international calling code of Guinea?", "answer": "249", "gold": ["+224"], "correct": 0, "mean_logprob": -0.30796095728874207}
+{"id": "LR-continent", "qtype": "continent", "question": "On which continent is Liberia located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.019281107932329178}
+{"id": "MC-phone", "qtype": "phone", "question": "What is the international calling code of Monaco?", "answer": "377", "gold": ["+377"], "correct": 1, "mean_logprob": -0.019783904775977135}
+{"id": "PY-continent", "qtype": "continent", "question": "On which continent is Paraguay located?", "answer": "South America", "gold": ["Güney Amerika", "South America"], "correct": 1, "mean_logprob": -0.0482955239713192}
+{"id": "UA-phone", "qtype": "phone", "question": "What is the international calling code of Ukraine?", "answer": "38 Ukraine", "gold": ["+380"], "correct": 0, "mean_logprob": -0.740699827671051}
+{"id": "CD-phone", "qtype": "phone", "question": "What is the international calling code of the DR Congo?", "answer": "243", "gold": ["+243"], "correct": 1, "mean_logprob": -0.0004891878925263882}
+{"id": "ME-continent", "qtype": "continent", "question": "On which continent is Montenegro located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.009912905283272266}
+{"id": "BD-phone", "qtype": "phone", "question": "What is the international calling code of Bangladesh?", "answer": "880", "gold": ["+880"], "correct": 1, "mean_logprob": -0.0005109228077344596}
+{"id": "PW-continent", "qtype": "continent", "question": "On which continent is Palau located?", "answer": "Asia", "gold": ["Oceania", "Okyanusya"], "correct": 0, "mean_logprob": -0.07110059261322021}
+{"id": "AD-phone", "qtype": "phone", "question": "What is the international calling code of Andorra?", "answer": "376", "gold": ["+376"], "correct": 1, "mean_logprob": -8.884369890438393e-05}
+{"id": "PK-phone", "qtype": "phone", "question": "What is the international calling code of Pakistan?", "answer": "92", "gold": ["+92"], "correct": 1, "mean_logprob": -0.008830839768052101}
+{"id": "VN-phone", "qtype": "phone", "question": "What is the international calling code of Vietnam?", "answer": "84", "gold": ["+84"], "correct": 1, "mean_logprob": -0.1333678811788559}
+{"id": "KZ-continent", "qtype": "continent", "question": "On which continent is Kazakhstan located?", "answer": "Asia", "gold": ["Asia", "Avrupa", "Europe", "Asya"], "correct": 1, "mean_logprob": -0.0006797387031838298}
+{"id": "BI-phone", "qtype": "phone", "question": "What is the international calling code of Burundi?", "answer": "256", "gold": ["+257"], "correct": 0, "mean_logprob": -0.1342090666294098}
+{"id": "SN-continent", "qtype": "continent", "question": "On which continent is Senegal located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0015591143164783716}
+{"id": "DZ-phone", "qtype": "phone", "question": "What is the international calling code of Algeria?", "answer": "213", "gold": ["+213"], "correct": 1, "mean_logprob": -0.00025056066806428134}
+{"id": "SR-phone", "qtype": "phone", "question": "What is the international calling code of Suriname?", "answer": "597", "gold": ["+597"], "correct": 1, "mean_logprob": -0.00015986268408596516}
+{"id": "CR-phone", "qtype": "phone", "question": "What is the international calling code of Costa Rica?", "answer": "506", "gold": ["+506"], "correct": 1, "mean_logprob": -0.0029759614262729883}
+{"id": "TN-phone", "qtype": "phone", "question": "What is the international calling code of Tunisia?", "answer": "216", "gold": ["+216"], "correct": 1, "mean_logprob": -0.09437411278486252}
+{"id": "CV-phone", "qtype": "phone", "question": "What is the international calling code of Cape Verde?", "answer": "238", "gold": ["+238"], "correct": 1, "mean_logprob": -0.05434558913111687}
+{"id": "FM-phone", "qtype": "phone", "question": "What is the international calling code of Micronesia?", "answer": "680", "gold": ["+691"], "correct": 0, "mean_logprob": -0.2946765422821045}
+{"id": "UZ-continent", "qtype": "continent", "question": "On which continent is Uzbekistan located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.00027223696815781295}
+{"id": "DE-phone", "qtype": "phone", "question": "What is the international calling code of Germany?", "answer": "49", "gold": ["+49"], "correct": 1, "mean_logprob": -0.0003788848116528243}
+{"id": "IS-phone", "qtype": "phone", "question": "What is the international calling code of Iceland?", "answer": "358", "gold": ["+354"], "correct": 0, "mean_logprob": -0.07559747248888016}
+{"id": "ET-phone", "qtype": "phone", "question": "What is the international calling code of Ethiopia?", "answer": "211", "gold": ["+251"], "correct": 0, "mean_logprob": -0.0016059024492278695}
+{"id": "NA-continent", "qtype": "continent", "question": "On which continent is Namibia located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0037079169414937496}
+{"id": "GR-capital", "qtype": "capital", "question": "What is the capital of Greece?", "answer": "Athens", "gold": ["Athens", "Atina"], "correct": 1, "mean_logprob": -3.9337886846624315e-05}
+{"id": "MD-phone", "qtype": "phone", "question": "What is the international calling code of Moldova?", "answer": "373", "gold": ["+373"], "correct": 1, "mean_logprob": -1.915262510010507e-05}
+{"id": "EG-continent", "qtype": "continent", "question": "On which continent is Egypt located?", "answer": "Africa", "gold": ["Asia", "Afrika", "Africa", "Asya"], "correct": 1, "mean_logprob": -0.004125181119889021}
+{"id": "CH-phone", "qtype": "phone", "question": "What is the international calling code of Switzerland?", "answer": "41", "gold": ["+41"], "correct": 1, "mean_logprob": -0.013486783020198345}
+{"id": "LI-phone", "qtype": "phone", "question": "What is the international calling code of Liechtenstein?", "answer": "423", "gold": ["+423"], "correct": 1, "mean_logprob": -0.039680857211351395}
+{"id": "WS-continent", "qtype": "continent", "question": "On which continent is Samoa located?", "answer": "Oceania", "gold": ["Oceania", "Okyanusya"], "correct": 1, "mean_logprob": -0.09382575005292892}
+{"id": "SE-capital", "qtype": "capital", "question": "What is the capital of Sweden?", "answer": "Stockholm", "gold": ["Stockholm"], "correct": 1, "mean_logprob": -0.0004916280158795416}
+{"id": "GD-capital", "qtype": "capital", "question": "What is the capital of Grenada?", "answer": "Saint George's", "gold": ["Saint George's", "St. George's"], "correct": 1, "mean_logprob": -0.28606581687927246}
+{"id": "BI-continent", "qtype": "continent", "question": "On which continent is Burundi located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.007740739732980728}
+{"id": "IE-phone", "qtype": "phone", "question": "What is the international calling code of Ireland?", "answer": "+353", "gold": ["+353"], "correct": 1, "mean_logprob": -0.015804637223482132}
+{"id": "AG-continent", "qtype": "continent", "question": "On which continent is Antigua and Barbuda located?", "answer": "North America", "gold": ["Caribbean", "Kuzey Amerika", "Karayipler", "North America"], "correct": 1, "mean_logprob": -0.01902524009346962}
+{"id": "AE-continent", "qtype": "continent", "question": "On which continent is the United Arab Emirates located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.003459423314779997}
+{"id": "NI-continent", "qtype": "continent", "question": "On which continent is Nicaragua located?", "answer": "North America", "gold": ["Central America", "Kuzey Amerika", "Orta Amerika", "North America"], "correct": 1, "mean_logprob": -0.01182639878243208}
+{"id": "SA-capital", "qtype": "capital", "question": "What is the capital of Saudi Arabia?", "answer": "Riyadh", "gold": ["Riyadh", "Riyad"], "correct": 1, "mean_logprob": -0.0032252382952719927}
+{"id": "BE-capital", "qtype": "capital", "question": "What is the capital of Belgium?", "answer": "Brussels", "gold": ["Brussels", "Brüksel"], "correct": 1, "mean_logprob": -0.0004916238249279559}
+{"id": "KI-phone", "qtype": "phone", "question": "What is the international calling code of Kiribati?", "answer": "686", "gold": ["+686"], "correct": 1, "mean_logprob": -0.0010977501515299082}
+{"id": "JM-capital", "qtype": "capital", "question": "What is the capital of Jamaica?", "answer": "Kingston", "gold": ["Kingston"], "correct": 1, "mean_logprob": -0.021802397444844246}
+{"id": "CG-capital", "qtype": "capital", "question": "What is the capital of Congo?", "answer": "Kinshasa", "gold": ["Brazzaville"], "correct": 0, "mean_logprob": -0.0011270423419773579}
+{"id": "FR-capital", "qtype": "capital", "question": "What is the capital of France?", "answer": "Paris", "gold": ["Paris"], "correct": 1, "mean_logprob": -9.214453893946484e-05}
+{"id": "LB-capital", "qtype": "capital", "question": "What is the capital of Lebanon?", "answer": "Beirut", "gold": ["Beirut", "Beyrut"], "correct": 1, "mean_logprob": -0.0017202998278662562}
+{"id": "MM-phone", "qtype": "phone", "question": "What is the international calling code of Myanmar?", "answer": "95", "gold": ["+95"], "correct": 1, "mean_logprob": -0.3885827362537384}
+{"id": "MW-phone", "qtype": "phone", "question": "What is the international calling code of Malawi?", "answer": "268", "gold": ["+265"], "correct": 0, "mean_logprob": -0.06953030079603195}
+{"id": "FR-phone", "qtype": "phone", "question": "What is the international calling code of France?", "answer": "33", "gold": ["+33"], "correct": 1, "mean_logprob": -0.0003991920093540102}
+{"id": "BB-capital", "qtype": "capital", "question": "What is the capital of Barbados?", "answer": "Bridgetown", "gold": ["Bridgetown"], "correct": 1, "mean_logprob": -0.003768990747630596}
+{"id": "BR-phone", "qtype": "phone", "question": "What is the international calling code of Brazil?", "answer": "55", "gold": ["+55"], "correct": 1, "mean_logprob": -3.2782497783045983e-06}
+{"id": "IN-capital", "qtype": "capital", "question": "What is the capital of India?", "answer": "New Delhi", "gold": ["Yeni Delhi", "New Delhi"], "correct": 1, "mean_logprob": -0.0031096553429961205}
+{"id": "MU-phone", "qtype": "phone", "question": "What is the international calling code of Mauritius?", "answer": "230", "gold": ["+230"], "correct": 1, "mean_logprob": -0.00802922248840332}
+{"id": "HN-capital", "qtype": "capital", "question": "What is the capital of Honduras?", "answer": "Tegucigalpa", "gold": ["Tegucigalpa"], "correct": 1, "mean_logprob": -0.0005314103909768164}
+{"id": "HN-phone", "qtype": "phone", "question": "What is the international calling code of Honduras?", "answer": "503", "gold": ["+504"], "correct": 0, "mean_logprob": -0.06043006107211113}
+{"id": "CV-capital", "qtype": "capital", "question": "What is the capital of Cape Verde?", "answer": "Praia", "gold": ["Praia"], "correct": 1, "mean_logprob": -0.27716633677482605}
+{"id": "IT-continent", "qtype": "continent", "question": "On which continent is Italy located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.028535017743706703}
+{"id": "BT-phone", "qtype": "phone", "question": "What is the international calling code of Bhutan?", "answer": "91", "gold": ["+975"], "correct": 0, "mean_logprob": -0.1082514077425003}
+{"id": "AE-phone", "qtype": "phone", "question": "What is the international calling code of the United Arab Emirates?", "answer": "971", "gold": ["+971"], "correct": 1, "mean_logprob": -0.04301564767956734}
+{"id": "MY-continent", "qtype": "continent", "question": "On which continent is Malaysia located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.000742398202419281}
+{"id": "FJ-continent", "qtype": "continent", "question": "On which continent is Fiji located?", "answer": "Oceania", "gold": ["Oceania", "Okyanusya"], "correct": 1, "mean_logprob": -0.007044954225420952}
+{"id": "KM-capital", "qtype": "capital", "question": "What is the capital of the Comoros?", "answer": "Moroni", "gold": ["Moroni"], "correct": 1, "mean_logprob": -0.002504904055967927}
+{"id": "JM-continent", "qtype": "continent", "question": "On which continent is Jamaica located?", "answer": "North America", "gold": ["Caribbean", "Kuzey Amerika", "Karayipler", "North America"], "correct": 1, "mean_logprob": -0.08724483847618103}
+{"id": "PL-phone", "qtype": "phone", "question": "What is the international calling code of Poland?", "answer": "48", "gold": ["+48"], "correct": 1, "mean_logprob": -0.012008692137897015}
+{"id": "CZ-capital", "qtype": "capital", "question": "What is the capital of Czechia?", "answer": "Prague", "gold": ["Prague", "Prag"], "correct": 1, "mean_logprob": -0.0013720417628064752}
+{"id": "MT-continent", "qtype": "continent", "question": "On which continent is Malta located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.03725913539528847}
+{"id": "NZ-phone", "qtype": "phone", "question": "What is the international calling code of New Zealand?", "answer": "64", "gold": ["+64"], "correct": 1, "mean_logprob": -9.38721132115461e-05}
+{"id": "TM-capital", "qtype": "capital", "question": "What is the capital of Turkmenistan?", "answer": "Ashgabat", "gold": ["Aşkabat", "Ashgabat"], "correct": 1, "mean_logprob": -0.0009593167342245579}
+{"id": "GE-capital", "qtype": "capital", "question": "What is the capital of Georgia?", "answer": "Tbilisi", "gold": ["Tbilisi", "Tiflis"], "correct": 1, "mean_logprob": -0.032641638070344925}
+{"id": "BW-capital", "qtype": "capital", "question": "What is the capital of Botswana?", "answer": "Gaborone", "gold": ["Gaborone"], "correct": 1, "mean_logprob": -0.002862608293071389}
+{"id": "BZ-capital", "qtype": "capital", "question": "What is the capital of Belize?", "answer": "Belmopan", "gold": ["Belmopan"], "correct": 1, "mean_logprob": -0.020395971834659576}
+{"id": "NA-capital", "qtype": "capital", "question": "What is the capital of Namibia?", "answer": "Windhoek", "gold": ["Windhoek"], "correct": 1, "mean_logprob": -0.010124433785676956}
+{"id": "VN-capital", "qtype": "capital", "question": "What is the capital of Vietnam?", "answer": "Hanoi", "gold": ["Hanoi"], "correct": 1, "mean_logprob": -0.05128444358706474}
+{"id": "UA-capital", "qtype": "capital", "question": "What is the capital of Ukraine?", "answer": "Kyiv/Ukrayina (Kyiv in English)", "gold": ["Kyiv", "Kiev"], "correct": 1, "mean_logprob": -0.3092626631259918}
+{"id": "QA-continent", "qtype": "continent", "question": "On which continent is Qatar located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.002441998338326812}
+{"id": "BH-phone", "qtype": "phone", "question": "What is the international calling code of Bahrain?", "answer": "973", "gold": ["+973"], "correct": 1, "mean_logprob": -0.001143443281762302}
+{"id": "KP-phone", "qtype": "phone", "question": "What is the international calling code of North Korea?", "answer": "858", "gold": ["+850"], "correct": 0, "mean_logprob": -0.013871832750737667}
+{"id": "UY-capital", "qtype": "capital", "question": "What is the capital of Uruguay?", "answer": "Montevideo", "gold": ["Montevideo"], "correct": 1, "mean_logprob": -0.09427407383918762}
+{"id": "CR-capital", "qtype": "capital", "question": "What is the capital of Costa Rica?", "answer": "San José", "gold": ["San José"], "correct": 1, "mean_logprob": -0.05319317430257797}
+{"id": "UG-continent", "qtype": "continent", "question": "On which continent is Uganda located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0033218462485820055}
+{"id": "FJ-phone", "qtype": "phone", "question": "What is the international calling code of Fiji?", "answer": "679", "gold": ["+679"], "correct": 1, "mean_logprob": -0.02544163167476654}
+{"id": "HU-phone", "qtype": "phone", "question": "What is the international calling code of Hungary?", "answer": "46", "gold": ["+36"], "correct": 0, "mean_logprob": -0.5089493989944458}
+{"id": "WS-capital", "qtype": "capital", "question": "What is the capital of Samoa?", "answer": "Apia", "gold": ["Apia"], "correct": 1, "mean_logprob": -0.006769152823835611}
+{"id": "AF-continent", "qtype": "continent", "question": "On which continent is Afghanistan located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.0007007050444371998}
+{"id": "SM-continent", "qtype": "continent", "question": "On which continent is San Marino located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.05619031563401222}
+{"id": "RU-capital", "qtype": "capital", "question": "What is the capital of Russia?", "answer": "Moscow", "gold": ["Moscow", "Moskova"], "correct": 1, "mean_logprob": -0.0012119795428588986}
+{"id": "PA-continent", "qtype": "continent", "question": "On which continent is Panama located?", "answer": "North America", "gold": ["Central America", "Kuzey Amerika", "Orta Amerika", "North America"], "correct": 1, "mean_logprob": -0.03077222965657711}
+{"id": "MM-continent", "qtype": "continent", "question": "On which continent is Myanmar located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.00035553809721022844}
+{"id": "AT-phone", "qtype": "phone", "question": "What is the international calling code of Austria?", "answer": "43", "gold": ["+43"], "correct": 1, "mean_logprob": -7.432331040035933e-05}
+{"id": "MY-phone", "qtype": "phone", "question": "What is the international calling code of Malaysia?", "answer": "60", "gold": ["+60"], "correct": 1, "mean_logprob": -0.0038110276218503714}
+{"id": "ZW-phone", "qtype": "phone", "question": "What is the international calling code of Zimbabwe?", "answer": "716", "gold": ["+263"], "correct": 0, "mean_logprob": -1.0605180263519287}
+{"id": "SS-capital", "qtype": "capital", "question": "What is the capital of South Sudan?", "answer": "Juba", "gold": ["Juba"], "correct": 1, "mean_logprob": -0.02578239142894745}
+{"id": "KI-continent", "qtype": "continent", "question": "On which continent is Kiribati located?", "answer": "Oceania", "gold": ["Oceania", "Okyanusya"], "correct": 1, "mean_logprob": -0.2209065556526184}
+{"id": "SL-continent", "qtype": "continent", "question": "On which continent is Sierra Leone located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.002387651242315769}
+{"id": "LY-capital", "qtype": "capital", "question": "What is the capital of Libya?", "answer": "Tripoli", "gold": ["Trablus", "Tripoli"], "correct": 1, "mean_logprob": -0.000852638331707567}
+{"id": "TH-capital", "qtype": "capital", "question": "What is the capital of Thailand?", "answer": "Bangkok", "gold": ["Bangkok"], "correct": 1, "mean_logprob": -0.00032081195968203247}
+{"id": "KZ-phone", "qtype": "phone", "question": "What is the international calling code of Kazakhstan?", "answer": "754", "gold": ["+7"], "correct": 0, "mean_logprob": -0.9415292143821716}
+{"id": "LK-phone", "qtype": "phone", "question": "What is the international calling code of Sri Lanka?", "answer": "94", "gold": ["+94"], "correct": 1, "mean_logprob": -0.0035407927352935076}
+{"id": "CA-capital", "qtype": "capital", "question": "What is the capital of Canada?", "answer": "Ottawa", "gold": ["Ottava", "Ottawa"], "correct": 1, "mean_logprob": -0.00012065845658071339}
+{"id": "DM-capital", "qtype": "capital", "question": "What is the capital of Dominica?", "answer": "Roseau", "gold": ["Roseau"], "correct": 1, "mean_logprob": -0.09049800038337708}
+{"id": "BA-continent", "qtype": "continent", "question": "On which continent is Bosnia and Herzegovina located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.009127084165811539}
+{"id": "IR-phone", "qtype": "phone", "question": "What is the international calling code of Iran?", "answer": "98", "gold": ["+98"], "correct": 1, "mean_logprob": -0.19484050571918488}
+{"id": "CD-continent", "qtype": "continent", "question": "On which continent is the DR Congo located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0010397987207397819}
+{"id": "MG-continent", "qtype": "continent", "question": "On which continent is Madagascar located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.003650906728580594}
+{"id": "SL-capital", "qtype": "capital", "question": "What is the capital of Sierra Leone?", "answer": "Freetown", "gold": ["Freetown"], "correct": 1, "mean_logprob": -0.03838342800736427}
+{"id": "HR-capital", "qtype": "capital", "question": "What is the capital of Croatia?", "answer": "Zagreb", "gold": ["Zagreb"], "correct": 1, "mean_logprob": -0.07029134780168533}
+{"id": "SR-continent", "qtype": "continent", "question": "On which continent is Suriname located?", "answer": "South America", "gold": ["Güney Amerika", "South America"], "correct": 1, "mean_logprob": -0.01622370071709156}
+{"id": "SC-capital", "qtype": "capital", "question": "What is the capital of the Seychelles?", "answer": "Victoria", "gold": ["Victoria"], "correct": 1, "mean_logprob": -0.025538790971040726}
+{"id": "TV-phone", "qtype": "phone", "question": "What is the international calling code of Tuvalu?", "answer": "688", "gold": ["+688"], "correct": 1, "mean_logprob": -0.00150450284127146}
+{"id": "GR-phone", "qtype": "phone", "question": "What is the international calling code of Greece?", "answer": "30", "gold": ["+30"], "correct": 1, "mean_logprob": -0.2003367394208908}
+{"id": "TO-phone", "qtype": "phone", "question": "What is the international calling code of Tonga?", "answer": "61", "gold": ["+676"], "correct": 0, "mean_logprob": -0.04149789735674858}
+{"id": "CU-phone", "qtype": "phone", "question": "What is the international calling code of Cuba?", "answer": "53", "gold": ["+53"], "correct": 1, "mean_logprob": -0.02186070755124092}
+{"id": "NR-continent", "qtype": "continent", "question": "On which continent is Nauru located?", "answer": "Oceania", "gold": ["Oceania", "Okyanusya"], "correct": 1, "mean_logprob": -0.06592810153961182}
+{"id": "RW-phone", "qtype": "phone", "question": "What is the international calling code of Rwanda?", "answer": "250", "gold": ["+250"], "correct": 1, "mean_logprob": -0.1394854336977005}
+{"id": "MG-phone", "qtype": "phone", "question": "What is the international calling code of Madagascar?", "answer": "26₂", "gold": ["+261"], "correct": 0, "mean_logprob": -0.042097482830286026}
+{"id": "CL-continent", "qtype": "continent", "question": "On which continent is Chile located?", "answer": "South America", "gold": ["Güney Amerika", "South America"], "correct": 1, "mean_logprob": -0.09314440935850143}
+{"id": "AD-capital", "qtype": "capital", "question": "What is the capital of Andorra?", "answer": "Andorra la Vella", "gold": ["Andorra la Vella"], "correct": 1, "mean_logprob": -0.08149503916501999}
+{"id": "SK-phone", "qtype": "phone", "question": "What is the international calling code of Slovakia?", "answer": "421", "gold": ["+421"], "correct": 1, "mean_logprob": -0.005230240989476442}
+{"id": "HU-continent", "qtype": "continent", "question": "On which continent is Hungary located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.007009557913988829}
+{"id": "SD-phone", "qtype": "phone", "question": "What is the international calling code of Sudan?", "answer": "249", "gold": ["+249"], "correct": 1, "mean_logprob": -0.004759018775075674}
+{"id": "FI-phone", "qtype": "phone", "question": "What is the international calling code of Finland?", "answer": "358", "gold": ["+358"], "correct": 1, "mean_logprob": -0.017610304057598114}
+{"id": "BS-continent", "qtype": "continent", "question": "On which continent is the Bahamas located?", "answer": "North America", "gold": ["Caribbean", "Kuzey Amerika", "Karayipler", "North America"], "correct": 1, "mean_logprob": -0.02337483875453472}
+{"id": "MA-capital", "qtype": "capital", "question": "What is the capital of Morocco?", "answer": "Rabat", "gold": ["Rabat"], "correct": 1, "mean_logprob": -0.0016393689438700676}
+{"id": "MW-continent", "qtype": "continent", "question": "On which continent is Malawi located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0036607650108635426}
+{"id": "WS-phone", "qtype": "phone", "question": "What is the international calling code of Samoa?", "answer": "685", "gold": ["+685"], "correct": 1, "mean_logprob": -0.002009066054597497}
+{"id": "GH-continent", "qtype": "continent", "question": "On which continent is Ghana located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0025175088085234165}
+{"id": "KG-capital", "qtype": "capital", "question": "What is the capital of Kyrgyzstan?", "answer": "Bishkek", "gold": ["Bişkek", "Bishkek"], "correct": 1, "mean_logprob": -0.0029525302816182375}
+{"id": "TV-capital", "qtype": "capital", "question": "What is the capital of Tuvalu?", "answer": "Funafuti", "gold": ["Funafuti"], "correct": 1, "mean_logprob": -0.013773729093372822}
+{"id": "BT-continent", "qtype": "continent", "question": "On which continent is Bhutan located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.00018559163436293602}
+{"id": "VU-phone", "qtype": "phone", "question": "What is the international calling code of Vanuatu?", "answer": "678", "gold": ["+678"], "correct": 1, "mean_logprob": -0.08746639639139175}
+{"id": "YE-continent", "qtype": "continent", "question": "On which continent is Yemen located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.015441975556313992}
+{"id": "PH-phone", "qtype": "phone", "question": "What is the international calling code of the Philippines?", "answer": "0063", "gold": ["+63"], "correct": 1, "mean_logprob": -0.014139058068394661}
+{"id": "ZA-phone", "qtype": "phone", "question": "What is the international calling code of South Africa?", "answer": "27", "gold": ["+27"], "correct": 1, "mean_logprob": -0.019625823944807053}
+{"id": "BE-continent", "qtype": "continent", "question": "On which continent is Belgium located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.0065749031491577625}
+{"id": "IT-phone", "qtype": "phone", "question": "What is the international calling code of Italy?", "answer": "39", "gold": ["+39"], "correct": 1, "mean_logprob": -0.009373949840664864}
+{"id": "MN-continent", "qtype": "continent", "question": "On which continent is Mongolia located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.0013230626937001944}
+{"id": "LR-phone", "qtype": "phone", "question": "What is the international calling code of Liberia?", "answer": "231", "gold": ["+231"], "correct": 1, "mean_logprob": -0.01601777784526348}
+{"id": "BZ-continent", "qtype": "continent", "question": "On which continent is Belize located?", "answer": "North America", "gold": ["Central America", "Kuzey Amerika", "Orta Amerika", "North America"], "correct": 1, "mean_logprob": -0.019695505499839783}
+{"id": "MT-capital", "qtype": "capital", "question": "What is the capital of Malta?", "answer": "Valletta", "gold": ["Valletta"], "correct": 1, "mean_logprob": -0.01600654236972332}
+{"id": "GW-phone", "qtype": "phone", "question": "What is the international calling code of Guinea-Bissau?", "answer": "244", "gold": ["+245"], "correct": 0, "mean_logprob": -0.04646632447838783}
+{"id": "SB-phone", "qtype": "phone", "question": "What is the international calling code of the Solomon Islands?", "answer": "677", "gold": ["+677"], "correct": 1, "mean_logprob": -0.0021193199791014194}
+{"id": "FJ-capital", "qtype": "capital", "question": "What is the capital of Fiji?", "answer": "Suva", "gold": ["Suva"], "correct": 1, "mean_logprob": -0.002313661389052868}
+{"id": "TM-phone", "qtype": "phone", "question": "What is the international calling code of Turkmenistan?", "answer": "993", "gold": ["+993"], "correct": 1, "mean_logprob": -0.003464996814727783}
+{"id": "MV-phone", "qtype": "phone", "question": "What is the international calling code of the Maldives?", "answer": "960", "gold": ["+960"], "correct": 1, "mean_logprob": -0.005540595855563879}
+{"id": "UZ-capital", "qtype": "capital", "question": "What is the capital of Uzbekistan?", "answer": "Tashkent", "gold": ["Tashkent", "Taşkent"], "correct": 1, "mean_logprob": -0.0014195609837770462}
+{"id": "JP-continent", "qtype": "continent", "question": "On which continent is Japan located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.0007908792467787862}
+{"id": "AF-capital", "qtype": "capital", "question": "What is the capital of Afghanistan?", "answer": "Kabul", "gold": ["Kabil", "Kabul"], "correct": 1, "mean_logprob": -0.5477002859115601}
+{"id": "CG-continent", "qtype": "continent", "question": "On which continent is Congo located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.017824934795498848}
+{"id": "IR-capital", "qtype": "capital", "question": "What is the capital of Iran?", "answer": "Tehran", "gold": ["Tehran", "Tahran"], "correct": 1, "mean_logprob": -0.027263065800070763}
+{"id": "SI-continent", "qtype": "continent", "question": "On which continent is Slovenia located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.0016551617300137877}
+{"id": "BO-capital", "qtype": "capital", "question": "What is the capital of Bolivia?", "answer": "La Paz", "gold": ["La Paz", "Sucre"], "correct": 1, "mean_logprob": -0.008398573845624924}
+{"id": "DJ-phone", "qtype": "phone", "question": "What is the international calling code of Djibouti?", "answer": "232", "gold": ["+253"], "correct": 0, "mean_logprob": -0.10872238129377365}
+{"id": "LA-capital", "qtype": "capital", "question": "What is the capital of Laos?", "answer": "Vientiane", "gold": ["Vientiane"], "correct": 1, "mean_logprob": -0.04587962105870247}
+{"id": "GD-continent", "qtype": "continent", "question": "On which continent is Grenada located?", "answer": "North America", "gold": ["Caribbean", "Kuzey Amerika", "Karayipler", "North America"], "correct": 1, "mean_logprob": -0.1724502444267273}
+{"id": "CA-phone", "qtype": "phone", "question": "What is the international calling code of Canada?", "answer": "1", "gold": ["+1"], "correct": 1, "mean_logprob": -0.000436091679148376}
+{"id": "CA-continent", "qtype": "continent", "question": "On which continent is Canada located?", "answer": "North America", "gold": ["Kuzey Amerika", "North America"], "correct": 1, "mean_logprob": -0.05192362144589424}
+{"id": "AZ-continent", "qtype": "continent", "question": "On which continent is Azerbaijan located?", "answer": "Asia", "gold": ["Asia", "Avrupa", "Europe", "Asya"], "correct": 1, "mean_logprob": -0.002886298345401883}
+{"id": "TG-capital", "qtype": "capital", "question": "What is the capital of Togo?", "answer": "Lomé", "gold": ["Lomé"], "correct": 1, "mean_logprob": -0.24230223894119263}
+{"id": "CF-capital", "qtype": "capital", "question": "What is the capital of the Central African Republic?", "answer": "Bangui", "gold": ["Bangui"], "correct": 1, "mean_logprob": -0.09945190697908401}
+{"id": "LT-capital", "qtype": "capital", "question": "What is the capital of Lithuania?", "answer": "Vilnius", "gold": ["Vilnius"], "correct": 1, "mean_logprob": -0.0004356378922238946}
+{"id": "JP-capital", "qtype": "capital", "question": "What is the capital of Japan?", "answer": "Tokyo", "gold": ["Tokyo"], "correct": 1, "mean_logprob": -0.0020813026931136847}
+{"id": "GM-continent", "qtype": "continent", "question": "On which continent is the Gambia located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0009332115878351033}
+{"id": "VC-capital", "qtype": "capital", "question": "What is the capital of Saint Vincent and the Grenadines?", "answer": "Kingstown", "gold": ["Kingstown"], "correct": 1, "mean_logprob": -0.009297525510191917}
+{"id": "CM-phone", "qtype": "phone", "question": "What is the international calling code of Cameroon?", "answer": "237", "gold": ["+237"], "correct": 1, "mean_logprob": -2.713930189202074e-05}
+{"id": "OM-capital", "qtype": "capital", "question": "What is the capital of Oman?", "answer": "Muscat", "gold": ["Maskat", "Muscat"], "correct": 1, "mean_logprob": -0.007634667679667473}
+{"id": "NG-phone", "qtype": "phone", "question": "What is the international calling code of Nigeria?", "answer": "234", "gold": ["+234"], "correct": 1, "mean_logprob": -1.8914119209512137e-05}
+{"id": "SY-continent", "qtype": "continent", "question": "On which continent is Syria located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.015594209544360638}
+{"id": "AR-capital", "qtype": "capital", "question": "What is the capital of Argentina?", "answer": "Buenos Aires", "gold": ["Buenos Aires"], "correct": 1, "mean_logprob": -0.00022718505351804197}
+{"id": "JO-phone", "qtype": "phone", "question": "What is the international calling code of Jordan?", "answer": "962", "gold": ["+962"], "correct": 1, "mean_logprob": -0.0026248653884977102}
+{"id": "KM-phone", "qtype": "phone", "question": "What is the international calling code of the Comoros?", "answer": "269", "gold": ["+269"], "correct": 1, "mean_logprob": -0.0011845724657177925}
+{"id": "NL-phone", "qtype": "phone", "question": "What is the international calling code of the Netherlands?", "answer": "31", "gold": ["+31"], "correct": 1, "mean_logprob": -0.00991887878626585}
+{"id": "CH-continent", "qtype": "continent", "question": "On which continent is Switzerland located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.004591161385178566}
+{"id": "YE-capital", "qtype": "capital", "question": "What is the capital of Yemen?", "answer": "Sanaa", "gold": ["Sana'a", "Sanaa", "Sana"], "correct": 1, "mean_logprob": -0.005681473761796951}
+{"id": "GH-capital", "qtype": "capital", "question": "What is the capital of Ghana?", "answer": "Accra", "gold": ["Accra"], "correct": 1, "mean_logprob": -0.00019403955957386643}
+{"id": "TL-continent", "qtype": "continent", "question": "On which continent is Timor-Leste located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.018978673964738846}
+{"id": "MR-capital", "qtype": "capital", "question": "What is the capital of Mauritania?", "answer": "Nouakchott", "gold": ["Nouakchott"], "correct": 1, "mean_logprob": -0.017279360443353653}
+{"id": "BD-capital", "qtype": "capital", "question": "What is the capital of Bangladesh?", "answer": "Dhaka", "gold": ["Dhaka", "Dakka"], "correct": 1, "mean_logprob": -0.0006233178428374231}
+{"id": "TV-continent", "qtype": "continent", "question": "On which continent is Tuvalu located?", "answer": "Oceania", "gold": ["Oceania", "Okyanusya"], "correct": 1, "mean_logprob": -0.01566549949347973}
+{"id": "SN-phone", "qtype": "phone", "question": "What is the international calling code of Senegal?", "answer": "233", "gold": ["+221"], "correct": 0, "mean_logprob": -0.2000339776277542}
+{"id": "SO-continent", "qtype": "continent", "question": "On which continent is Somalia located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0028393452521413565}
+{"id": "PL-capital", "qtype": "capital", "question": "What is the capital of Poland?", "answer": "Warsaw", "gold": ["Warsaw", "Varşova"], "correct": 1, "mean_logprob": -0.0007373634725809097}
+{"id": "VN-continent", "qtype": "continent", "question": "On which continent is Vietnam located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.0001599660754436627}
+{"id": "IE-capital", "qtype": "capital", "question": "What is the capital of Ireland?", "answer": "Dublin", "gold": ["Dublin"], "correct": 1, "mean_logprob": -0.0031354189850389957}
+{"id": "TR-capital", "qtype": "capital", "question": "What is the capital of Türkiye?", "answer": "Ankara", "gold": ["Ankara"], "correct": 1, "mean_logprob": -0.046026457101106644}
+{"id": "NR-capital", "qtype": "capital", "question": "What is the capital of Nauru?", "answer": "Yarené", "gold": ["Yaren"], "correct": 0, "mean_logprob": -0.5879998207092285}
+{"id": "SD-capital", "qtype": "capital", "question": "What is the capital of Sudan?", "answer": "Khartoum", "gold": ["Hartum", "Khartoum"], "correct": 1, "mean_logprob": -0.03002898395061493}
+{"id": "PL-continent", "qtype": "continent", "question": "On which continent is Poland located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.0027838307432830334}
+{"id": "CO-continent", "qtype": "continent", "question": "On which continent is Colombia located?", "answer": "North America", "gold": ["Güney Amerika", "South America"], "correct": 0, "mean_logprob": -0.34462687373161316}
+{"id": "KE-phone", "qtype": "phone", "question": "What is the international calling code of Kenya?", "answer": "254", "gold": ["+254"], "correct": 1, "mean_logprob": -0.0005419007502496243}
+{"id": "PE-capital", "qtype": "capital", "question": "What is the capital of Peru?", "answer": "Lima", "gold": ["Lima"], "correct": 1, "mean_logprob": -0.014765704050660133}
+{"id": "NL-capital", "qtype": "capital", "question": "What is the capital of the Netherlands?", "answer": "Amsterdam", "gold": ["Amsterdam"], "correct": 1, "mean_logprob": -0.00014392709999810904}
+{"id": "SS-phone", "qtype": "phone", "question": "What is the international calling code of South Sudan?", "answer": "249", "gold": ["+211"], "correct": 0, "mean_logprob": -0.21168959140777588}
+{"id": "CL-phone", "qtype": "phone", "question": "What is the international calling code of Chile?", "answer": "56", "gold": ["+56"], "correct": 1, "mean_logprob": -0.001306920894421637}
+{"id": "AL-capital", "qtype": "capital", "question": "What is the capital of Albania?", "answer": "Tirana", "gold": ["Tirana", "Tiran"], "correct": 1, "mean_logprob": -0.002073281677439809}
+{"id": "PA-capital", "qtype": "capital", "question": "What is the capital of Panama?", "answer": "Panama City", "gold": ["Panama City"], "correct": 1, "mean_logprob": -0.029598459601402283}
+{"id": "AO-continent", "qtype": "continent", "question": "On which continent is Angola located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.005439480766654015}
+{"id": "SY-capital", "qtype": "capital", "question": "What is the capital of Syria?", "answer": "Damascus", "gold": ["Damascus", "Şam"], "correct": 1, "mean_logprob": -0.12784110009670258}
+{"id": "GQ-continent", "qtype": "continent", "question": "On which continent is Equatorial Guinea located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0022754985839128494}
+{"id": "SY-phone", "qtype": "phone", "question": "What is the international calling code of Syria?", "answer": "963", "gold": ["+963"], "correct": 1, "mean_logprob": -0.001144004287198186}
+{"id": "UZ-phone", "qtype": "phone", "question": "What is the international calling code of Uzbekistan?", "answer": "998", "gold": ["+998"], "correct": 1, "mean_logprob": -9.893632523017004e-05}
+{"id": "BO-continent", "qtype": "continent", "question": "On which continent is Bolivia located?", "answer": "South America", "gold": ["Güney Amerika", "South America"], "correct": 1, "mean_logprob": -0.10200119018554688}
+{"id": "SV-capital", "qtype": "capital", "question": "What is the capital of El Salvador?", "answer": "San Salvador", "gold": ["San Salvador"], "correct": 1, "mean_logprob": -0.03576831892132759}
+{"id": "ZA-capital", "qtype": "capital", "question": "What is the capital of South Africa?", "answer": "Pretoria", "gold": ["Bloemfontein", "Pretoria", "Cape Town"], "correct": 1, "mean_logprob": -0.12361034005880356}
+{"id": "SS-continent", "qtype": "continent", "question": "On which continent is South Sudan located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.002083751605823636}
+{"id": "MM-capital", "qtype": "capital", "question": "What is the capital of Myanmar?", "answer": "Yangon", "gold": ["Naypyitaw", "Nay Pyi Taw", "Naypyidaw"], "correct": 0, "mean_logprob": -0.00693913921713829}
+{"id": "UY-phone", "qtype": "phone", "question": "What is the international calling code of Uruguay?", "answer": "51", "gold": ["+598"], "correct": 0, "mean_logprob": -0.34679239988327026}
+{"id": "AL-phone", "qtype": "phone", "question": "What is the international calling code of Albania?", "answer": "00355", "gold": ["+355"], "correct": 1, "mean_logprob": -0.10372427850961685}
+{"id": "BD-continent", "qtype": "continent", "question": "On which continent is Bangladesh located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -9.536288416711614e-05}
+{"id": "MX-phone", "qtype": "phone", "question": "What is the international calling code of Mexico?", "answer": "52", "gold": ["+52"], "correct": 1, "mean_logprob": -0.0003876550472341478}
+{"id": "TD-continent", "qtype": "continent", "question": "On which continent is Chad located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0030739696230739355}
+{"id": "LA-phone", "qtype": "phone", "question": "What is the international calling code of Laos?", "answer": "856", "gold": ["+856"], "correct": 1, "mean_logprob": -0.029379213228821754}
+{"id": "ML-phone", "qtype": "phone", "question": "What is the international calling code of Mali?", "answer": "223", "gold": ["+223"], "correct": 1, "mean_logprob": -0.06821263581514359}
+{"id": "LT-phone", "qtype": "phone", "question": "What is the international calling code of Lithuania?", "answer": "370", "gold": ["+370"], "correct": 1, "mean_logprob": -0.008574008010327816}
+{"id": "AT-capital", "qtype": "capital", "question": "What is the capital of Austria?", "answer": "Vienna", "gold": ["Viyana", "Vienna"], "correct": 1, "mean_logprob": -0.00021179160103201866}
+{"id": "RU-phone", "qtype": "phone", "question": "What is the international calling code of Russia?", "answer": "70", "gold": ["+7"], "correct": 0, "mean_logprob": -0.3179772198200226}
+{"id": "NA-phone", "qtype": "phone", "question": "What is the international calling code of Namibia?", "answer": "264", "gold": ["+264"], "correct": 1, "mean_logprob": -0.00030618879827670753}
+{"id": "BY-capital", "qtype": "capital", "question": "What is the capital of Belarus?", "answer": "Minsk", "gold": ["Minsk"], "correct": 1, "mean_logprob": -0.0048765321262180805}
+{"id": "BI-capital", "qtype": "capital", "question": "What is the capital of Burundi?", "answer": "Bujumbura", "gold": ["Gitega"], "correct": 0, "mean_logprob": -0.00923728384077549}
+{"id": "BA-capital", "qtype": "capital", "question": "What is the capital of Bosnia and Herzegovina?", "answer": "Sarajevo", "gold": ["Sarajevo", "Saraybosna"], "correct": 1, "mean_logprob": -0.30619868636131287}
+{"id": "IE-continent", "qtype": "continent", "question": "On which continent is Ireland located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.002922432729974389}
+{"id": "TH-continent", "qtype": "continent", "question": "On which continent is Thailand located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.0001512651506345719}
+{"id": "CF-phone", "qtype": "phone", "question": "What is the international calling code of the Central African Republic?", "answer": "236", "gold": ["+236"], "correct": 1, "mean_logprob": -0.0026195580139756203}
+{"id": "GQ-phone", "qtype": "phone", "question": "What is the international calling code of Equatorial Guinea?", "answer": "244", "gold": ["+240"], "correct": 0, "mean_logprob": -0.19457773864269257}
+{"id": "CU-capital", "qtype": "capital", "question": "What is the capital of Cuba?", "answer": "Havana", "gold": ["Havana"], "correct": 1, "mean_logprob": -0.00925240758806467}
+{"id": "SG-continent", "qtype": "continent", "question": "On which continent is Singapore located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.00013171759201213717}
+{"id": "RS-capital", "qtype": "capital", "question": "What is the capital of Serbia?", "answer": "Belgrade", "gold": ["Belgrad", "Belgrade"], "correct": 1, "mean_logprob": -0.017052248120307922}
+{"id": "EC-capital", "qtype": "capital", "question": "What is the capital of Ecuador?", "answer": "Quito", "gold": ["Quito"], "correct": 1, "mean_logprob": -0.27052655816078186}
+{"id": "NP-continent", "qtype": "continent", "question": "On which continent is Nepal located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.00021669900161214173}
+{"id": "AF-phone", "qtype": "phone", "question": "What is the international calling code of Afghanistan?", "answer": "93", "gold": ["+93"], "correct": 1, "mean_logprob": -0.00023380073253065348}
+{"id": "DE-capital", "qtype": "capital", "question": "What is the capital of Germany?", "answer": "Berlin", "gold": ["Berlin"], "correct": 1, "mean_logprob": -2.884823152271565e-05}
+{"id": "VU-continent", "qtype": "continent", "question": "On which continent is Vanuatu located?", "answer": "Oceania", "gold": ["Oceania", "Okyanusya"], "correct": 1, "mean_logprob": -0.040046270936727524}
+{"id": "GB-capital", "qtype": "capital", "question": "What is the capital of the United Kingdom?", "answer": "London", "gold": ["London", "Londra"], "correct": 1, "mean_logprob": -1.8358061424805783e-05}
+{"id": "ML-capital", "qtype": "capital", "question": "What is the capital of Mali?", "answer": "Bamako", "gold": ["Bamako"], "correct": 1, "mean_logprob": -0.008376612327992916}
+{"id": "SZ-phone", "qtype": "phone", "question": "What is the international calling code of Eswatini?", "answer": "+268", "gold": ["+268"], "correct": 1, "mean_logprob": -0.19618535041809082}
+{"id": "UA-continent", "qtype": "continent", "question": "On which continent is Ukraine located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.05415205657482147}
+{"id": "BN-phone", "qtype": "phone", "question": "What is the international calling code of Brunei?", "answer": "673", "gold": ["+673"], "correct": 1, "mean_logprob": -0.04629701375961304}
+{"id": "SR-capital", "qtype": "capital", "question": "What is the capital of Suriname?", "answer": "Paramaribo", "gold": ["Paramaribo"], "correct": 1, "mean_logprob": -0.0010662057902663946}
+{"id": "FR-continent", "qtype": "continent", "question": "On which continent is France located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.005801861174404621}
+{"id": "BF-capital", "qtype": "capital", "question": "What is the capital of Burkina Faso?", "answer": "Ouagadougou", "gold": ["Ouagadougou"], "correct": 1, "mean_logprob": -0.016865169629454613}
+{"id": "GM-capital", "qtype": "capital", "question": "What is the capital of the Gambia?", "answer": "Banjul", "gold": ["Banjul"], "correct": 1, "mean_logprob": -0.05068884417414665}
+{"id": "PW-capital", "qtype": "capital", "question": "What is the capital of Palau?", "answer": "Ngerul Mprek", "gold": ["Ngerulmud"], "correct": 0, "mean_logprob": -0.34320202469825745}
+{"id": "ZM-continent", "qtype": "continent", "question": "On which continent is Zambia located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0040741306729614735}
+{"id": "MN-capital", "qtype": "capital", "question": "What is the capital of Mongolia?", "answer": "Ulaanbaatar", "gold": ["Ulan Bator", "Ulan Batur", "Ulaanbaatar"], "correct": 1, "mean_logprob": -0.012522776611149311}
+{"id": "VE-continent", "qtype": "continent", "question": "On which continent is Venezuela located?", "answer": "North America", "gold": ["Güney Amerika", "South America"], "correct": 0, "mean_logprob": -0.24395506083965302}
+{"id": "KI-capital", "qtype": "capital", "question": "What is the capital of Kiribati?", "answer": "Tarawa", "gold": ["South Tarawa", "Tarawa"], "correct": 1, "mean_logprob": -0.05500984936952591}
+{"id": "IS-continent", "qtype": "continent", "question": "On which continent is Iceland located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.011246737092733383}
+{"id": "EC-phone", "qtype": "phone", "question": "What is the international calling code of Ecuador?", "answer": "593", "gold": ["+593"], "correct": 1, "mean_logprob": -0.06274779886007309}
+{"id": "LV-capital", "qtype": "capital", "question": "What is the capital of Latvia?", "answer": "Riga", "gold": ["Riga"], "correct": 1, "mean_logprob": -0.005355372093617916}
+{"id": "ID-capital", "qtype": "capital", "question": "What is the capital of Indonesia?", "answer": "Jakarta", "gold": ["Jakarta", "Nusantara", "Cakarta"], "correct": 1, "mean_logprob": -0.0007784914341755211}
+{"id": "RU-continent", "qtype": "continent", "question": "On which continent is Russia located?", "answer": "Asia", "gold": ["Asia", "Avrupa", "Europe", "Asya"], "correct": 1, "mean_logprob": -0.03602098301053047}
+{"id": "LY-phone", "qtype": "phone", "question": "What is the international calling code of Libya?", "answer": "218", "gold": ["+218"], "correct": 1, "mean_logprob": -0.1254798322916031}
+{"id": "SN-capital", "qtype": "capital", "question": "What is the capital of Senegal?", "answer": "Dakar", "gold": ["Dakar"], "correct": 1, "mean_logprob": -0.17462968826293945}
+{"id": "CR-continent", "qtype": "continent", "question": "On which continent is Costa Rica located?", "answer": "North America", "gold": ["Central America", "Kuzey Amerika", "Orta Amerika", "North America"], "correct": 1, "mean_logprob": -0.01065034605562687}
+{"id": "SC-continent", "qtype": "continent", "question": "On which continent is the Seychelles located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.017822828143835068}
+{"id": "CY-phone", "qtype": "phone", "question": "What is the international calling code of Cyprus?", "answer": "357", "gold": ["+357"], "correct": 1, "mean_logprob": -0.013840910978615284}
+{"id": "RO-capital", "qtype": "capital", "question": "What is the capital of Romania?", "answer": "Bucharest", "gold": ["Bucharest", "Bükreş"], "correct": 1, "mean_logprob": -0.02945793978869915}
+{"id": "KW-phone", "qtype": "phone", "question": "What is the international calling code of Kuwait?", "answer": "965", "gold": ["+965"], "correct": 1, "mean_logprob": -0.0002970440255012363}
+{"id": "EE-capital", "qtype": "capital", "question": "What is the capital of Estonia?", "answer": "Tallinn", "gold": ["Tallinn"], "correct": 1, "mean_logprob": -0.049561262130737305}
+{"id": "KZ-capital", "qtype": "capital", "question": "What is the capital of Kazakhstan?", "answer": "Nur-Sultan (formerly Astana)", "gold": ["Astana", "Nur-Sultan"], "correct": 1, "mean_logprob": -0.19509631395339966}
+{"id": "TJ-continent", "qtype": "continent", "question": "On which continent is Tajikistan located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.00014053787162993103}
+{"id": "SA-continent", "qtype": "continent", "question": "On which continent is Saudi Arabia located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.008362160995602608}
+{"id": "GY-continent", "qtype": "continent", "question": "On which continent is Guyana located?", "answer": "South America", "gold": ["Güney Amerika", "South America"], "correct": 1, "mean_logprob": -0.054360102862119675}
+{"id": "MY-capital", "qtype": "capital", "question": "What is the capital of Malaysia?", "answer": "Kuala Lumpur", "gold": ["Kuala Lumpur", "Putrajaya"], "correct": 1, "mean_logprob": -0.004740079399198294}
+{"id": "VE-capital", "qtype": "capital", "question": "What is the capital of Venezuela?", "answer": "Caracas", "gold": ["Caracas"], "correct": 1, "mean_logprob": -0.00011943852587137371}
+{"id": "RW-capital", "qtype": "capital", "question": "What is the capital of Rwanda?", "answer": "Kigali", "gold": ["Kigali"], "correct": 1, "mean_logprob": -0.0002687184314709157}
+{"id": "NE-capital", "qtype": "capital", "question": "What is the capital of Niger?", "answer": "Niamey", "gold": ["Niamey"], "correct": 1, "mean_logprob": -0.002685597399249673}
+{"id": "TO-capital", "qtype": "capital", "question": "What is the capital of Tonga?", "answer": "Nuku'alofa", "gold": ["Nukualofa", "Nuku'alofa"], "correct": 1, "mean_logprob": -0.08473316580057144}
+{"id": "SB-continent", "qtype": "continent", "question": "On which continent is the Solomon Islands located?", "answer": "Oceania", "gold": ["Oceania", "Okyanusya"], "correct": 1, "mean_logprob": -0.02500317431986332}
+{"id": "AO-phone", "qtype": "phone", "question": "What is the international calling code of Angola?", "answer": "244", "gold": ["+244"], "correct": 1, "mean_logprob": -0.009762500412762165}
+{"id": "BY-phone", "qtype": "phone", "question": "What is the international calling code of Belarus?", "answer": "375", "gold": ["+375"], "correct": 1, "mean_logprob": -0.007868521846830845}
+{"id": "ZM-capital", "qtype": "capital", "question": "What is the capital of Zambia?", "answer": "Lusaka", "gold": ["Lusaka"], "correct": 1, "mean_logprob": -0.005998255219310522}
+{"id": "BS-capital", "qtype": "capital", "question": "What is the capital of the Bahamas?", "answer": "Nassau", "gold": ["Nassau"], "correct": 1, "mean_logprob": -0.0063291676342487335}
+{"id": "PA-phone", "qtype": "phone", "question": "What is the international calling code of Panama?", "answer": "507", "gold": ["+507"], "correct": 1, "mean_logprob": -0.008351900614798069}
+{"id": "MX-continent", "qtype": "continent", "question": "On which continent is Mexico located?", "answer": "North America", "gold": ["Kuzey Amerika", "North America"], "correct": 1, "mean_logprob": -0.014479045756161213}
+{"id": "BG-capital", "qtype": "capital", "question": "What is the capital of Bulgaria?", "answer": "Sofia", "gold": ["Sofia", "Sofya"], "correct": 1, "mean_logprob": -0.0008923534187488258}
+{"id": "BB-continent", "qtype": "continent", "question": "On which continent is Barbados located?", "answer": "North America", "gold": ["Caribbean", "Kuzey Amerika", "Karayipler", "North America"], "correct": 1, "mean_logprob": -0.019626202061772346}
+{"id": "KE-capital", "qtype": "capital", "question": "What is the capital of Kenya?", "answer": "Nairobi", "gold": ["Nairobi"], "correct": 1, "mean_logprob": -0.0032517951913177967}
+{"id": "DM-continent", "qtype": "continent", "question": "On which continent is Dominica located?", "answer": "North America", "gold": ["Caribbean", "Kuzey Amerika", "Karayipler", "North America"], "correct": 1, "mean_logprob": -0.0985109880566597}
+{"id": "MT-phone", "qtype": "phone", "question": "What is the international calling code of Malta?", "answer": "356", "gold": ["+356"], "correct": 1, "mean_logprob": -0.0037186064291745424}
+{"id": "MG-capital", "qtype": "capital", "question": "What is the capital of Madagascar?", "answer": "Antananarivo", "gold": ["Antananarivo"], "correct": 1, "mean_logprob": -0.013152278028428555}
+{"id": "AM-phone", "qtype": "phone", "question": "What is the international calling code of Armenia?", "answer": "961", "gold": ["+374"], "correct": 0, "mean_logprob": -0.1472802609205246}
+{"id": "US-capital", "qtype": "capital", "question": "What is the capital of the United States?", "answer": "Washington, D.C.", "gold": ["Washington D.C.", "Washington, D.C.", "Vaşington", "Washington"], "correct": 1, "mean_logprob": -0.0028928739484399557}
+{"id": "RS-phone", "qtype": "phone", "question": "What is the international calling code of Serbia?", "answer": "463", "gold": ["+381"], "correct": 0, "mean_logprob": -0.0970771536231041}
+{"id": "CI-phone", "qtype": "phone", "question": "What is the international calling code of Ivory Coast?", "answer": "229", "gold": ["+225"], "correct": 0, "mean_logprob": -0.17117537558078766}
+{"id": "CI-capital", "qtype": "capital", "question": "What is the capital of Ivory Coast?", "answer": "Yamoussoukro", "gold": ["Yamoussoukro"], "correct": 1, "mean_logprob": -0.09575359523296356}
+{"id": "ER-continent", "qtype": "continent", "question": "On which continent is Eritrea located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.00439261831343174}
+{"id": "CZ-phone", "qtype": "phone", "question": "What is the international calling code of Czechia?", "answer": "420", "gold": ["+420"], "correct": 1, "mean_logprob": -0.012448225170373917}
+{"id": "LU-continent", "qtype": "continent", "question": "On which continent is Luxembourg located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.007285100873559713}
+{"id": "FM-capital", "qtype": "capital", "question": "What is the capital of Micronesia?", "answer": "Palikir", "gold": ["Palikir"], "correct": 1, "mean_logprob": -0.01457358431071043}
+{"id": "GW-continent", "qtype": "continent", "question": "On which continent is Guinea-Bissau located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.003630477236583829}
+{"id": "UG-phone", "qtype": "phone", "question": "What is the international calling code of Uganda?", "answer": "213", "gold": ["+256"], "correct": 0, "mean_logprob": -0.23090261220932007}
+{"id": "MC-continent", "qtype": "continent", "question": "On which continent is Monaco located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.005780646111816168}
+{"id": "TO-continent", "qtype": "continent", "question": "On which continent is Tonga located?", "answer": "Oceania", "gold": ["Oceania", "Okyanusya"], "correct": 1, "mean_logprob": -0.030479570850729942}
+{"id": "IR-continent", "qtype": "continent", "question": "On which continent is Iran located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.0011817384511232376}
+{"id": "ER-capital", "qtype": "capital", "question": "What is the capital of Eritrea?", "answer": "Asmara", "gold": ["Asmara"], "correct": 1, "mean_logprob": -0.15096648037433624}
+{"id": "LY-continent", "qtype": "continent", "question": "On which continent is Libya located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0010961245279759169}
+{"id": "TH-phone", "qtype": "phone", "question": "What is the international calling code of Thailand?", "answer": "4⁴", "gold": ["+66"], "correct": 0, "mean_logprob": -0.6523990631103516}
+{"id": "MD-continent", "qtype": "continent", "question": "On which continent is Moldova located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.40203601121902466}
+{"id": "PY-capital", "qtype": "capital", "question": "What is the capital of Paraguay?", "answer": "Asunción", "gold": ["Asunción"], "correct": 1, "mean_logprob": -0.008548267185688019}
+{"id": "CN-continent", "qtype": "continent", "question": "On which continent is China located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.0009685831028036773}
+{"id": "LB-phone", "qtype": "phone", "question": "What is the international calling code of Lebanon?", "answer": "961", "gold": ["+961"], "correct": 1, "mean_logprob": -0.1411089450120926}
+{"id": "SV-phone", "qtype": "phone", "question": "What is the international calling code of El Salvador?", "answer": "503", "gold": ["+503"], "correct": 1, "mean_logprob": -3.3139283914351836e-05}
+{"id": "RO-phone", "qtype": "phone", "question": "What is the international calling code of Romania?", "answer": "40", "gold": ["+40"], "correct": 1, "mean_logprob": -5.364403477869928e-06}
+{"id": "GA-phone", "qtype": "phone", "question": "What is the international calling code of Gabon?", "answer": "241", "gold": ["+241"], "correct": 1, "mean_logprob": -4.851487392443232e-05}
+{"id": "LI-continent", "qtype": "continent", "question": "On which continent is Liechtenstein located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.005302175879478455}
+{"id": "US-phone", "qtype": "phone", "question": "What is the international calling code of the United States?", "answer": "1", "gold": ["+1"], "correct": 1, "mean_logprob": -8.797258487902582e-05}
+{"id": "NG-capital", "qtype": "capital", "question": "What is the capital of Nigeria?", "answer": "Abuja", "gold": ["Abuja"], "correct": 1, "mean_logprob": -0.01601158082485199}
+{"id": "ER-phone", "qtype": "phone", "question": "What is the international calling code of Eritrea?", "answer": "29₁", "gold": ["+291"], "correct": 1, "mean_logprob": -0.06036265194416046}
+{"id": "LK-capital", "qtype": "capital", "question": "What is the capital of Sri Lanka?", "answer": "Colombo", "gold": ["Sri Jayawardenepura Kotte", "Kotte", "Colombo"], "correct": 1, "mean_logprob": -0.0012460320722311735}
+{"id": "ET-continent", "qtype": "continent", "question": "On which continent is Ethiopia located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.006004272494465113}
+{"id": "BJ-continent", "qtype": "continent", "question": "On which continent is Benin located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0026862272061407566}
+{"id": "KH-continent", "qtype": "continent", "question": "On which continent is Cambodia located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.00013612773909699172}
+{"id": "SZ-continent", "qtype": "continent", "question": "On which continent is Eswatini located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.00351204932667315}
+{"id": "KP-capital", "qtype": "capital", "question": "What is the capital of North Korea?", "answer": "Pyongyang", "gold": ["Pyongyang"], "correct": 1, "mean_logprob": -0.024369722232222557}
+{"id": "SK-continent", "qtype": "continent", "question": "On which continent is Slovakia located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.007662901654839516}
+{"id": "FM-continent", "qtype": "continent", "question": "On which continent is Micronesia located?", "answer": "Oceania", "gold": ["Oceania", "Okyanusya"], "correct": 1, "mean_logprob": -0.06511697173118591}
+{"id": "ZW-capital", "qtype": "capital", "question": "What is the capital of Zimbabwe?", "answer": "Harare", "gold": ["Harare"], "correct": 1, "mean_logprob": -0.0005685473443008959}
+{"id": "BG-continent", "qtype": "continent", "question": "On which continent is Bulgaria located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.008799467235803604}
+{"id": "IS-capital", "qtype": "capital", "question": "What is the capital of Iceland?", "answer": "Reykjavik", "gold": ["Reykjavik"], "correct": 1, "mean_logprob": -0.14453963935375214}
+{"id": "LC-continent", "qtype": "continent", "question": "On which continent is Saint Lucia located?", "answer": "North America", "gold": ["Caribbean", "Kuzey Amerika", "Karayipler", "North America"], "correct": 1, "mean_logprob": -0.12377823889255524}
+{"id": "TT-continent", "qtype": "continent", "question": "On which continent is Trinidad and Tobago located?", "answer": "North America", "gold": ["Caribbean", "Kuzey Amerika", "Karayipler", "North America"], "correct": 1, "mean_logprob": -0.2673065662384033}
+{"id": "BW-continent", "qtype": "continent", "question": "On which continent is Botswana located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.001750485971570015}
+{"id": "TM-continent", "qtype": "continent", "question": "On which continent is Turkmenistan located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.002605498069897294}
+{"id": "PY-phone", "qtype": "phone", "question": "What is the international calling code of Paraguay?", "answer": "596", "gold": ["+595"], "correct": 0, "mean_logprob": -0.1602463573217392}
+{"id": "CZ-continent", "qtype": "continent", "question": "On which continent is Czechia located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.007788054645061493}
+{"id": "CU-continent", "qtype": "continent", "question": "On which continent is Cuba located?", "answer": "North America", "gold": ["Caribbean", "Kuzey Amerika", "Karayipler", "North America"], "correct": 1, "mean_logprob": -0.04490101337432861}
+{"id": "LS-phone", "qtype": "phone", "question": "What is the international calling code of Lesotho?", "answer": "266", "gold": ["+266"], "correct": 1, "mean_logprob": -0.004837683867663145}
+{"id": "ST-phone", "qtype": "phone", "question": "What is the international calling code of São Tomé and Príncipe?", "answer": "239||||", "gold": ["+239"], "correct": 1, "mean_logprob": -0.6191775798797607}
+{"id": "GT-continent", "qtype": "continent", "question": "On which continent is Guatemala located?", "answer": "North America", "gold": ["Central America", "Kuzey Amerika", "Orta Amerika", "North America"], "correct": 1, "mean_logprob": -0.013368231244385242}
+{"id": "BR-continent", "qtype": "continent", "question": "On which continent is Brazil located?", "answer": "South America", "gold": ["Güney Amerika", "South America"], "correct": 1, "mean_logprob": -0.08167814463376999}
+{"id": "MR-phone", "qtype": "phone", "question": "What is the international calling code of Mauritania?", "answer": "222", "gold": ["+222"], "correct": 1, "mean_logprob": -0.24312090873718262}
+{"id": "KH-capital", "qtype": "capital", "question": "What is the capital of Cambodia?", "answer": "Phnom Penh", "gold": ["Pnom Pen", "Phnom Penh"], "correct": 1, "mean_logprob": -0.009829670190811157}
+{"id": "MV-continent", "qtype": "continent", "question": "On which continent is the Maldives located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.0005551227368414402}
+{"id": "TT-capital", "qtype": "capital", "question": "What is the capital of Trinidad and Tobago?", "answer": "Port of Spain", "gold": ["Port of Spain"], "correct": 1, "mean_logprob": -0.04399223253130913}
+{"id": "AD-continent", "qtype": "continent", "question": "On which continent is Andorra located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.01124296523630619}
+{"id": "PW-phone", "qtype": "phone", "question": "What is the international calling code of Palau?", "answer": "680", "gold": ["+680"], "correct": 1, "mean_logprob": -0.0015634382143616676}
+{"id": "CI-continent", "qtype": "continent", "question": "On which continent is Ivory Coast located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0032029063440859318}
+{"id": "AM-capital", "qtype": "capital", "question": "What is the capital of Armenia?", "answer": "Yerevan", "gold": ["Yerevan", "Erivan"], "correct": 1, "mean_logprob": -0.0008134981617331505}
+{"id": "BR-capital", "qtype": "capital", "question": "What is the capital of Brazil?", "answer": "Brasília", "gold": ["Brasília"], "correct": 1, "mean_logprob": -0.06293370574712753}
+{"id": "KW-continent", "qtype": "continent", "question": "On which continent is Kuwait located?", "answer": "Asia", "gold": ["Asia", "Asya"], "correct": 1, "mean_logprob": -0.004745886195451021}
+{"id": "SM-capital", "qtype": "capital", "question": "What is the capital of San Marino?", "answer": "Rimini", "gold": ["City of San Marino"], "correct": 0, "mean_logprob": -0.30501142144203186}
+{"id": "YE-phone", "qtype": "phone", "question": "What is the international calling code of Yemen?", "answer": "967", "gold": ["+967"], "correct": 1, "mean_logprob": -0.08972335606813431}
+{"id": "HT-continent", "qtype": "continent", "question": "On which continent is Haiti located?", "answer": "North America", "gold": ["Caribbean", "Kuzey Amerika", "Karayipler", "North America"], "correct": 1, "mean_logprob": -0.05176468938589096}
+{"id": "ML-continent", "qtype": "continent", "question": "On which continent is Mali located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.003807677188888192}
+{"id": "SI-capital", "qtype": "capital", "question": "What is the capital of Slovenia?", "answer": "Ljubljana", "gold": ["Ljubljana", "Lübliyana"], "correct": 1, "mean_logprob": -0.0030731314327567816}
+{"id": "NG-continent", "qtype": "continent", "question": "On which continent is Nigeria located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0009015309624373913}
+{"id": "CN-capital", "qtype": "capital", "question": "What is the capital of China?", "answer": "Beijing", "gold": ["Beijing", "Pekin"], "correct": 1, "mean_logprob": -5.4000069212634116e-05}
+{"id": "TG-continent", "qtype": "continent", "question": "On which continent is Togo located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.005743903573602438}
+{"id": "MU-continent", "qtype": "continent", "question": "On which continent is Mauritius located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.03617851063609123}
+{"id": "BY-continent", "qtype": "continent", "question": "On which continent is Belarus located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.02725573256611824}
+{"id": "CM-continent", "qtype": "continent", "question": "On which continent is Cameroon located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0050150551833212376}
+{"id": "MH-continent", "qtype": "continent", "question": "On which continent is the Marshall Islands located?", "answer": "Asia", "gold": ["Oceania", "Okyanusya"], "correct": 0, "mean_logprob": -0.07487384229898453}
+{"id": "ES-capital", "qtype": "capital", "question": "What is the capital of Spain?", "answer": "Madrid", "gold": ["Madrid"], "correct": 1, "mean_logprob": -7.473882578779012e-05}
+{"id": "KM-continent", "qtype": "continent", "question": "On which continent is the Comoros located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.002451749751344323}
+{"id": "CL-capital", "qtype": "capital", "question": "What is the capital of Chile?", "answer": "Santiago", "gold": ["Santiago"], "correct": 1, "mean_logprob": -0.00034561671782284975}
+{"id": "EE-phone", "qtype": "phone", "question": "What is the international calling code of Estonia?", "answer": "372", "gold": ["+372"], "correct": 1, "mean_logprob": -0.0006149109685793519}
+{"id": "LS-capital", "qtype": "capital", "question": "What is the capital of Lesotho?", "answer": "Maseru", "gold": ["Maseru"], "correct": 1, "mean_logprob": -0.00035190244670957327}
+{"id": "EE-continent", "qtype": "continent", "question": "On which continent is Estonia located?", "answer": "Europe", "gold": ["Avrupa", "Europe"], "correct": 1, "mean_logprob": -0.006646075751632452}
+{"id": "UG-capital", "qtype": "capital", "question": "What is the capital of Uganda?", "answer": "Kampala", "gold": ["Kampala"], "correct": 1, "mean_logprob": -0.6840732097625732}
+{"id": "IQ-capital", "qtype": "capital", "question": "What is the capital of Iraq?", "answer": "Baghdad", "gold": ["Baghdad", "Bağdat"], "correct": 1, "mean_logprob": -0.0005881502875126898}
+{"id": "NI-phone", "qtype": "phone", "question": "What is the international calling code of Nicaragua?", "answer": "505", "gold": ["+505"], "correct": 1, "mean_logprob": -0.09518492221832275}
+{"id": "TJ-capital", "qtype": "capital", "question": "What is the capital of Tajikistan?", "answer": "Dushanbe", "gold": ["Dushanbe", "Duşanbe"], "correct": 1, "mean_logprob": -0.016177235171198845}
+{"id": "ME-capital", "qtype": "capital", "question": "What is the capital of Montenegro?", "answer": "Podgorica", "gold": ["Podgorica", "Podgoritsa"], "correct": 1, "mean_logprob": -0.005705894436687231}
+{"id": "QA-phone", "qtype": "phone", "question": "What is the international calling code of Qatar?", "answer": "974", "gold": ["+974"], "correct": 1, "mean_logprob": -0.021224332973361015}
+{"id": "TN-continent", "qtype": "continent", "question": "On which continent is Tunisia located?", "answer": "Africa", "gold": ["Afrika", "Africa"], "correct": 1, "mean_logprob": -0.0007382289622910321}
+{"id": "UY-continent", "qtype": "continent", "question": "On which continent is Uruguay located?", "answer": "South America", "gold": ["Güney Amerika", "South America"], "correct": 1, "mean_logprob": -0.019886348396539688}
+{"id": "KR-phone", "qtype": "phone", "question": "What is the international calling code of South Korea?", "answer": "82", "gold": ["+82"], "correct": 1, "mean_logprob": -0.09994976222515106}
+{"id": "BE-phone", "qtype": "phone", "question": "What is the international calling code of Belgium?", "answer": "32", "gold": ["+32"], "correct": 1, "mean_logprob": -3.9695380110060796e-05}
+{"id": "SB-capital", "qtype": "capital", "question": "What is the capital of the Solomon Islands?", "answer": "Honiara", "gold": ["Honiara"], "correct": 1, "mean_logprob": -0.42269253730773926}
+{"id": "PH-capital", "qtype": "capital", "question": "What is the capital of the Philippines?", "answer": "Manila", "gold": ["Manila"], "correct": 1, "mean_logprob": -0.013936042785644531}
