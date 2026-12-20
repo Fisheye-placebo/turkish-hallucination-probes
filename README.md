@@ -22,8 +22,9 @@ run on consumer hardware?
 4. **The signal is at the answer, not the question.** Probes on the last prompt token (before the
    model answers) are weaker than the log-prob baseline, and transfer there is close to chance.
 
-To my knowledge (literature check, December 2026), no published hidden-state probing study covers
-Turkish, and none tests cross-lingual transfer of such probes on 4-bit models of this size.
+Cross-lingual transfer of hidden-state hallucination probes has been studied for other languages
+(see Related work). In a literature check (December 2026) I did not find work that tests
+English-to-Turkish transfer of such probes, or that tests transfer on small 4-bit models.
 
 ---
 
@@ -174,8 +175,11 @@ English. Plots: [1.5B](figures/Qwen2.5-1.5B-Instruct_probe_q.png), [3B](figures/
 - Marks & Tegmark, 2023. [The Geometry of Truth](https://arxiv.org/abs/2310.06824)
 - Proskurina et al., 2024. [When Quantization Affects Confidence of Large Language Models?](https://aclanthology.org/2024.findings-naacl.124) (Findings of NAACL)
 
-Multilingual hallucination benchmarks for Turkish exist, but I did not find work that probes
-hidden states in Turkish.
+- Alvi et al., 2026. [MultiHaluDet: Multilingual Hallucination Detection via LLM Hidden State Probing](https://aclanthology.org/2026.mellm-1.6/) (MeLLM workshop). Cross-lingual hidden-state probing for French, Bangla and Amharic.
+- [arXiv:2601.16766](https://arxiv.org/abs/2601.16766), 2026. Whether hallucination detectors suffer from a low-resource effect; tests detectors in English, German, Hindi, Bengali and Urdu, with 7B–70B models.
+
+Turkish hallucination benchmarks and detectors exist (e.g. HalluVerse25, Turk-LettuceDetect), but they
+work on the generated text, not on the model's hidden states, and they do not test transfer from English.
 
 ---
 
